@@ -1,0 +1,64 @@
+ReportCombined reconstruction — handoff 2026-10-02 evening
+=========================================================
+Originals in docs/remicsdev/accounting-source-data/ were NOT modified.
+Primary deliverable to open in Excel:
+  working/ReportCombinedNew.xls
+
+USE THIS FILE (clean xlwt rewrite; Excel-safe dimensions):
+  ReportCombinedNew.xls
+  - t_USWR1MTD_Report: September ONLY (billing_month=9, 25 members + SUM)
+  - t_USWR2YTD_Report: through Sep / as-of Oct 1 (billing_month=9)
+  - MainDBUpdates / Subsidiary / NewFeeModel_RPT: already complete through Sep/Oct
+  - t_feecalalltot_report: Jan–Jun filled; Jul–Sep still 0  ← NEXT
+  - t_feecalxreplace_report: Jan–Jun filled; Jul–Sep still 0  ← NEXT
+
+Archive / reference (do not prefer in Excel):
+  ReportCombinedOct2026-reconstructed.xls — has Jul–Sep MTD stacked under June
+    (xlutils patch; Excel often only showed month 6 at top — superseded by New)
+
+---------------------------------------------------------
+DONE
+---------------------------------------------------------
+Step 5 mdbstorage:
+  Source: micsprod.acct.daily_storage EOM bytes / 1024 (KB).
+  Sep MTD SUM mdb ~26170 KB (stable vs June ~26139; vs 2025 Dec ~26090).
+  YTD mdb as-of 2026-10-01.
+
+Step 6 webconnect / process_time:
+  Source: micsprod.acct.mthly_usage_summary (sec→hours, ms→minutes).
+  Fallback: allocate Members Usage2026 monthly totals by June USWR shares.
+  Sep MTD SUM webconnect hours ~148.37; process_time minutes ~52.26.
+
+private_storage:
+  Opera-only: operastorage/(1024*samplecount).
+  Do NOT add UseDirs disk into USWR — filestorage has been 0 since Aug 2023;
+  adding disk blew scale (~27x SUM). Disk scan kept in disk-by-operator.tsv only.
+  Sep MTD SUM private ~59772.
+
+rel_spec_worth: carried from June (fee inventory not rebuilt).
+rel_mdb_storage / mdbstorage_factor: recomputed from month mdb totals.
+
+Scripts: reconstruct_uswr_steps5_6.py, update_private_storage.py,
+         build_reportcombined_new.py
+Extracts: micsprod-extract.tsv, opera-extract.tsv, disk-by-operator.tsv
+
+---------------------------------------------------------
+NEXT (tomorrow) — extrapolate fee sheets Jul–Sep
+---------------------------------------------------------
+Sheets still at Jun for Jul–Sep zeros:
+  1) t_feecalalltot_report  — maps to FeeCalc / mdbfeevalue daily average
+     (Rogers Jun alltot matched mdbfeevalue/30)
+  2) t_feecalxreplace_report — related but different series (not fixed multiple
+     of alltot); Jan–Jun mostly flat / slow drift (~0.1–0.2%/mo on MONTHLY SUM)
+
+Approach (agreed direction earlier):
+  - Flat admins: carry Jun through Jul–Sep
+  - Drifting admins: continue Jan–Jun linear trend (or avg MoM %)
+  - Recompute MONTHLY SUM and YTD Average
+  - Write only into working/ReportCombinedNew.xls (then rebuild New via
+    build_reportcombined_new.py if needed so Excel dimensions stay clean)
+  - Optional later: reverse-engineer xreplace rule from mt_chan/fee codes
+
+Out of scope for Oct 1 cutoff: Nov–Dec; pipeline repair for live filestorage.
+
+UseDirsFromProd/Files: local copy only — do not commit (gitignored).
