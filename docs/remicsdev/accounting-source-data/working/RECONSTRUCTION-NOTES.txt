@@ -62,3 +62,10 @@ Approach (agreed direction earlier):
 Out of scope for Oct 1 cutoff: Nov–Dec; pipeline repair for live filestorage.
 
 UseDirsFromProd/Files: local copy only — do not commit (gitignored).
+
+Fee Jul-Sep (NOT guessed — from micsprod daily tables):
+  t_feecalxreplace_report: AVG(txfee+rxfee) from dbo.t_feecalxreplace, trunc to int.
+  t_feecalalltot_report: AVG(tstot+estot) from dbo.t_feecalalltot, trunc to int.
+  Months filled: Jul, Aug, Sep 2026. Oct-Dec left 0.
+  Jan-Jun cells unchanged. YTD Average = trunc(mean of Jan-Sep).
+  MONTHLY SUM (xreplace) = sum of admin month columns.
