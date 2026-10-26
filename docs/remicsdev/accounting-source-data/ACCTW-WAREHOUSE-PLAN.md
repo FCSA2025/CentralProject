@@ -162,12 +162,33 @@ Same facts fill `Usage2026` connect hours, TSIP runs, CPU, logins. TS files if p
 
 **No.** New `acctw` schema + extra Agent jobs only. No drops of classic tables. No C# required for v1.
 
-## Implementation order (tomorrow)
+## Implementation status
 
-1. DDL for `acctw` + views.
-2. Harvest proc + Agent schedule; nightly copy of disk/db/fee.
-3. Usage rollup + completeness.
-4. Month-close + smoke vs `working/ReportCombinedNew.xls`.
-5. Alerts on `job_run` / harvest lag.
+Scripts live in `docs/remicsdev/accounting-source-data/acctw/`. Remicsdev `micsprod` has schema, procs, views, and Agent jobs (dual-run beside classic).
 
-Out of scope: RemIcs Accounting UI, Spectrum budget, writing reconstructed Excel into production `acct` tables.
+| Target | Value |
+|--------|--------|
+| Database | **`micsprod`** (same name on remicsdev and production) |
+| Engine | **SQL Server 2014** — procs/views use `IF OBJECT_ID … DROP` + `CREATE` (no `CREATE OR ALTER`) |
+| Apply | `sqlcmd -I -d micsprod` |
+
+### Disk path / drive mapping
+
+`acctw` never walks the filesystem. Nightly disk facts come from `acct.fileStorage_temp`, filled by **DailyStorage.exe** on the IIS host:
+
+`{WebDrive}\Inetpub\{SiteType}\mics\userdirs`
+
+SQL Agent on the SQL host may not see that drive. Preflight on IIS: `acctw/07_userdirs_inventory_test.ps1`.
+
+### Production apply order
+
+1. `01_ddl.sql` → `04_month_close.sql` (2014-safe)
+2. `05_smoke_test.sql` once harvest has data
+3. `06_sql_agent_jobs.sql` (classic DailyBilling stays enabled)
+4. On IIS: `07_userdirs_inventory_test.ps1 -SiteType mics` (optional `-SqlServer`)
+
+Details and remicsdev smoke results: `acctw/README.md`.
+
+**Next pickup (1 Nov 2026):** [ACCTW-NOVEMBER-MONTH-CLOSE.md](ACCTW-NOVEMBER-MONTH-CLOSE.md) — verify October `MonthClose` and report views.
+
+Out of scope for v1: RemIcs Accounting UI, Spectrum budget, writing reconstructed Excel into production `acct` tables.
