@@ -83,7 +83,7 @@ The main **`mics`** project holds root pages (`Tlogin.aspx`, `Global.asax`, erro
 | **`T*menu`** / **`Tds*`** | `Ttsmenu`, `Tesmenu`, `Tsdfmenu`, `Ttsipmenu`, `Tpcnmenu`, `Tdsts`, `Tdses`, `Tdssdf` | Top-level **menu systems** by domain (TS, ES, SDF, TSIP, PCN, data search) |
 | **`Tfileactions`** | `TwsTabUtil.asmx` | **Web services** for table/file/batch operations — highest batch-job traffic |
 | **`auxengmenu`** | `AUXOrbit.aspx`, `AUXTerrain1.aspx`, … | **Auxiliary engineering** calculations; many `JobSubmit` calls |
-| **`*Info`** | `FCCInfo`, `ISEDESInfo`, `ISEDTSInfo`, `COMSTSInfo` | Regulatory / reference **info** modules |
+| **`*Info`** | `FCCInfo`, `ISEDESInfo`, `ISEDTSInfo`, `ISEDTSComp`, `COMSTSInfo` | Regulatory / conversion **info** modules — ISED/TAFL detail: [ised/ISED-LANDSCAPE.md](ised/ISED-LANDSCAPE.md) |
 | **`lookup*`** | `lookupscrns`, `lookuptsip` | Lookup UI (119+ pages in `lookupscrns`) |
 | **`reports`**, **`accountingReps`**, **`DisplayReps`** | Reporting | |
 | **`Maintenance`** | `pwdrecov.aspx`, `shownetsession.aspx` | Admin / diagnostics |
@@ -343,4 +343,6 @@ Some are **`mics.sln` projects** with source at site root; URLs may be under `ht
 
 - [Infrastructure mapping](infrastructure-mapping.md) — IIS, config, drives
 - [README](README.md) — doc index
+- [ISED / TAFL landscape](ised/ISED-LANDSCAPE.md) — conversion wizards, `IsedTaflToTable`, LAML path
+- [ISED table inventory](ised/ISED-TABLE-INVENTORY.md) — historical tables by database
 - [`scripts/verify-batch-mapping.ps1`](../../scripts/verify-batch-mapping.ps1) — repeatable verification

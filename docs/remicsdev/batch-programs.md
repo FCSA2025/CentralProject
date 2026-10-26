@@ -83,6 +83,8 @@ Representative projects (not exhaustive):
 | Orbit / terrain (Windows helpers) | `Worbit`, `Wpassive`, `WsatAze` |
 | Admin / utility | `CheckMicsConfig`, `CompareReports`, `PCNscan`, `ComsearchToTAFL`, `IsedTaflToTable` |
 
+**ISED / TAFL:** `IsedTaflToTable`, `ComsearchToTAFL`, and `T5aPolygons` are documented end-to-end (web wizards, dated dumps, LAML) under [ised/ISED-LANDSCAPE.md](ised/ISED-LANDSCAPE.md) and [ised/ISED-TABLE-INVENTORY.md](ised/ISED-TABLE-INVENTORY.md). Conversion cleaning is **in-web** (`ISEDTSInfo` / `ISEDESInfo`); there is no `ISEDCleaned.exe`.
+
 ### 2. `D:\inetpub\remicsdev\` — legacy duplicates (site root)
 
 Some batch projects still live under the **IIS site root** (sibling to `mics\`), referenced from **`mics.sln`** via `..\`:

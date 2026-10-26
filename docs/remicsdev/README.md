@@ -42,6 +42,9 @@ Machine-readable context: [`context/codebases/remicsdev.yaml`](../../context/cod
 | [user_tables reconcile](user-tables-reconcile.md) | **Active** | Nightly + on-demand catalog sync for TS/ES/TSIP parm |
 | [Automated testing strategy](automated-testing.md) | **Complete** | Tiers 1–4 plan; manual test template passed |
 | [Batch programs](batch-programs.md) | **In progress** | Source, build/deploy paths, web↔disk gaps |
+| [ISED / TAFL landscape](ised/ISED-LANDSCAPE.md) | **Complete** | Web wizards + batch loaders; conversion vs LAML pipelines |
+| [ISED file processing & imports](ised/ISED-FILE-PROCESSING.md) | **Complete** | Raw CSV clean, oper map/create, TS PDF → Validate/Update; where originals live |
+| [ISED table inventory](ised/ISED-TABLE-INVENTORY.md) | **Complete** | Historical/import tables across RemicsDev / Import / Prod |
 | [Session 2026-06-29 — login & import fixes](session-2026-06-29-login-import-fixes.md) | **Complete** | 1314 GPO, LogonUser 1385 + gpupdate/secedit, ftPrint 1024-byte bug, import warning logging, all code changes |
 | [Email draft — Bill (2026-06-29, code line numbers)](email-to-bill-2026-06-29-code-only.md) | **Complete** | Exact line numbers + old/new code (no server config) |
 | [Email draft — Bill (2026-06-29, line-by-line)](email-to-bill-2026-06-29-line-edits.md) | **Complete** | Full find/replace edit guide including server config |
