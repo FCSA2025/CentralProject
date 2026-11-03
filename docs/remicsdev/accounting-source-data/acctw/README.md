@@ -38,7 +38,7 @@ Separately, the Excel reconstruction used a **copy** under
 3c. `03c_backfill_fees_db.sql` — one-shot loop Oct 3 through latest classic fee/DB dates  
 4. `04_month_close.sql` — `acctw.MonthClose` + views  
 
-**Next pickup:** [ACCTW-NOVEMBER-MONTH-CLOSE.md](../ACCTW-NOVEMBER-MONTH-CLOSE.md) — 1 Nov 2026 October month-close test (do not re-run smoke on prod).  
+**Next pickup:** [ACCTW-NOVEMBER-MONTH-CLOSE.md](../ACCTW-NOVEMBER-MONTH-CLOSE.md) — 1 Nov 2026 October month-close test (do not re-run smoke on prod). Job and classic-billing findings, 3 Nov 2026: [ACCTW-JOBS-AND-CLASSIC-2026-11-03.md](../ACCTW-JOBS-AND-CLASSIC-2026-11-03.md).  
 5. `05_smoke_test.sql` — harvest + nightly + month-close checks  
 6. `06_sql_agent_jobs.sql` — schedules (does not touch classic DailyBilling)  
 7. `07_userdirs_inventory_test.ps1` — IIS-side path + optional `fileStorage_temp` compare  

@@ -1,0 +1,42 @@
+
+*
+* TSIP PARAMETER FILE NAME: leo_tev_on
+* Project Code [tels1_2]
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION
+
+TSIP build 230502-1201/64-R Error Report for Run Name '1', at 2026.11.02 17:45
+Project Code [tels1_2] Process ID 3644
+Proposed type...........: E
+Environment type........: MDB_TS
+Proposed Name...........: LEO_TEV_ON
+Environment Name........: 
+TSORB Report............: N
+Loss Calculation Type...: 1
+Frequency Separation....: 300.00
+Coordination Distance...:- (by site)
+             LEO_TEV      Call1            Tropo Precip
+                        : =TELSTEV     TX    300    300
+                                       RX    300    300
+Analysis Option.........: CHAN
+Margin Requested........: 10.00
+Channel Status Codes....: (10) 0,1,2,3,4,5,6,7,8,9
+Country Selection.......: ALL
+Site Selection..........: ALL
+Codes...................: (0) 
+Run Name................: 1
+Keyword Parameter Field.: ""
+Date....................: 2026.11.02
+Time....................: 17:45
+Working . . .
+INTERFERER:    =BMCE0624      =BMCE0624    =BMCE0624    =BMCE0624
+VICTIM:           LEO_TEV        LEO_TEV    LEO_TEV
+Inserting Antenna returned -3
+
+*** Error culling the table (-3).
+Undefined error message -3
+FATAL ES ERROR(-1): PROCESSING TERMINATED
+Time: 17:46       
+
+*ERROR : teInsertAnte02: Execution error for TE Antenna:
+(42000) [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 47 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision.

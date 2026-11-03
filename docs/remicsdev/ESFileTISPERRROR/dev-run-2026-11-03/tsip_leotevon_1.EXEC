@@ -1,0 +1,44 @@
+                    FREQUENCY COORDINATION SYSTEM ASSOCIATION 261103-1533/64-R
+                  MICS TSIP Es-Ts / Ts-Es Execution Information
+   Inputs:
+             Project Code:         compa4_0
+             Parameter File Name:  leotevon
+             TSIP Run Name:        1
+   Outputs:
+             Interference Tables
+                 te_leotevon_1_parm Table
+                 te_leotevon_1_site Table
+                 te_leotevon_1_ante Table
+                 te_leotevon_1_chan Table
+             Report files
+                 tsip_leotevon_1.EXEC (Execution Report)
+                 tsip_leotevon_1.STUDY (TSIP Study Report)
+                 tsip_leotevon_1.STATSUM (Station Summary Report)
+                 tsip_leotevon_1.CASEDET (Case Detail Report)
+                 tsip_leotevon_1.CASESUM (Case Summary Report)
+                 tsip_leotevon_1.AGGINTREP (Aggregate Interference Report)
+                 tsip_leotevon_1_AGGINT.CSV (Aggregate Interference CSV)
+
+   Propagation Loss Calculation Model:  TSIP CCIR-SJM
+   Maximum Frequency Separation      :    300.0
+   Coordination Distance             :    300.0
+   Arc Step Value used               :      1.0
+   Number of TS->ES Station Groups Passed to Analysis:  1268
+   Number of ES->TS Station Groups Passed to Analysis:  0
+   Number of TS->ES Interference Cases Reported      :  6
+   Number of ES->TS Interference Cases Reported      :  0
+
+
+   Start of TSIP Run                                End of TSIP Run
+    Date: 2026.11.03                                 Date: 2026.11.03  
+    Time: 15:40                                      Time: 16:03       
+
+Cache info:-
+Cache       Calls  Hits  Size  Used
+Antennas.: 225423225334   100    89
+Equipment:  10020  9993   100    27
+CTX Curve:     53    52   100     1
+CTX Xref.:    397    78   100     1
+Analog...:      0     0   100     0
+Digital..:   1891  1849   100    25
+

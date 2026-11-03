@@ -1,0 +1,1618 @@
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   1
+                    Proposed as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+0 Records.
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   1
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+ 
+          === FROM PROPOSED FILE AS VICTIM ===
+ 
+=TELSTEV  TEVIOTDALE                       TELS   45-50-46.75  080-45-43.64   420
+ 
+ 
+          === FROM ENVIRONMENT FILE AS INTERFERER ===
+ 
+=BMCE0624 DRUMQUIN                         BMCE   43-31-51.30  079-46-49.30   185
+=BMCE1565 THORNBURY DOWNTOWN               BMCE   44-33-08.68  080-26-26.50   190
+=BMCE2195 EAGLE LAKE                       BMCE   45-07-07.91  078-30-09.80   441
+=BMCE2758 W2758 HWY 400_CANAL RD           BMCE   44-03-02.00  079-37-12.80   231
+=BMCE2881 RONALD AVE 135                   BMCE   43-42-02.73  079-27-34.47   184
+=BMCE3876 MORRISON LAKE                    BMCE   44-53-05.28  079-28-31.44   430
+=BMCE4079 BOLTON NORTH                     BMCE   43-53-44.80  079-45-49.40   260
+=BMCE6480 X6480 SIMCOE COUNTY RD 88        BMCE   44-05-56.00  079-37-26.20   236
+=BMCE7724 MULDREW LAKE                     BMCE   44-54-20.52  079-25-23.10   238
+=BMCE9237 THORNBURY WEST                   BMCE   44-34-17.20  080-29-12.80   217
+=BMCEG291 DISPATCH MOH PARRY SOUND         BMCE   45-20-25.62  080-01-01.74   214
+=BMCEG297 MNRF_DO_SER_PETERBOROUGH         BMCE   44-18-11.64  078-19-05.37   203
+=BMCEG312 GEORGE DREW                      BMCE   43-39-45.32  079-23-04.86   113
+=BMCEH113 SCHOMBERG YMCA                   BMCE   43-54-03.49  079-42-29.65   260
+=BMCEWASA WASAGA BEACH 3RD PARTY           BMCE   44-28-51.47  080-00-54.88   188
+=GLWB1562 OBF1562                          GLW    43-10-22.48  080-14-55.53   224
+=GLWB1564 OBF1564                          GLW    43-10-34.02  080-19-28.53   251
+=GLWO1983 OTR1983                          GLW    43-40-25.98  079-49-17.52   242
+=GLWOB503 OBA1503                          GLW    44-23-24.00  079-32-38.40   240
+=GLWOB505 OBA1505                          GLW    44-21-13.06  079-38-39.08   255
+=GLWOB507 OBA1507                          GLW    44-19-49.48  079-40-58.50   291
+=GLWOB510 OBA1510                          GLW    44-23-10.36  079-42-34.65   240
+=GLWOB512 OBA1512                          GLW    44-23-28.96  079-41-50.84   242
+=GLWOB516 OBA1516                          GLW    44-24-36.46  079-40-26.18   280
+=GLWOB517 OBA1517                          GLW    44-26-05.46  079-43-57.54   236
+=GLWOB518 OBA1518                          GLW    44-23-44.76  079-39-21.58   247
+=GLWOB519 OBA1519                          GLW    44-22-40.44  079-42-09.14   224
+=GLWOB520 OBA1520                          GLW    44-22-32.90  079-45-44.59   287
+=GLWOB522 OBA1522                          GLW    44-18-18.72  079-51-59.76   202
+=GLWOB523 OBA1523                          GLW    44-24-14.76  079-42-24.28   291
+=GLWOB524 OBA1524                          GLW    44-19-20.38  079-34-49.06    48
+=GLWOB525 OBA1525_A                        GLW    44-15-13.25  079-36-10.04   296
+=GLWOB526 OBA1526                          GLW    44-10-27.72  079-35-31.48   286
+=GLWOB527 OBA1527                          GLW    44-06-44.54  079-30-56.30    48
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   2
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=GLWOB529 OBA1529                          GLW    44-14-39.40  079-28-11.86   244
+=GLWOB533 OBA1533                          GLW    44-06-58.90  079-26-20.00    47
+=GLWOB534 OBA1534                          GLW    44-17-32.86  079-40-36.00   298
+=GLWOB536 OBA1536_A                        GLW    44-11-29.88  079-41-31.21   273
+=GLWOB539 OBA1539                          GLW    44-06-41.08  079-38-07.58   254
+=GLWOB541 OBA1541                          GLW    44-06-44.63  079-34-22.71   256
+=GLWOB542 OBA1542                          GLW    44-17-41.21  079-32-13.80    37
+=GLWOB543 OBA1543                          GLW    44-11-28.16  079-27-45.71   233
+=GLWOB544 OBA1544                          GLW    44-10-12.10  079-46-05.10   290
+=GLWOB545 OBA1545                          GLW    44-19-16.87  079-44-15.09   284
+=GLWOB547 OBA1547                          GLW    44-21-41.32  079-35-18.41    55
+=GLWOB566 OBA1566                          GLW    44-06-00.95  079-34-21.64    20
+=GLWOB950 OBA1950                          GLW    44-22-16.16  079-40-12.88   233
+=GLWOCO06 OCO3406                          GLW    43-57-43.86  078-09-25.06    20
+=GLWOCO07 OCO3407                          GLW    44-01-33.01  078-08-11.70    55
+=GLWOCO18 OCO3418                          GLW    43-58-02.14  078-17-13.92   116
+=GLWOCO19 OCO3419                          GLW    43-57-44.39  078-10-44.69    86
+=GLWOCO20 OCO3420                          GLW    43-58-55.95  078-10-40.77   100
+=GLWOK401 OKT1401                          GLW    43-28-17.38  080-32-03.47   345
+=GLWOK402 OKT1402                          GLW    43-27-42.68  080-32-01.17   330
+=GLWOK404 OKT1404                          GLW    43-27-18.48  080-30-55.25   300
+=GLWOK406 OKT1406                          GLW    43-26-24.29  080-31-20.39   352
+=GLWOK407 OKT1407                          GLW    43-26-07.98  080-30-13.75   339
+=GLWOK408 OKT1408                          GLW    43-27-04.48  080-29-14.27   248
+=GLWOK412 OKT1412                          GLW    43-25-47.18  080-27-56.87   330
+=GLWOK413 OKT1413                          GLW    43-25-17.48  080-30-02.48   352
+=GLWOK414 OKT1414                          GLW    43-25-31.06  080-26-24.84   331
+=GLWOK417 OKT1417                          GLW    43-23-23.46  080-24-08.68   295
+=GLWOK418 OKT1418                          GLW    43-24-08.33  080-32-04.36   384
+=GLWOK421 OKT1421                          GLW    43-27-08.18  080-33-39.70   360
+=GLWOK422 OKT1422                          GLW    43-28-33.10  080-36-28.90    45
+=GLWOK424 OKT1424                          GLW    43-27-51.48  080-29-46.75   350
+=GLWOK425 OKT1425                          GLW    43-28-42.98  080-31-23.70   330
+=GLWOK426 OKT1426                          GLW    43-29-54.56  080-32-07.06    30
+=GLWOK428 OKT1428                          GLW    43-30-47.65  080-31-10.13    40
+=GLWOK430 OKT1430                          GLW    43-29-49.20  080-29-17.83    22
+=GLWOK436 OKT1436                          GLW    43-35-07.20  080-12-45.50    40
+=GLWOK443 OKT1443                          GLW    43-28-02.70  080-24-30.40    33
+=GLWOK444 OKT1444                          GLW    43-29-11.08  080-32-47.70   150
+=GLWOK445 OKT1445                          GLW    43-24-11.30  080-28-28.25    40
+=GLWOK447 OKT1447                          GLW    43-25-19.91  080-22-47.74   305
+=GLWOK448 OKT1448                          GLW    43-23-33.50  080-21-05.48   283
+=GLWOK450 OKT1450                          GLW    43-23-35.00  080-18-51.00   302
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   3
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=GLWOK453 OKT1453                          GLW    43-20-10.38  080-17-15.87   321
+=GLWOK454 OKT1454                          GLW    43-27-26.78  080-18-32.51    31
+=GLWOK455 OKT1455                          GLW    43-22-59.49  080-19-16.39   295
+=GLWOK457 OKT1457                          GLW    43-24-23.54  080-17-17.78   313
+=GLWOK459 OKT1459                          GLW    43-24-53.65  080-21-09.70   294
+=GLWOK462 OKT1462                          GLW    43-26-20.38  080-15-20.67   320
+=GLWOK463 OKT1463                          GLW    43-18-01.54  080-07-45.21    35
+=GLWOK465 OKT1465                          GLW    43-32-44.95  080-15-06.65   330
+=GLWOK468 OKT1468                          GLW    43-33-45.58  080-12-22.65   331
+=GLWOK469 OKT1469                          GLW    43-34-37.69  080-15-34.65   355
+=GLWOK471 OKT1471                          GLW    43-33-23.78  080-16-18.87   335
+=GLWOK473 OKT1473                          GLW    43-32-47.04  080-18-23.40    28
+=GLWOK474 OKT1474                          GLW    43-32-01.69  080-17-12.35   340
+=GLWOK475 OKT1475                          GLW    43-31-01.99  080-16-13.25   330
+=GLWOK477 OKT1477                          GLW    43-30-42.99  080-14-22.99   331
+=GLWOK478 OKT1478                          GLW    43-31-32.55  080-13-27.15   340
+=GLWOK480 OKT1480                          GLW    43-37-47.10  080-08-45.72   386
+=GLWOK481 OKT1481                          GLW    43-37-40.00  080-05-23.82   361
+=GLWOK482 OKT1482                          GLW    43-37-55.33  080-02-07.89   354
+=GLWOK485 OKT1485                          GLW    43-34-29.14  079-57-39.89    20
+=GLWOK486 OKT1486                          GLW    43-31-59.45  079-54-31.59   210
+=GLWOK491 OKT1491                          GLW    43-20-12.99  080-10-55.99   255
+=GLWOK492 OKT1492                          GLW    43-29-31.99  080-12-34.99   338
+=GLWOK493 OKT1493                          GLW    43-16-43.07  080-03-50.09    45
+=GLWOL685 OLO1685                          GLW    43-12-04.83  080-37-59.95   298
+=GLWOL686 OLO1686                          GLW    43-14-16.95  080-34-36.00    73
+=GLWOP702 OPB1702                          GLW    44-16-10.83  078-20-13.22   190
+=GLWOP708 OPB1708                          GLW    44-22-09.09  078-17-45.93   237
+=GLWOP713 OPB1713                          GLW    44-16-27.90  078-19-08.10    43
+=GLWOP714 OPB1714                          GLW    44-19-53.04  078-20-26.00   271
+=GLWOP715 OPB1715                          GLW    44-17-25.50  078-22-10.01   285
+=GLWOP719 OPB1719                          GLW    44-17-37.21  078-19-11.18    41
+=GLWOP721 OPB1721                          GLW    44-17-58.52  078-20-51.35   235
+=GLWOP722 OPB1722                          GLW    44-18-39.43  078-20-31.28   233
+=GLWOP723 OPB1723                          GLW    44-18-26.99  078-19-19.99   205
+=GLWOP725 OPB1725                          GLW    43-58-09.82  078-36-31.69   150
+=GLWOP726 OPB1726                          GLW    44-02-07.69  078-36-53.82   290
+=GLWOP729 OPB1729                          GLW    44-10-34.78  078-27-19.01   244
+=GLWOP731 OPB1731                          GLW    44-13-53.00  078-23-26.00   200
+=GLWOP950 OPB1950                          GLW    44-16-30.53  078-20-28.41   192
+=GLWOT028 OTR0028                          GLW    43-15-44.28  079-57-24.12   100
+=GLWOT030 OTR0030                          GLW    43-52-59.59  079-33-29.00   243
+=GLWOT041 OTR0041                          GLW    43-37-58.94  079-47-03.83   198
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   4
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=GLWOT068 OTR0068                          GLW    43-40-56.42  079-46-46.38   223
+=GLWOT113 OTR0113                          GLW    43-25-25.07  079-43-21.47   110
+=GLWOT125 OTR0125                          GLW    43-26-37.03  079-41-48.93   107
+=GLWOT175 OTR0175                          GLW    43-32-52.08  079-37-04.21   100
+=GLWOT184 OTR0184                          GLW    43-47-20.21  079-36-04.24   169
+=GLWOT202 OTR0202                          GLW    43-47-15.54  079-33-16.96   190
+=GLWOT206 OTR0206                          GLW    43-38-34.31  079-33-31.58   137
+=GLWOT208 OTR0208                          GLW    43-44-58.99  079-33-27.20   152
+=GLWOT211 OTR0211                          GLW    43-36-35.03  079-33-02.51   110
+=GLWOT212 OTR0212                          GLW    43-35-37.00  079-32-10.00    87
+=GLWOT235 OTR0235                          GLW    43-39-48.20  079-31-12.61   126
+=GLWOT243 OTR0243                          GLW    43-40-41.88  079-29-46.73   118
+=GLWOT244 OTR0244                          GLW    43-38-18.78  079-30-30.85   106
+=GLWOT250 OTR0250                          GLW    43-51-33.01  079-28-56.64   224
+=GLWOT256 OTR0256                          GLW    43-39-54.67  079-28-44.03   121
+=GLWOT264 OTR0264                          GLW    43-40-55.56  079-28-18.12   123
+=GLWOT289 OTR0289                          GLW    44-03-38.48  079-25-15.76   281
+=GLWOT303 OTR0303                          GLW    44-00-45.87  079-24-28.53   305
+=GLWOT304 OTR0304                          GLW    43-44-00.45  079-24-13.95   170
+=GLWOT314 OTR0314                          GLW    43-52-29.27  079-23-20.79   210
+=GLWOT325 OTR0325                          GLW    43-44-02.30  079-20-55.70   150
+=GLWOT326 OTR0326                          GLW    43-42-16.18  079-20-54.36   129
+=GLWOT341 OTR0341                          GLW    43-39-57.24  079-18-57.02    78
+=GLWOT354 OTR0354                          GLW    43-56-43.91  079-17-31.20   226
+=GLWOT359 OTR0359                          GLW    43-52-35.76  079-15-43.47   184
+=GLWOT367 OTR0367                          GLW    43-51-12.20  079-15-04.68   178
+=GLWOT371 OTR0371                          GLW    43-44-27.67  079-14-29.91   159
+=GLWOT380 OTR0380                          GLW    43-33-03.50  079-42-53.92   175
+=GLWOT381 OTR0381                          GLW    43-46-00.99  079-11-18.99   125
+=GLWOT383 OTR0383                          GLW    43-49-53.00  079-08-32.99   132
+=GLWOT386 OTR0386                          GLW    43-51-18.08  079-07-08.70   142
+=GLWOT389 OTR0389                          GLW    43-49-27.71  079-04-05.50    84
+=GLWOT391 OTR0391                          GLW    43-53-16.00  079-02-02.00   118
+=GLWOT398 OTR0398                          GLW    43-51-16.77  078-56-42.59    83
+=GLWOT419 OTR0419                          GLW    43-39-57.58  079-22-43.28   108
+=GLWOT424 OTR0424                          GLW    43-15-49.82  079-55-01.70    90
+=GLWOT428 OTR0428                          GLW    43-38-49.24  079-23-43.23    88
+=GLWOT475 OTR0475                          GLW    43-48-50.00  079-44-15.00   230
+=GLWOT481 OTR0481                          GLW    43-59-12.08  078-52-18.41   232
+=GLWOT488 OTR0488                          GLW    43-53-44.80  079-45-49.53   260
+=GLWOT513 OTR0513                          GLW    43-49-21.02  079-37-57.09   169
+=GLWOT537 OTR0537                          GLW    44-03-58.64  079-28-56.89   275
+=GLWOT538 OTR0538                          GLW    44-03-36.66  079-27-12.11   244
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   5
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=GLWOT539 OTR0539                          GLW    43-56-09.08  079-23-51.19   272
+=GLWOT551 OTR0551                          GLW    43-33-20.52  079-45-42.48   189
+=GLWOT552 OTR0552                          GLW    43-38-50.64  079-40-57.72   196
+=GLWOT555 OTR0555                          GLW    43-54-25.70  078-43-21.01   123
+=GLWOT557 OTR0557                          GLW    43-54-44.34  078-51-39.88   114
+=GLWOT561 OTR0561                          GLW    43-56-46.85  078-52-25.06   154
+=GLWOT562 OTR0562                          GLW    43-56-50.89  078-56-56.51    40
+=GLWOT563 OTR0563                          GLW    43-57-45.01  079-12-53.00   262
+=GLWOT566 OTR0566                          GLW    43-55-32.01  078-47-51.07    50
+=GLWOT581 OTR0581                          GLW    43-43-42.49  079-41-09.43   188
+=GLWOT605 OTR0605                          GLW    43-24-25.00  079-44-17.02   107
+=GLWOT618 OTR0618                          GLW    43-15-06.05  079-51-12.96    96
+=GLWOT637 OTR0637                          GLW    43-44-09.65  079-15-23.15   163
+=GLWOT642 OTR0642                          GLW    43-46-47.46  079-25-05.46   189
+=GLWOT644 OTR0644                          GLW    43-39-56.94  079-23-02.19   109
+=GLWOT649 OTR0649                          GLW    43-46-49.86  079-18-14.26   174
+=GLWOT651 OTR0651                          GLW    43-36-21.96  079-53-44.88   263
+=GLWOT652 OTR0652                          GLW    43-38-02.32  079-50-46.66   221
+=GLWOT653 OTR0653                          GLW    43-49-36.40  079-42-13.05   219
+=GLWOT656 OTR0656                          GLW    43-59-07.50  079-29-34.00    38
+=GLWOT659 OTR0659                          GLW    43-54-43.06  078-41-12.95   109
+=GLWOT662 OTR0662                          GLW    43-54-12.99  078-38-17.00   110
+=GLWOT663 OTR0663                          GLW    43-31-32.84  079-50-51.21   201
+=GLWOT672 OTR0672                          GLW    43-35-56.36  079-35-44.86   130
+=GLWOT680 OTR0680                          GLW    43-54-12.51  079-10-35.92   188
+=GLWOT684 OTR0684                          GLW    43-42-52.12  079-16-04.76   150
+=GLWOT688 OTR0688                          GLW    43-41-44.87  079-26-55.00   175
+=GLWOT706 OTR0706                          GLW    43-51-41.22  079-42-53.29   244
+=GLWOT711 OTR0711                          GLW    43-53-43.11  078-59-52.62   105
+=GLWOT713 OTR0713                          GLW    43-54-13.26  078-50-24.47   100
+=GLWOT717 OTR0717                          GLW    43-45-49.79  079-12-12.96   145
+=GLWOT734 OTR0734                          GLW    43-39-30.69  079-23-55.41   103
+=GLWOT747 OTR0747                          GLW    43-40-37.95  079-26-42.05   150
+=GLWOT754 OTR0754                          GLW    43-45-21.47  079-24-35.62   182
+=GLWOT759 OTR0759                          GLW    43-34-07.72  079-40-05.41   152
+=GLWOT760 OTR0760                          GLW    43-33-21.50  079-38-45.56   130
+=GLWOT761 OTR0761                          GLW    43-34-51.34  079-37-31.92   133
+=GLWOT763 OTR0763                          GLW    43-14-53.49  079-52-00.41   120
+=GLWOT766 OTR0766                          GLW    43-14-33.86  079-49-52.38   110
+=GLWOT772 OTR0772                          GLW    43-49-19.08  079-00-47.66    98
+=GLWOT780 OTR0780                          GLW    43-35-33.64  079-37-49.32   130
+=GLWOT799 OTR0799                          GLW    43-43-13.07  079-47-00.96   239
+=GLWOT809 OTR0809                          GLW    43-31-28.48  079-42-20.76   181
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   6
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=GLWOT813 OTR0813                          GLW    43-46-53.28  079-35-02.36   167
+=GLWOT845 OTR0845                          GLW    43-54-30.33  079-14-30.20   203
+=GLWOT849 OTR0849                          GLW    43-23-37.21  079-47-14.52   138
+=GLWOT860 OTR0860                          GLW    43-39-12.89  079-54-19.29   260
+=GLWOT862 OTR0862                          GLW    44-05-42.62  079-28-25.61   247
+=GLWOT863 OTR0863                          GLW    44-05-37.40  079-25-09.10   285
+=GLWOT868 OTR0868                          GLW    43-55-58.00  078-43-09.60   154
+=GLWOT877 OTR0877                          GLW    43-15-33.66  079-52-09.37    95
+=GLWOT885 OTR0885                          GLW    43-47-01.21  079-09-55.26   112
+=GLWOT889 OTR0889                          GLW    43-48-14.00  079-39-55.00   204
+=GLWOT923 OTR0923                          GLW    44-03-22.07  079-29-08.06   278
+=GLWOT977 OTR1977                          GLW    43-59-11.13  078-57-32.82    58
+=RCTL2546 PETERS CORNERS                   RCTL   43-17-38.60  080-04-55.70   244
+=RCTL3222 HWY404 & ST JOHN                 RCTL   44-01-36.70  079-24-24.00   299
+=RCTL3272 HWY 27 @ SCHOMBERG               RCTL   44-00-29.70  079-40-21.60   230
+=RCTL3446 HWY90 & CR56                     RCTL   44-20-27.60  079-49-27.70   219
+=RCTL3457 HEINO RD & ONEILL DR W           RCTL   46-33-12.70  080-53-28.00   290
+=RCTL3951 JACK LAKE                        RCTL   44-43-10.70  078-04-11.00   315
+=RCTL3977 NICHOLS RD                       RCTL   45-04-50.10  079-21-10.30   305
+=RCTL4039 PENETANGUISHENE TOWN             RCTL   44-45-13.50  079-55-44.10   216
+=RCTL4040 QEW & APPLEBY                    RCTL   43-22-37.80  079-46-19.90   114
+=RCTL4049 SAFARI RD. & MIDDLETON RD        RCTL   43-20-56.70  080-06-09.30   274
+=RCTL4267 HWY26 & BOWERS BEACH             RCTL   44-28-49.80  080-09-25.56   186
+=RCTL4284 LITTLE LAKE JOSEPH               RCTL   45-11-14.80  079-40-43.10   266
+=RCTL4338 GEORGIAN MANOR                   RCTL   44-30-44.80  080-15-40.71   181
+=RCTL4377 GRANDVIEW & HWY 407              RCTL   43-58-38.90  078-51-20.30   234
+=RCTL4387 HOILE & ASHBORY                  RCTL   43-50-34.90  078-58-46.60    82
+=RCTL4395 CARR'S LANDING                   RCTL   46-39-42.70  080-45-12.80   325
+=RCTL4398 WEST & ROME ST                   RCTL   46-31-19.40  084-21-30.60   185
+=RCTL4400 3 LINE E & BLACK RD              RCTL   46-33-19.18  084-17-31.84   211
+=RCTL4442 CALEDON II                       RCTL   43-50-00.42  080-00-22.80   405
+=RCTL4489 WALKERS LINE & UPPER MID         RCTL   43-22-38.60  079-48-31.80   139
+=RCTL4661 LANSDOWNE & OXFORD               RCTL   43-09-35.90  080-42-58.70   300
+=RCTL4724 PETAWAWA BLVD & SHARON ST        RCTL   45-51-12.40  077-12-47.30   146
+=RCTL4945 SLEEPY HOLLOW RD & GREY RD 19    RCTL   44-31-19.71  080-17-35.82   181
+=RCTL5706 HWY 11 & LINE 9                  RCTL   44-29-45.74  079-30-08.69   279
+=RCTL6103 ROSSLAND & RIVERSIDE             RCTL   43-52-19.00  079-05-25.10   142
+=RCTL6181 YORK DOWNS COW                   RCTL   43-52-56.48  079-19-28.42   180
+=RCTL6221 SNELCREST DR & SUMMERVLY BL      RCTL   43-44-36.80  079-49-59.30   260
+=RCTL6257 VETERNS RD & GARROW RD           RCTL   46-28-23.20  081-03-44.50   258
+=RCTL6269 HWY 6 & CONCESSION 5             RCTL   43-20-21.60  079-55-41.10   246
+=RCTL6275 SW BYPASS & MIDDLELAKE           RCTL   46-25-51.70  081-01-27.30   286
+=RCTL6285 BEAUMOUNT & MUSKOKA              RCTL   45-00-49.00  079-23-08.10   256
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   7
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=RCTL6291 OXTONGUE LAKE II                 RCTL   45-21-32.60  078-55-46.00   383
+=RCTL6402 TRANS CANADA HWY & MEIGHEN AVE   RCTL   46-19-29.10  079-26-57.90   221
+=RCTL6423 HWY 26 & SIXTH                   RCTL   44-29-32.70  080-11-04.40   185
+=RCTL6454 PLAINS RD & DOWNSVIEW DR         RCTL   43-18-59.59  079-50-19.07    96
+=RCTL6466 SIMCOE ST N  RAGLAN RD W         RCTL   44-00-47.08  078-55-28.77   241
+=RCTL6496 HWY 108 & ESTEN DR S             RCTL   46-22-18.00  082-36-44.50   304
+=RCTL6502 KENNISIS LAKE RD & WILKINSON RD  RCTL   45-13-09.60  078-35-58.00   407
+=RCTL6528 GUELPH LINE & 15TH SIDEROAD      RCTL   43-30-58.90  080-02-36.50   330
+=RCTL6534 EQUESING & 5TH SIDE ROAD         RCTL   43-34-03.92  079-54-17.15   241
+=RCTL6546 CLARKWAY & COLERAINE             RCTL   43-49-31.89  079-42-10.52   222
+=RCTL6607 BRUCE POND                       RCTL   45-13-35.80  079-38-07.00   275
+=RCTL6679 LANGDON HALL COW                 RCTL   43-22-50.80  080-22-23.07   295
+=RCTL6762 3 LINE N & HWY 400               RCTL   44-35-47.90  079-41-36.25   288
+=RCTL6800 FRANK ST & CENTENNIAL CRESCENT   RCTL   44-43-51.66  081-07-59.58   208
+=RCTL6823 HWY148 & ELIZABETH ST N          RCTL   45-49-11.81  077-06-42.24   120
+=RCTL6840 HWY 400 & 18TH COW               RCTL   43-59-07.93  079-34-24.53   311
+=RCTL6960 THUNDER BRIDGE & ANGELINE        RCTL   44-22-50.20  078-45-25.40   265
+=RCTL6962 CONCESSION RD 2 & BEACH          RCTL   44-22-23.60  079-10-27.70   237
+=RCTL6967 GODERICH TOWN                    RCTL   43-44-39.33  081-43-23.12   180
+=RCTL716C PARK RD & LONG BRANCH            RCTL   43-35-25.40  079-31-48.70    80
+=RCTL7403 MOUNTAINSIDE/STANLEY AVE         RCTL   43-20-47.50  079-48-51.20   107
+=RCTL7583 RHEAULT                          RCTL   46-24-56.82  081-00-21.66   286
+=RCTL7629 ROSE POINT MARINA                RCTL   45-18-49.46  080-02-14.52   214
+=RCTL7634 LAKESHORE & BURLINGTON           RCTL   43-19-19.53  079-48-01.73    84
+=RCTL7637 CHIPPAWA HILL                    RCTL   44-30-15.80  081-21-40.40   194
+=RCTL7697 RAMA RD & PORTAGE BAY RD         RCTL   44-42-00.10  079-20-28.20   224
+=RCTL7733 PRECIOUS CORNERS                 RCTL   44-00-07.00  078-13-41.60   141
+=RCTL8009 THOMPSON & BRITANNIA             RCTL   43-29-41.80  079-49-39.00   192
+=RCTL8058 BOB CARR RD & COUNTY 2 RD        RCTL   43-57-46.50  078-13-14.49    82
+=RCTL8188 COUNTY 2 RD & ARCHERS            RCTL   43-58-43.86  078-02-58.20    92
+=RCTL8228 CONCESTOGA COLLEGE II            RCTL   43-23-24.60  080-24-05.50   295
+=RCTL8358 ROBERTSON SUBDIVISION            RCTL   46-27-58.90  081-01-52.70   267
+=RCTL840C TORONTO POLICE COLLEGE           RCTL   43-36-23.80  079-30-12.50    90
+=RCTL8473 FOREST LEA RD @ PEMBROKE         RCTL   45-49-03.60  077-15-09.30   168
+=RCTL8476 HASTINGS&YORK RIVER              RCTL   45-04-54.40  077-51-31.60   340
+=RCTL8477 BRONSON RD & HWY 28              RCTL   45-03-50.92  077-46-02.70   357
+=RCTL8482 LAKE SAINT PETER                 RCTL   45-18-30.90  078-02-25.70   432
+=RCTL8507 CARDIFF                          RCTL   45-00-00.70  078-01-47.90   391
+=RCTL8512 KRANZ RD  MARTHAS RD             RCTL   45-35-57.90  077-23-38.10   170
+=RCTL8614 MINK LAKE ROAD                   RCTL   45-16-51.47  078-04-18.00   471
+=RCTL8618 PALMER RD & RIVER BEND DR        RCTL   45-18-27.50  077-31-31.33   376
+=RCTL8649 DETLOR RD & BRADSHAW RD          RCTL   45-03-11.92  077-42-39.60   329
+=RCTL8702 SCHUTT RD WINGLE                 RCTL   45-16-22.10  077-29-08.50   326
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   8
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=RCTL8772 HOLLAND RD & HILLSVIEW RD        RCTL   44-02-03.69  079-36-33.78   218
+=RCTL8851 CORONATION RD & LYNDBROCK RD     RCTL   43-55-13.40  079-00-11.60   131
+=RCTL8881 TOBERMORY RADIO TOWER            RCTL   45-12-38.70  081-39-01.70   201
+=RCTL9170 OLD POUPORE MINE RD & COTE BLVD  RCTL   46-41-33.94  080-47-01.06   303
+=RCTL9193 VICTORIA RD  SHANK RD            RCTL   46-16-22.80  080-18-18.70   209
+=RCTL9294 MINDEN II                        RCTL   44-56-08.72  078-42-35.92    70
+=RCTL9336 HORSESHOE VALLEY SOUTH           RCTL   44-32-43.37  079-39-39.30   396
+=RCTL9412 CONCESSION RD 3 & LAMBS          RCTL   43-55-57.31  078-40-04.53   105
+=RCTL9450 MARYHILL                         RCTL   43-32-41.27  080-21-47.19   339
+=RCTL9457 HWY 11 & DEER LAKE RD            RCTL   45-32-04.54  079-17-16.36   400
+=RCTL972C RBC CANADIAN OPEN COW            RCTL   43-51-10.66  080-03-28.19   415
+=RCTL9779 HW62 & BANCROFT                  RCTL   45-06-06.40  077-52-39.30   342
+=RCTL9849 HWY 401 & CEDAR CREEK RD II      RCTL   43-20-16.80  080-26-30.70   317
+=RCTLA442 MINDEN WILD WATER PN             RCTL   44-58-31.80  078-40-47.20   346
+=RCTLAN08 HWY 400/KIRBY                    RCTL   43-53-01.03  079-33-29.05   252
+=RCTLC206 SAUBLE BEACH NORTH               RCTL   44-39-11.80  081-15-20.70   194
+=RCTLC439 HARMONY CONLIN                   RCTL   43-56-59.30  078-51-06.00   191
+=RCTLC468 LINDSAY NORTH                    RCTL   44-22-25.76  078-43-18.83   275
+=RCTLC688 DUNDAS & 10TH LINE               RCTL   44-34-17.36  080-29-12.62   217
+=RCTLC715 COLLINGWOOD SOUTH                RCTL   44-28-17.60  080-12-47.60   205
+=RCTLC806 HWY 101 & BRISTOL RD             RCTL   48-29-35.01  081-09-55.17   280
+=VDTRKT40 OKT1440                          VDTR   43-21-42.10  080-27-26.30    50
+=XCI11053 TAMPA HALL LTD                   XCI    43-17-44.66  080-27-29.09   296
+=XCI128   BRACEBRIDGE MCNAUGHTON POP       XCI    45-03-14.12  079-17-35.29   300
+=XCI129   QUEENSBOROUGH                    XCI    44-36-45.68  077-23-27.26   235
+=XCI136   BEATRICE                         XCI    45-10-22.10  079-23-04.50   325
+=XCI140   ORILLIA POP                      XCI    44-37-16.64  079-25-53.11   273
+=XCI4667  DOWNEYVILLE                      XCI    44-20-31.64  078-34-50.97   275
+=XCI4669  DAVIDSONS CORNER                 XCI    44-01-47.43  078-18-12.88   171
+=XCI5781  GANNONS NARROWS                  XCI    44-26-19.50  078-26-02.33   261
+=XCI7316  UDNEY                            XCI    44-36-46.01  079-10-39.43   241
+=XCI7340  CORDOVA MINES                    XCI    44-32-31.61  077-46-53.00   225
+=XCI7430  APTO POP                         XCI    44-29-44.45  079-47-41.93   250
+=XCI7433  CHRISTIAN ISLAND                 XCI    44-46-20.26  080-06-58.17   235
+=XCI7452  SUNNIDALE                        XCI    44-21-58.79  079-56-32.31   195
+=XCI7456  YPRES POP                        XCI    44-14-54.11  079-49-54.66   218
+=XCI7464  BRENNAN HARBOUR                  XCI    46-12-33.20  082-24-09.10   231
+=XCI7479  EAU CLAIRE STATION POP           XCI    46-16-52.99  078-56-33.15   227
+=XCI7482  FORTIN POINT                     XCI    46-17-03.08  078-44-58.23   230
+=XCI7486  GOULAIS BAY                      XCI    46-42-50.62  084-25-55.68   172
+=XCI7493  KORAH                            XCI    46-32-18.98  084-26-59.35   214
+=XCI7494  LAIRD                            XCI    46-23-50.09  084-04-43.32   240
+=XCI7509  POINTE DES CH NES POP            XCI    46-30-37.50  084-19-29.00   191
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:   9
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=XCI7515  ECHO BAY POP                     XCI    46-28-39.04  084-04-07.25   185
+=XCI7536  LOCKERBY POP                     XCI    44-17-14.74  081-15-58.77   245
+=XCI7543  UNDERWOOD                        XCI    44-17-58.70  081-24-42.48   255
+=XCI7553  EMBRO NE                         XCI    43-09-26.27  080-52-59.51   321
+=XCI7556  READING                          XCI    43-45-08.71  080-05-03.57   435
+=XCI7558  LATCHFORD POP                    XCI    47-19-49.80  079-48-35.65   293
+=XCI7564  BALTIMORE SE                     XCI    44-01-21.78  078-06-03.28   270
+=XCI7565  PENVILLE                         XCI    44-03-01.62  079-37-12.55   231
+=XCI7567  GRAND VALLEY                     XCI    43-52-03.00  080-22-45.01   472
+=XCI7568  HOPEVILLE                        XCI    44-07-27.67  080-31-29.68   491
+=XCI7570  WOODVILLE                        XCI    44-23-59.65  078-59-36.66   291
+=XCI7571  BALLYDUFF POP                    XCI    44-07-55.49  078-38-30.94   396
+=XCI7572  LINDSAY TELUS POP                XCI    44-18-53.42  078-42-50.36   270
+=XCI7578  GLENARM                          XCI    44-29-41.68  078-51-28.35   285
+=XCI7579  HIAWATHA                         XCI    44-10-43.32  078-13-10.92   229
+=XCI7611  CONN                             XCI    44-00-53.90  080-34-33.55   475
+=XCI7612  COULSON                          XCI    44-37-32.58  079-35-09.87   296
+=XCI7613  CRAIGHURST POP                   XCI    44-30-47.32  079-42-48.99   286
+=XCI7621  HILLSDALE                        XCI    44-34-23.10  079-46-49.20   291
+=XCI7633  SPEEDSIDE                        XCI    43-39-25.66  080-16-29.98   385
+=XCI7634  THORNTON                         XCI    44-10-41.72  079-48-01.20   242
+=XCI7640  MOUNT FOREST POP                 XCI    43-57-53.35  080-43-06.00   430
+=XCI7653  CEYLON SOUTH POP                 XCI    44-13-38.00  080-35-23.09   487
+=XCI7664  ARKELL TOWER                     XCI    43-31-52.09  080-09-41.58   355
+=XCI7683  THUNDER BRIDGE                   XCI    44-22-50.16  078-45-25.56   265
+=XCI7727  AYR  FS ELEVATOR                 XCI    43-18-07.38  080-28-02.53   297
+=XCI7729  PINNACLE POP                     XCI    43-22-52.50  080-24-43.27   341
+=XCI7741  HUNTINGFORD                      XCI    43-11-08.62  080-47-13.05   321
+=XCI7844  EGBERT                           XCI    44-15-09.65  079-42-39.31   296
+=XCI7845  CLEARVIEW EAST                   XCI    44-21-47.93  080-04-53.97   284
+=XCI7847  MIDLAND BELL POP                 XCI    44-43-52.26  079-55-40.46   300
+=XCI7848  METZ SOUTH                       XCI    43-45-36.06  080-25-57.30   447
+=XCI7849  PETHERTON                        XCI    43-52-50.51  080-34-55.79   460
+=XCI7893  RATHBURN                         XCI    44-37-29.50  079-16-31.82   240
+=XCI7894  MUD LAKE                         XCI    44-41-31.49  079-16-00.66   239
+=XCI7914  FERGUS EAST POP                  XCI    43-42-10.32  080-18-36.05   420
+=XCI7918  GOWANSTOWN                       XCI    43-46-55.52  080-53-17.66   402
+=XCI7921  MEADOWLARKE STABLES              XCI    43-41-03.53  080-05-17.01   395
+=XCI7922  CEDAR VALLEY                     XCI    43-45-53.31  080-10-38.38   439
+=XCI7923  WALLENSTEIN DORKING              XCI    43-38-51.03  080-44-29.58   406
+=XCI7926  PRICES CORNER                    XCI    43-50-19.62  080-15-43.28   471
+=XCI7944  BRECHIN POP                      XCI    44-32-28.67  079-10-21.58   235
+=XCI7949  WASAGA BEACH POP                 XCI    44-25-43.32  080-01-44.80   204
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  10
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=XCI7958  VASEY                            XCI    44-41-11.20  079-44-59.01   292
+=XCI7959  MOUNT ST LOUIS                   XCI    44-36-38.20  079-41-46.42   344
+=XCI7960  MIDHURST                         XCI    44-28-19.02  079-42-40.23   293
+=XCI7965  IVY                              XCI    44-17-59.16  079-45-33.98   292
+=XCI7966  EDENVALE                         XCI    44-28-09.86  079-54-25.35   214
+=XCI7980  BOURDAGES CORNER                 XCI    46-43-46.34  084-18-54.31   211
+=XCI7983  BAYVIEW PARK                     XCI    44-51-51.59  079-48-28.33   185
+=XCI7990  LAVIGNE                          XCI    46-20-02.16  080-10-07.28   210
+=XCI7995  JANETVILLE CREEK                 XCI    44-15-19.23  078-44-38.69   255
+=XCI8001  SERPENT MOUNDS                   XCI    44-12-39.25  078-09-22.50   203
+=XCI8003  PRECIOUS CORNER                  XCI    44-00-07.00  078-13-41.60   140
+=XCI8031  MORRISH                          XCI    43-58-08.43  078-22-24.76   133
+=XCI8088  CARLYON                          XCI    44-45-02.82  079-30-56.49   200
+=XCI8125  RIDGE ROAD W                     XCI    44-27-58.15  079-31-36.56   270
+=XCI8144  STARR S BEACH                    XCI    44-13-19.31  078-50-30.20   260
+=XCI8151  MORGANSTON                       XCI    44-06-39.66  077-52-45.50   211
+=XCI8152  MEYERSBURG                       XCI    44-15-08.96  077-47-07.40   143
+=XCI8160  ELDON                            XCI    44-30-31.10  079-01-14.04   271
+=XCI8170  CHESLEY XCI POP                  XCI    44-18-38.90  081-05-48.05   288
+=XCI8191  CODRINGTON XCI                   XCI    44-11-22.96  077-46-51.34   125
+=XCI8193  HEALEY FALLS                     XCI    44-21-50.65  077-47-44.11   232
+=XCI8213  CANNING XCI                      XCI    43-11-53.23  080-29-26.76   275
+=XCI8243  ONROUTE  PORT HOPE               XCI    43-56-31.16  078-25-53.04   166
+=XCI8246  INVERHAUGH XCI                   XCI    43-38-15.86  080-27-17.68   367
+=XCI8287  HAVELOCK XCI                     XCI    44-28-05.20  077-50-40.15   219
+=XCI8300  CARGILL MITCHELL                 XCI    43-27-18.87  081-10-49.86   345
+=XCI8337  FIVE CORNERS                     XCI    44-19-04.49  078-14-12.32   209
+=XCI8339  MOLESWORTH XCI                   XCI    43-46-32.94  081-03-20.83   366
+=XCI8340  COLD SPRING                      XCI    44-03-40.67  078-13-23.08   300
+=XCI8341  BRAEMAR NORTH XCI                XCI    43-13-54.59  080-51-04.82   366
+=XCI8355  BRAUND PORT                      XCI    44-15-23.05  078-19-08.23   220
+=XCI8374  VANHALTEREN.CA                   XCI    44-03-33.52  078-28-25.31   246
+=XCI8784  IG NETWORKS - NITEL - TIVERTON   XCI    44-14-59.93  081-23-01.81   270
+=XCIN7924 BOSWORTH                         XCI    43-47-54.78  080-39-52.62   444
+=XCIP29   ROCKFORD POP                     XCI    44-32-17.77  080-55-05.13   275
+=XCIP62   BALTIMORE                        XCI    44-04-23.40  078-08-39.50   342
+=XCIP64   SAINT ELMO                       XCI    45-00-48.15  079-23-30.48   259
+=XCIS104  HUNTSVILLE POP                   XCI    45-19-14.92  079-13-27.26   361
+=XCIS106  MELISSA                          XCI    45-23-45.50  079-14-47.90   396
+=XCIS126  WINGHAM POP                      XCI    43-53-59.99  081-19-06.02   321
+=XCIS127  BLUEVALE                         XCI    43-53-42.77  081-13-06.03   339
+=XCIS128  LUCKNOW                          XCI    43-57-54.91  081-28-28.91   310
+=XCIS13   WHIPPOORWILL BAY POP             XCI    45-01-22.64  081-18-36.58   204
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  11
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+=XCIS133  ESPANOLA POP                     XCI    46-14-53.30  081-45-10.52   210
+=XCIS134  MCKERROW                         XCI    46-17-07.08  081-47-51.00   297
+=XCIS146  MCVICAR                          XCI    45-09-36.00  081-29-45.05   215
+=XCIS15   SPRY                             XCI    44-56-56.72  081-19-51.58   200
+=XCIS152  PIRATES COVE POP                 XCI    45-43-45.70  082-09-02.30   233
+=XCIS154  SANDFIELD                        XCI    45-41-30.65  082-03-39.55   249
+=XCIS16   PIKE BAY                         XCI    44-52-50.85  081-19-56.81   180
+=XCIS167  ROSEGROVE                        XCI    48-04-27.48  080-03-43.92   290
+=XCIS168  CROOKED CREEK                    XCI    47-58-39.40  080-02-30.43   296
+=XCIS170  SHANIKO POP                      XCI    48-07-57.21  080-03-48.13   330
+=XCIS30   CLINTON POP                      XCI    43-36-44.11  081-31-15.78   296
+=XCIS31   EGMONDVILLE                      XCI    43-32-32.79  081-22-17.72   315
+=XCIS59   SUCKER GUT BAY                   XCI    47-14-50.94  079-45-09.43   411
+=XCIS63   BUTTERMILK HILL POP              XCI    46-45-58.33  084-20-36.99   306
+=XCIS64   BELLEVUE                         XCI    46-42-46.50  084-13-28.75   446
+=XCIS67   NEWHOLM                          XCI    45-13-34.40  079-07-15.29   396
+=XCIS70   GOOSE ROCK POP                   XCI    44-51-47.63  079-20-04.56   255
+=XCIS71   RILEY LAKE                       XCI    44-50-36.35  079-12-27.72   264
+=XCIS77   MASSEY POP                       XCI    46-12-50.24  082-03-54.33   189
+=XCIS78   MASSEY                           XCI    46-09-27.30  082-06-13.20   233
+=XCIS79   WALFORD                          XCI    46-12-15.15  082-15-22.94   222
+=XCIS81   CACHE BAY POP                    XCI    46-23-19.01  080-00-42.19   222
+=XCIS95   WASHTUB ROCK POP                 XCI    44-48-57.35  079-44-45.31   182
+=XCIS97   ESSA POP                         XCI    44-21-17.18  079-48-41.95   225
+CFB306Z   KIPLING/STEELES                  TERAGO 43-45-12.60  079-35-09.96   152
+CFB307    KPMGT                            TERAGO 43-46-18.26  079-32-33.91   182
+CFD227    AZILDA (300 CARRIERE ST) ON      BRAGG  46-33-27.39  081-06-18.00  1000
+CFD228    SUDBURY (1212 KINGSWAY) ON       BRAGG  46-30-21.70  080-57-49.60  1000
+CFD481    OAK LAKE                         XCI    44-16-37.84  077-30-19.28   225
+CFE529    BARRIE (38 HOOPER RD) ON         768812 44-20-08.10  079-40-29.00   310
+CFE534    BARRIE (93 BERCZY ST) ON         768812 44-23-39.30  079-40-59.10   280
+CFE539    BARRIE (450 BAYFIELD ST) ON      768812 44-24-33.40  079-42-30.70   326
+CFF335    OSHAWA (5201 REGIONAL RD 4) ON   209420 43-57-16.00  078-48-22.00   210
+CFF336    ORONO (POLLARD RD) ON            209420 43-56-54.98  078-37-39.65   124
+CFG236    NORTH BAY (132 IMPERIAL RD) ON   TS0042 46-16-21.04  079-24-34.52   210
+CFG237A   ASTORVILLE (1409 VILLAGE ROAD) O TS0042 46-11-13.00  079-16-43.00   270
+CFG321    NORTH BAY (132 IMPERIAL ROAD) ON TS0042 46-16-21.04  079-24-34.52   210
+CFG322    NORTH BAY (1568 TOWER DRIVE) ON  TS0042 46-21-06.47  079-22-11.93   380
+CFL291    COLUMBIAT - KING ST N            TERAGO 43-28-56.59  080-31-37.46   341
+CFL492    ELMVALE (3833 OLD SECOND RD NORT 768812 44-37-28.20  079-50-18.60   286
+CFL493    HILLSDALE (PART 1  REF.PLAN 51R- 768812 44-34-36.50  079-45-59.40   263
+CFL494    ORILLIA (26 BENNER STREET) ON    768812 44-37-07.86  079-25-38.32   276
+CFL495    SEVERN TOWNSHIP (3385 TELFORD LI 768812 44-41-19.32  079-25-29.71   292
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  12
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CFN711    REPEATER FOR ATSH3               TERAGO 43-17-29.03  079-58-43.52   245
+CFO374    GUHY1                            TERAGO 43-32-27.12  080-18-45.40   346
+CFO854    BLACKT -HESPLER                  TERAGO 43-22-59.71  080-19-16.29   300
+CFP752    WSTB69                           TERAGO 43-27-37.52  080-28-36.70   334
+CFP843    KINT4                            TERAGO 43-29-13.88  080-12-04.80   340
+CFQ676    MILLER LAKE POP                  XCI    45-05-50.45  081-27-02.28   202
+CFS284    COIB1                            TERAGO 43-22-08.75  080-17-10.16   296
+CFS978    WIBA19                           TERAGO 43-52-18.68  079-30-31.14   280
+CFT399    BEVERLY TIRE                     TERAGO 44-20-42.15  079-40-33.43   281
+CFT402    ROYAL VICTORIA HOSPITAL          TERAGO 44-24-50.49  079-39-41.59   261
+CFT734    GEORGETOWN (12842 10 SIDE RD) ON HALTHY 43-36-22.00  079-53-45.00   263
+CFT833    BRANTFORDT                       TERAGO 43-10-15.24  080-15-30.60   234
+CFT892    QUEENT QUEEN ST SOUTH            TERAGO 43-26-49.68  080-29-29.25   335
+CFT893    20 ERB STREET WEST               TERAGO 43-27-54.99  080-31-26.67   328
+CFU348    80 ONTARIO ST N                  TERAGO 43-31-07.61  079-52-50.34   198
+CFU349    MILTONT                          TERAGO 43-28-39.29  079-55-00.92   323
+CFV315    TORONTO (700 ARROW RD) ON        TTCOM  43-44-45.10  079-31-59.10   151
+CFV316    TORONTO (3300 BLOOR ST W) ON     TTCOM  43-38-43.40  079-31-22.10   133
+CFV678    GEORGINA (1 CHURCH STREET) ON    TOGEOR 44-14-40.00  079-28-12.00   244
+CFV679    GEORGINA (5402 OLD HOMESTEAD RD) TOGEOR 44-17-21.00  079-19-59.00   244
+CFW326    REGENT & YORK                    RCTL   46-28-25.51  081-00-37.71   292
+CFW632    VAL THERESE                      RCTL   46-39-27.60  080-59-40.30   293
+CFW687    VICTORIA@LACKNER                 RCTL   43-27-40.67  080-26-28.53   330
+CFW734    YONGE&BIG BAY                    RCTL   44-21-40.69  079-35-16.94   256
+CFW827    ISLINGTON-IRWIN                  TLUSMC 43-43-25.20  079-33-29.30   140
+CFW845    BURLGTN TRNS-453                 TLUSMC 43-19-42.19  079-50-06.34   100
+CFW894    TD CREEKSIDE                     RCTL   43-38-31.01  079-36-35.51   158
+CFW897    KIPLING-ALBION                   TLUSMC 43-44-14.20  079-34-51.30   153
+CFW982TGO ROYAL CENTRE (VAUGHAN)           TERAGO 43-47-35.88  079-31-54.84   204
+CFW982Z   82 MCINTYER DRIVE UNIT 6         TERAGO 43-24-14.39  080-28-34.38   329
+CFW983A   HOMERT-PINNACLE DR               TERAGO 43-22-51.96  080-24-43.92   339
+CFW983B   BLACKT -HESPLER                  TERAGO 43-22-59.71  080-19-16.29   300
+CFW989    WOODBINE/BETHES                  RCTL   43-57-15.64  079-23-29.58   282
+CFX280    SMAN1                            TERAGO 43-52-26.26  079-30-47.21   276
+CFX316    WSTB40                           TERAGO 43-25-01.16  080-26-04.80   325
+CFY408    VILROC POP                       XCI    48-06-35.28  079-15-35.28   296
+CFY409    CHEMINIS                         XCI    48-10-54.48  079-24-14.04   469
+CFY845    SILVER MAPLE                     TERAGO 43-42-43.61  079-43-47.00   220
+CFY846    WALK7                            TERAGO 43-41-29.96  079-52-22.64   268
+CFZ279    BLACKT -HESPLER                  TERAGO 43-22-59.71  080-19-16.29   300
+CFZ280    CAGT1                            TERAGO 43-20-48.34  080-19-03.19   265
+CFZ333    BLOOR TOWER WEST                 TERAGO 43-38-43.22  079-31-22.26   120
+CFZ334    CAGO3                            TERAGO 43-41-42.19  079-27-50.10   156
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  13
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CFZ562    SUNNIDALE WATER TANK             768812 44-28-13.10  080-03-11.52   205
+CFZ563    THE BLUE MOUNTAINS (115 GORD CAN 768812 44-29-32.82  080-19-04.19   453
+CFZ951    HILLSDALE (OLD PENETANGUISHENE R 768812 44-34-36.77  079-45-59.58   273
+CFZ952    HORSESHOE VALLEY (HIGHLAND DR) O 768812 44-32-43.44  079-39-39.49   394
+CFZ962    FIRTHS CORNERS (WILSON RD) ON    768812 44-43-52.60  079-55-11.88   303
+CFZ963    WYEVALE (HIGHWAY 6) ON           768812 44-39-28.32  079-55-42.61   238
+CGA442    SUNDERLAND (32 JANE STREET) ON   RDWD   44-15-59.70  079-04-09.50   284
+CGA998    WHITE OAKS                       TERAGO 43-52-24.00  078-57-51.00    80
+CGB366    MELO28                           TERAGO 43-32-51.86  079-51-26.80   201
+CGB426    PICKERING (3660 SIDELINE 26)) ON RDWD   43-54-51.48  079-08-54.11   223
+CGB427    PICKERING (2145 ROSEBANK RD) ON  RDWD   43-50-33.86  079-08-11.81   151
+CGB468    ROGE192                          TERAGO 43-48-37.33  079-40-19.99   205
+CGB724    KNIGHTSBRIDGE (BRAMPTON)         TERAGO 43-43-05.88  079-42-56.16   209
+CGB789    ALLZ10                           TERAGO 43-24-40.28  080-17-11.07   318
+CGC256A   SCARBOROUGH (50 TOWN CENTRE COUR TS0023 43-46-23.76  079-15-19.04   168
+CGC257A   MARKHAM (3500 STEELES AVE E) ON  TS0023 43-49-03.01  079-20-18.36   180
+CGC257B   MARKHAM (3500 STEELES AVE E) ON  TS0023 43-49-03.20  079-20-18.40   180
+CGC325    AMLI99                           TERAGO 43-27-46.66  080-34-52.80   359
+CGC417    TAVISTOCK (PERTH LINE 29) ON     CONSER 43-19-54.71  080-48-22.61   347
+CGC418    NEW HAMBURG (4010 WILMOT EASTHOP CONSER 43-22-12.00  080-44-18.00   355
+CGC463    SOBE44                           TERAGO 43-21-34.21  080-17-28.15   300
+CGC899    TINY (591 LAFONTAINE RD W) ON    768812 44-44-38.65  080-04-28.88   226
+CGC900    FIRTHS CORNERS (WILSON RD) ON    768812 44-43-51.16  079-55-11.78   302
+CGC944    DELTAT                           TERAGO 43-36-05.43  079-44-32.05   183
+CGD790    AHMIC HARBOUR (BAYVIEW RD / AHMI TS0042 45-39-27.70  079-46-23.30   311
+CGD804    STURGEON FALLS (NIPISSING ST / E TS0042 46-22-28.90  079-55-28.10   212
+CGD818    STIRLING FALLS (SOUTH HORN LAKE  TS0042 45-39-21.10  079-29-20.90   369
+CGD833    PORT ANSON (906 OLD NIPPISSING R TS0042 45-37-24.60  079-36-39.60   328
+CGD834    CEDAR CROFT (CEDAR CROFT RD / AH TS0042 45-38-08.90  079-42-32.80   299
+CGE238    9TH LINE TACC DR                 BMCE   43-32-21.20  079-44-35.30   191
+CGE545    5 EDMONDSON ST                   TERAGO 43-10-05.89  080-14-49.45   223
+CGE547    ST. GEORGE REPEATER / CREATIVE C TERAGO 43-14-18.72  080-16-02.20   244
+CGF316    BDEY185                          TERAGO 43-51-38.57  078-52-20.41    92
+CGF418    TMEN143                          TERAGO 43-42-04.64  079-40-49.78   178
+CGF456    BRANTFORDT                       TERAGO 43-10-15.24  080-15-30.60   234
+CGG223    HDPT1                            TERAGO 43-52-09.14  078-53-56.00    91
+CGG229    IFLY1                            TERAGO 43-52-09.71  078-54-37.34    85
+CGG589    FRYING PAN ISLAND                BELL   45-10-06.18  080-08-05.41   183
+CGG598    LENT ISLAND                      BELL   45-13-35.18  080-08-43.42   183
+CGG599    WAHSOUNE ISLAND                  BELL   45-09-39.18  080-05-47.41   183
+CGG635    GREATER SUDBURY (699 FROOD RD) O BELLMR 46-30-38.70  081-00-23.80   311
+CGG636    GREATER SUDBURY (1212 KINGSWAY)  BELLMR 46-30-16.10  080-58-03.70   345
+CGG649    TAAN1                            TERAGO 43-42-48.76  079-39-28.04   175
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  14
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CGG782    VTRL116                          TERAGO 43-47-53.82  079-45-48.96   238
+CGG885    PLMG6                            TERAGO 43-42-54.00  079-41-13.78   188
+CGH626    DSCT6                            TERAGO 43-25-09.89  080-22-56.23   315
+CGH647    ITEL168                          TERAGO 43-42-04.65  079-35-51.42   165
+CGH666    DON VALLEY                       TERAGO 43-42-57.96  079-19-50.88   121
+CGH667    ROGE108                          TERAGO 43-43-41.00  079-17-42.00   160
+CGI369    HYPC8                            TERAGO 43-32-32.69  080-19-06.75   346
+CGI569A   SCARBOROUGH (18 LEE CENTRE DR) O TS0008 43-46-51.45  079-14-54.87   160
+CGI571    MARKHAM (3500 STEELES) ON        TS0008 43-49-03.02  079-20-18.14   180
+CGI992    610 APPLEWOOD CRESCENT           TERAGO 43-47-58.58  079-32-18.11   205
+CGJ450    THLS5                            TERAGO 43-36-22.33  079-47-35.96   209
+CGJ530    STMT6                            TERAGO 43-19-43.09  080-24-12.25   318
+CGJ571    DUFFERIN/FINCH RPT               TERAGO 43-46-04.08  079-28-27.12   201
+CGJ572    PLANCHET TOWER                   TERAGO 43-49-12.20  079-30-00.20   201
+CGJ776    ANCC1                            TERAGO 43-52-17.81  079-30-46.49   272
+CGK510    KJBC53                           TERAGO 43-21-51.28  080-22-42.88   306
+CGK566    BLACKT -HESPLER                  TERAGO 43-22-59.71  080-19-16.29   300
+CGK567    ROGE89                           TERAGO 43-24-36.60  080-17-34.20   320
+CGK747    NORTH BAY (132 IMPERIAL RD) ON   TS0042 46-16-21.40  079-24-33.91   210
+CGK748A   NOSBONSING (433 BIG MOOSE RD) ON TS0042 46-13-03.10  079-14-19.20   282
+CGK748B   CORBEIL (433 BIG MOOSE RD) ON    TS0042 46-13-03.11  079-14-19.21   280
+CGL278    ARISS                            XCI    43-35-31.77  080-21-16.57   361
+CGL328    MAGNETAWAN (CEDAR CROFT RD) ON   TS0042 45-38-08.88  079-42-32.76   299
+CGL330A   AHMIC HARBOUR (BAYVIEW RD / AHMI TS0042 45-39-27.70  079-46-23.30   311
+CGL330B   MAGNETAWAN (AHMIC LAKE RD) ON    TS0042 45-39-28.08  079-46-23.52   311
+CGL335    DUNCHURCH (193 ON-520) ON        TS0042 45-40-18.00  079-50-06.70   292
+CGL357    BOOTH LANDING (RIVER RD / GOLF C TS0042 46-09-52.70  079-12-49.20   291
+CGL408    WINTERBOURNE                     XCI    43-33-05.84  080-28-17.99   334
+CGL410    CHISHOLM (2847 CHISWICK LINE) ON TS0042 46-06-51.57  079-10-40.66   294
+CGM332    BLACKSTOCK (132 GREENSBORO DR.)  RDWD   44-06-55.00  078-49-42.00   287
+CGM342    BURKETON (2173 CONCESSION RD 9)  RDWD   44-01-47.00  078-47-10.00   295
+CGM344    BOWMANVILLE (PORT DARLINGTON RD) RDWD   43-53-27.00  078-39-45.00    80
+CGM345    ORONO (24 MILL LANE) ON          RDWD   43-59-10.00  078-37-07.00   185
+CGM347    NEWCASTLE (3742 HIGHWAY 2) ON    RDWD   43-55-21.00  078-34-07.00   110
+CGM348    NEWCASTLE (5 LAKEBREEZE DRIVE) O RDWD   43-53-46.00  078-34-50.00    78
+CGM354    TORONTO (10 SAN ROMANOWAY) ON    ICASYS 43-45-30.00  079-31-00.00   177
+CGM434    ECHO BAY                         BMCE   46-29-43.44  084-01-27.48   245
+CGM521    PARIS (179 GRANDVILLE CIR) ON    GEDSB  43-10-45.88  080-23-41.35   274
+CGM524    GLEN MORRIS (522 GLEN MORRIS RD  GEDSB  43-16-23.16  080-20-39.95   283
+CGM636    BURSQT                           TERAGO 43-19-57.36  079-48-31.32    91
+CGM760    BURLINGTON BRIDGE                RCTL   43-18-08.90  079-47-59.80    77
+CGM904    NOELVILLE (ON0203) ON            TS0042 46-09-11.04  080-25-59.00   213
+CGM913    NORTH BAY (1568 TOWER DRIVE) ON  TS0042 46-21-06.54  079-22-11.95   380
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  15
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CGM918    RED BRIDGE (114 PIONEER RD) ON   TS0042 46-25-22.33  079-13-53.54   320
+CGM997    NORTH BAY (1164 DEVONSHIRE AVE)  TS0042 46-19-27.00  079-27-15.00   216
+CGM998    NORTH BAY (371 CEDAR HEIGHTS RD) TS0042 46-20-47.00  079-27-17.00   309
+CGN495    MAXG34                           TERAGO 43-29-42.59  080-13-17.25   327
+CGN507    TEN                              TERAGO 43-19-57.50  080-26-54.64   338
+CGN621    HARLEY (964027 DEVELOPMENT RD) O QUANTX 47-38-21.54  079-40-46.75   259
+CGP286    PELG1                            TERAGO 43-22-41.68  080-21-43.26   304
+CGP523B   MAGNETAWAN (208 ON-510) ON       TS0042 45-40-36.10  079-38-33.00   320
+CGP715    TINY (850 CONCESSION 19 WEST) ON 768812 44-46-07.83  080-07-33.85   220
+CGP716    CHRISTIAN ISLAND (11 OGEMAA MIIK 768812 44-49-14.80  080-10-29.60   180
+CGQ400    ROGE105                          TERAGO 43-24-48.70  080-22-39.00   312
+CGQ421    55 TRILLER                       TERAGO 43-38-23.99  079-26-36.92    85
+CGQ924    HOPE10                           TERAGO 43-33-13.97  079-51-04.20   199
+CGR242    KNIGHTSBRIDGE (BRAMPTON)         TERAGO 43-43-05.88  079-42-56.16   209
+CGS272    SIMCOE BLOCK BRACEBRIDGE         XCI    45-01-09.95  079-17-57.62   257
+CGS323    HILLSIDE                         RCTL   45-22-37.12  078-59-35.25   471
+CGS348    RICHMOND HILL (15 WERTHELM CRT)  ICASYS 43-50-40.00  079-23-07.00   206
+CGS379    MT.PLEASANT&DAVI                 RCTL   43-41-56.12  079-23-30.88   150
+CGS383    350 BLOOR                        RCTL   43-40-20.31  079-22-44.08   115
+CGS395    SPADINA/DUNDAS                   RCTL   43-39-12.21  079-23-51.28    97
+CGS397    RICHMOND & JOHN                  RCTL   43-39-04.01  079-23-25.58    92
+CGS448    PORT ELGIN TOWN                  RCTL   44-26-10.60  081-23-18.60   202
+CGS464    ROYAL YORK/DUNAS                 RCTL   43-39-38.60  079-31-05.94   126
+CGS468    401 & WARDEN                     RCTL   43-46-20.00  079-17-57.20   180
+CGS469    401&MIDLAND                      RCTL   43-46-36.01  079-16-29.77   166
+CGS475    KINGSTON RD&MIDL                 RCTL   43-42-45.89  079-14-51.54   162
+CGS656    BDEY112                          TERAGO 43-22-05.80  080-17-11.08   297
+CGS854    GEORGINA (26953 WOODBINE AVENUE) TOGEOR 44-17-58.34  079-27-52.45   230
+CGS857    GEORGINA (5 GREW BOULEVARD) ON   TOGEOR 44-18-53.89  079-22-00.34   234
+CGS858    GEORGINA (5402 OLD HOMESTEAD ROA TOGEOR 44-16-37.99  079-21-03.74   260
+CGS905    COPPER CLIFF (18 RING ST) ON     VALE   46-28-45.10  081-03-05.50   310
+CGS906    COPPER CLIFF (RR 30 / RR 55) ON  VALE   46-28-02.60  081-04-45.20   315
+CGS907    CREIGHTON (GEORGE ST / MARY ST)  VALE   46-27-32.60  081-10-52.70   350
+CGT694    MINN1                            TERAGO 43-32-38.31  080-17-26.80   340
+CGT784    DLEC31                           TERAGO 43-25-45.68  080-28-24.66   320
+CGU229    GOEM1                            TERAGO 43-24-12.23  080-23-06.41   305
+CGU269    LASALLE & BARRYDOWNE             RCTL   46-31-21.65  080-56-41.57   268
+CGU396    MACD1                            TERAGO 43-25-14.73  080-22-23.63   311
+CGU668    MOOREFIELD POP                   XCI    43-44-08.20  080-46-02.23   425
+CGU670    BELWOOD                          XCI    43-48-05.94  080-20-04.08   465
+CGU672    ARTHUR GE                        XCI    43-49-36.92  080-30-53.76   468
+CGU677    STRATFORD AUCTION HOUSE POP      XCI    43-20-42.87  080-59-56.82   365
+CGU732    DUNCAN                           XCI    44-24-45.93  080-28-31.36   451
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  16
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CGU744    BOWMANVILLE                      BMCE   43-53-19.60  078-43-06.80   110
+CGU779    WELLINGTON NORTH                 XCI    43-56-05.90  080-35-28.38   480
+CGU785    MINTO DRIVE                      XCI    44-34-46.63  081-03-01.80   255
+CGU792    GIBRALTAR                        XCI    44-28-47.66  080-20-59.57   516
+CGV207    ALSACE (2640 ALSACE RD) ON       TS0042 46-00-53.00  079-32-41.00   334
+CGV208    COMMANDA (4304 ALSACE RD) ON     TS0042 45-57-34.00  079-35-58.00   302
+CGV209    FARLEYS CORNERS (5419 HWY 522) O TS0042 45-59-00.00  079-39-26.00   318
+CGV274    HAMPSTEAD                        XCI    43-26-49.56  080-51-45.78   380
+CGV279    SHAKESPEARE                      XCI    43-21-19.73  080-50-16.68   361
+CGV281    ROCKLYN                          XCI    44-27-31.50  080-38-05.31   430
+CGV282    CHATSWORTH EAST                  XCI    44-28-01.60  080-49-43.93   361
+CGV285    VALENS                           XCI    43-24-25.03  080-09-22.59   289
+CGV301B   STURGEON FALLS (9 VAILLANCOURT R TS0042 46-25-39.60  079-55-52.90   260
+CGV303    MONETVILLE                       RCTL   46-18-17.00  080-16-33.00   212
+CGV353    KLEINBERGT                       TERAGO 43-51-09.72  079-41-33.81   227
+CGV382    MOUNTAIN LAKE                    XCI    44-43-33.86  081-00-06.11   266
+CGV409    ABERFOYLE                        XCI    43-28-49.98  080-07-23.46   335
+CGV425    BORNHOLM                         XCI    43-32-05.29  081-08-51.92   351
+CGV434    OSPRINGE                         XCI    43-42-14.24  080-11-10.92   424
+CGV435    LITTLE LAKE                      XCI    43-26-11.65  080-15-53.39   310
+CGV454    PORT CARLING (3841 HWY 118 E) ON TS0042 45-05-43.00  079-36-09.00   271
+CGV460    HOLSTEIN                         XCI    44-03-18.82  080-45-42.11   414
+CGV461    TORRANCE (2684 HWY 169) ON       TS0042 44-59-29.00  079-34-33.00   243
+CGV518    MAPLE GROVE                      XCI    44-01-57.31  080-24-39.93   496
+CGV762Z   ELMIRA                           TERAGO 43-36-09.63  080-33-03.09   355
+CGV939    ELLIOT LAKE (285 FIRE TOWER RD)  CCELLT 46-23-16.00  082-37-15.00   440
+CGV940    ELLIOT LAKE (803 STANROCK RD) ON CCELLT 46-27-04.00  082-33-40.00   353
+CGV956    STONYWOOD                        XCI    43-57-42.20  080-28-57.15   495
+CGV964    COFFIN HILL                      XCI    44-40-03.05  080-49-14.85   276
+CGV966    MAXWELL                          XCI    44-16-41.10  080-21-42.58   536
+CGV967    MCINTYRE                         XCI    44-18-51.85  080-17-32.20   520
+CGW559    ITEL71                           TERAGO 43-29-14.54  080-11-52.27   342
+CGX358    COLUMBIAT - KING ST N            TERAGO 43-28-56.59  080-31-37.46   341
+CGX362    KJBC7                            TERAGO 43-28-08.69  080-25-42.69   310
+CGX896    LULU7                            TERAGO 43-32-24.64  079-50-05.68   195
+CGY427    BIEMANS CORNERS                  XCI    44-03-13.39  080-53-58.05   358
+CGY458    HALTON HILLS (43 ALICE STREET) O HALTHY 43-37-59.00  080-02-28.00   352
+CGY464    ACTON (13417 5TH LINE) ON        HALTHY 43-39-26.00  080-00-26.00   361
+CGY472    NORTH BAY HOSPITAL               RCTL   46-20-04.90  079-30-05.40   215
+CGY662    CNLN19                           TERAGO 43-51-13.72  078-52-45.44    87
+CGY676    ELLIOT LAKE (255 HWY 108) ON     CCELLT 46-23-11.00  082-38-44.00   315
+CGY682    ELLIOT LAKE(755 DUNLOP SHORES RD CCELLT 46-29-26.00  082-43-35.00   420
+CGY796B   SUNDRIDGE (28 MUSKOKA RD) ON     TS0042 45-44-45.90  079-25-10.30   380
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  17
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CGY810    NEW LISKEARD (863169 UNO PARK RD QUANTX 47-35-08.02  079-39-11.40   255
+CGY945    HWY 401/MAVIS RD                 RCTL   43-37-08.00  079-42-23.30   187
+CGY980    TWINTOWERT                       TERAGO 43-33-21.83  080-16-21.17   335
+CGZ415    ST MARYS CEMENT                  BMCE   43-52-57.50  078-42-07.70    84
+CHA664    KNIGHTSBRIDGE (BRAMPTON)         TERAGO 43-43-05.88  079-42-56.16   209
+CHB679    FTN                              TERAGO 43-27-55.65  080-24-03.54   315
+CHB746A   MARKHAM ( 7163 YONGE ST ) ON     TS0052 43-48-10.38  079-25-14.75   192
+CHB747    MARKHAM ( 3500 STEELES  AVE E) O TS0052 43-49-02.94  079-20-18.74   180
+CHB968    MASG11                           TERAGO 43-36-50.50  079-30-52.34   101
+CHC627    SUNH20                           TERAGO 43-33-20.00  079-51-17.00   199
+CHC628    MILTONT                          TERAGO 43-28-39.29  079-55-00.92   323
+CHD247    BIGT3                            TERAGO 43-20-03.47  080-26-11.34   321
+CHD561    TRAX20                           TERAGO 43-40-30.73  079-41-07.24   181
+CHD607    SHEA1                            TERAGO 43-29-19.98  080-12-12.84   341
+CHD608    TINY (CONCESSION RD 19 & TINY BE TS0027 44-46-06.38  080-07-35.54   223
+CHD611    TINY (591 LAFONTAINE RD W) ON    TS0027 44-44-39.08  080-04-28.56   228
+CHD843    FRON160                          TERAGO 43-51-42.38  078-52-51.66    90
+CHD877    LULU9                            TERAGO 43-49-44.00  079-41-16.00   218
+CHE243    EXEE123                          TERAGO 43-15-00.79  079-45-41.28    79
+CHF237    DLEC49                           TERAGO 43-20-03.44  080-26-17.96   320
+CHF279    LEGR10                           TERAGO 43-47-34.33  079-39-42.96   200
+CHF560    ROGE162                          TERAGO 43-43-17.71  079-39-54.02   176
+CHG232    HWY 407/MISSISSAUGA              RCTL   43-37-01.50  079-46-06.60   190
+CHG285    VALENTIA POP                     XCI    44-16-27.76  078-51-10.07   276
+CHG375    CARNARVON                        RCTL   45-02-36.00  078-42-34.00   364
+CHG436    COAS22                           TERAGO 43-45-39.55  079-47-53.89   262
+CHG444    PIGEON LAKE                      XCI    44-26-42.67  078-31-59.06   284
+CHG482    OTR0549                          GLW    43-47-46.93  079-25-32.23   198
+CHG521    ZION                             XCI    43-58-11.40  078-26-40.48   197
+CHG647    SUSS1                            TERAGO 43-32-03.05  080-19-22.05   340
+CHG697    MCCOWAN/HIGHWAY 7                TERAGO 43-52-00.12  079-17-35.16   174
+CHG711    OTR0294                          GLW    43-49-31.08  079-25-23.88   184
+CHG757    OTR0275                          GLW    43-40-14.52  079-27-12.96   127
+CHG776    OTR0182                          GLW    43-43-11.99  079-36-12.99   161
+CHG796    WEST MALL ONE                    TERAGO 43-37-29.91  079-33-29.30   122
+CHG803    OTR0315                          GLW    43-47-15.97  079-23-29.54   180
+CHG804    OTR0504                          GLW    43-16-25.56  079-51-27.67    94
+CHG809    OTR0048-OLD                      GLW    43-21-05.00  079-50-05.24   146
+CHG839    OTR0527                          GLW    43-21-50.20  079-44-16.40    85
+CHG840    OTR0238                          GLW    43-42-29.77  079-30-15.98   123
+CHG842    OTR0281                          GLW    43-42-06.80  079-26-29.29   170
+CHG843    OTR0620                          GLW    43-19-40.84  079-47-27.71    84
+CHG860    TWINTOWERT                       TERAGO 43-33-21.83  080-16-21.17   335
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  18
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CHG861    OTR0392                          GLW    43-52-17.00  079-01-21.90   118
+CHG862    POLC1                            TERAGO 43-31-54.59  080-18-38.33   340
+CHG869    OTR0111                          GLW    43-43-17.00  079-43-09.00   209
+CHG886    OTR0525                          GLW    43-18-10.69  079-50-55.32    92
+CHG888    OTR0038                          GLW    43-14-15.00  079-52-35.04   202
+CHG891    OTR0098                          GLW    43-36-09.86  079-44-32.32   186
+CHG895    OTR0532                          GLW    43-21-21.99  079-46-09.99    94
+CHG897    OTR0193                          GLW    43-38-34.61  079-35-32.32   141
+CHG899    OTR0083                          GLW    43-41-24.72  079-45-38.20   212
+CHG906    OTR0351                          GLW    43-46-56.28  079-17-29.98   175
+CHG913    OTR0518                          GLW    43-47-11.04  079-11-40.20   123
+CHG925    OTR0157                          GLW    43-39-24.99  079-39-03.99   169
+CHG928    OTR0169                          GLW    43-42-55.00  079-37-51.99   160
+CHG931    OTR0192                          GLW    43-45-22.90  079-35-14.71   147
+CHI430    DPARKT                           TERAGO 43-44-32.81  079-41-18.24   190
+CHI801B   TORONTO (45 PARLIAMENT ST) ON    TS0023 43-39-03.63  079-21-41.29    76
+CHJ552    BRMM1                            TERAGO 43-45-28.81  079-47-38.46   254
+CHJ973    HAVELOCK (805 COUNTY RD 46) ON   TS0064 44-28-00.50  077-54-18.10   227
+CHJ975    HAVELOCK (6830 HIGHWAY 7) ON     TS0064 44-26-32.90  077-49-44.70   206
+CHK299    OTR0199                          GLW    43-39-25.03  079-34-13.77   145
+CHK303    OTR0117                          GLW    43-38-58.04  079-42-13.57   202
+CHK600    OTR0266                          GLW    43-41-31.49  079-28-05.27   160
+CHK601    OTR0284                          GLW    43-39-36.36  079-26-09.24   114
+CHK650    OTR0162                          GLW    43-31-44.30  079-39-01.90   123
+CHK657    OTR0334                          GLW    43-42-56.99  079-20-09.99   129
+CHK661    OTR0353                          GLW    43-43-33.50  079-18-13.30   152
+CHK667    OTR0269                          GLW    43-47-30.27  079-26-47.04   204
+CHK672    OTR0286                          GLW    43-51-26.90  079-26-06.20   210
+CHK673    OTR0519                          GLW    43-52-58.50  078-54-52.68   110
+CHK679    OTR0265                          GLW    43-59-29.80  079-27-59.60   264
+CHK683    OTR0387                          GLW    43-50-00.99  079-05-17.00    90
+CHK690    OTR0336                          GLW    43-45-17.35  079-19-59.63   161
+CHK692    OTR0320                          GLW    43-43-17.65  079-22-29.89   143
+CHK695    OTR0382                          GLW    43-48-16.00  079-10-12.30   127
+CHK697    ROCKY PARK CAMP                  BMCE   44-13-54.84  080-50-27.24   366
+CHK698    DLEC67                           TERAGO 43-25-35.13  080-28-19.08   317
+CHK700    OTR0395                          GLW    43-52-26.22  078-57-52.05    90
+CHK704    OTR0528                          GLW    43-23-54.30  079-42-20.90    82
+CHK706    OTR0190                          GLW    43-41-23.30  079-35-26.00   160
+CHK735    OTR0140                          GLW    43-34-39.00  079-40-57.63   160
+CHK736    OTR0094                          GLW    43-34-29.14  079-44-29.00   190
+CHK756    OTR0273                          GLW    43-52-08.46  079-27-00.66   227
+CHK758    OTR0350                          GLW    43-40-42.66  079-17-55.68   124
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  19
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CHK765    OTR0062                          GLW    43-34-15.37  079-49-55.35   198
+CHK777    OTR0232                          GLW    43-50-06.00  079-30-59.76   221
+CHK785    OTR0037                          GLW    43-39-02.16  079-52-50.88   233
+CHK786    OTR0627                          GLW    43-38-59.99  079-55-27.99   241
+CHK789    OTR0060                          GLW    43-24-39.60  079-48-28.08   154
+CHK792    ROGE159                          TERAGO 43-42-09.31  079-39-55.73   171
+CHK802    OTR0524                          GLW    43-13-29.46  079-53-53.66   224
+CHK806    OTR0375                          GLW    43-52-08.94  079-13-44.58   184
+CHK928    OTR0148                          GLW    43-30-24.12  079-40-09.37   150
+CHK973    OTR0290                          GLW    43-53-07.00  079-26-31.99   240
+CHK974    OTR0553                          GLW    43-54-58.75  079-28-35.08   320
+CHK975    OTR0408                          GLW    43-55-17.00  078-51-15.99   116
+CHK976    OTR0547                          GLW    43-52-11.80  078-51-12.20   100
+CHL247    OTR0145                          GLW    43-26-37.30  079-40-34.24    90
+CHL270    OTR0413                          GLW    43-54-26.89  078-48-27.72   133
+CHL274    OTR0154                          GLW    43-45-45.58  079-39-37.79   182
+CHL283    OTR0099                          GLW    43-44-48.84  079-44-40.20   241
+CHL288    OTR0142                          GLW    43-44-32.80  079-41-18.26   186
+CHL329    ORANGEVILLE NORTH                RCTL   43-56-23.83  080-06-55.56   449
+CHL390    OTR0536                          GLW    43-27-41.87  079-41-28.29   135
+CHL392    OTR0078                          GLW    43-43-39.60  079-47-47.60   246
+CHL474    OTR0166                          GLW    43-44-46.63  079-38-05.56   170
+CHL478    OTR0626                          GLW    43-30-20.16  079-53-05.10   200
+CHL491    SCAR H BIRCHMOUNT                RCTL   43-48-06.00  079-18-32.00   179
+CHL508    GTAA TERMINAL 1/3                RCTL   43-40-58.21  079-36-39.95   171
+CHL512    EGLIGTON & LAIR                  RCTL   43-42-47.00  079-21-58.00   135
+CHL579    COLUMBIAT - KING ST N            TERAGO 43-28-56.59  080-31-37.46   341
+CHL680    TORONTO (4 FOREST LANEWAY) ON    TORHYD 43-45-45.00  079-24-36.00   171
+CHL682    BRESLAU                          XCI    43-29-47.01  080-21-59.58   335
+CHL684    WALLENSTEIN                      XCI    43-35-17.21  080-36-40.49   390
+CHL685    TORONTO (3077 WESTON ROAD) ON    TORHYD 43-43-56.00  079-32-13.00   137
+CHL688    TORONTO (1300 ISLINGTON AVE) ON  TORHYD 43-38-59.00  079-31-36.00   119
+CHL726    PAISLEY                          XCI    44-20-16.36  081-14-47.51   272
+CHL776    BRITANNIA & APPLEBY              RCTL   43-26-46.00  079-51-04.40   185
+CHL783    TRAFALGAR & RR9                  RCTL   43-35-36.90  079-52-51.80   246
+CHL888    HWY 50 & RUTHERFORD RD           RCTL   43-48-13.91  079-39-55.73   202
+CHL983    MCCOWAN/SHEPPARD 360 PITFIELD RD TERAGO 43-47-16.85  079-15-31.75   169
+CHL984    LESLIE &SHEPPARD                 RCTL   43-46-10.40  079-21-45.90   139
+CHM552    COMW50                           TERAGO 43-49-20.82  079-14-13.14   170
+CHM694    GOGAMA (COTE MINE - WEE DUCK REL IAMGOL 47-32-42.53  081-56-35.34   377
+CHM698    GOGAMA (COTE MINE - MRA TWR) ON  IAMGOL 47-31-14.24  081-55-41.58   411
+CHM702    GOGAMA (MESOMIKENDA LAKE RD / ON IAMGOL 47-33-22.20  081-53-24.00   396
+CHM704    GOGAMA (MESOMIKENDA LAKE RD / ON IAMGOL 47-30-50.70  081-53-57.80   411
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  20
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CHM705    GOGAMA (MESOMIKENDA LAKE RD / ON IAMGOL 47-33-51.88  081-55-21.47   396
+CHM706    GOGAMA (BAGSVERD LAKE - SOUTH AR IAMGOL 47-33-49.90  081-56-47.72   396
+CHM711    COTE MINE - TMF TWR              IAMGOL 47-34-03.55  081-58-35.27   442
+CHM714    COTE MINE - CONST TWR            IAMGOL 47-33-51.88  081-55-21.46   396
+CHM725    COTE MINE-EAST PIT TOWER         IAMGOL 47-32-59.44  081-55-35.13   390
+CHM758    GLOI21                           TERAGO 43-49-56.49  079-31-27.48   215
+CHN203    SUNH22                           TERAGO 43-47-35.88  079-38-43.53   191
+CHN259    SCEL6                            TERAGO 43-42-17.10  079-34-20.58   160
+CHO217    EXEE139                          TERAGO 43-28-13.59  080-27-04.91   321
+CHO341    MELO21                           TERAGO 43-51-53.37  078-53-09.86    91
+CHO465    TMEN181                          TERAGO 43-51-28.30  078-52-49.64    90
+CHP946    DUNDAS/DON VALLEY PARKWAY        TERAGO 43-39-55.29  079-20-41.42    80
+CHP947    ROYN7                            TERAGO 43-37-26.68  079-22-13.58    70
+CHT354    COMK132                          TERAGO 43-31-59.72  079-49-44.36   194
+CHT666    PLGP7                            TERAGO 43-25-37.21  080-22-17.70   310
+CHT771    MERU4                            TERAGO 43-33-05.69  079-41-17.68   158
+CHT803    THSC2                            TERAGO 43-39-23.74  079-36-55.88   160
+CHT935    ITEL558                          TERAGO 43-41-29.99  079-39-15.37   168
+CHT941    COMK134                          TERAGO 43-49-28.08  079-31-30.05   215
+CHU242    NORTH BAY (1568 TOWER DRIVE) ON  TS0042 46-21-06.48  079-22-11.93   382
+CHU243    REDBRIDGE (TYES RD) ON           TS0042 46-23-22.13  079-12-48.31   290
+CHU252    NOELVILLE (ON0203) ON            TS0042 46-09-11.05  080-25-57.97   220
+CHU253    MONETVILLE (RR1  7198 ON-64) ON  TS0042 46-10-57.40  080-18-21.20   220
+CHU282    CHISHOLM (ALDERDALE ROAD) ON     TS0042 46-07-42.20  079-16-37.66   288
+CHU496    CDR                              TERAGO 43-26-42.25  080-29-09.30   346
+CHU636    TORONTO (100 KING ST W) ON       TS0023 43-38-54.88  079-22-54.18    84
+CHU643A   NORTH YORK (765 STEELES AVE W) O TS0023 43-47-32.18  079-26-33.95   189
+CHU776    NLLS15                           TERAGO 43-47-38.00  079-46-15.00   243
+CHW236    TIMMINS (DOME MINE) ON           TS0102 48-27-49.05  081-13-41.49   302
+CHW237    TIMMINS (PAMOUR MINE) ON         TS0102 48-31-34.24  081-07-08.83   297
+CHX228    DON MILLS/BOND                   RCTL   43-44-48.30  079-20-47.10   134
+CHX269    HILL RD 60                       BMCE   43-59-22.50  078-07-31.20   162
+CHX345    KITCHENER CBC                    XCI    43-27-02.80  080-36-03.12   395
+CHX406    PUSLINCH                         RCTL   43-25-47.00  080-05-54.80   307
+CHX445    ST CLAIR/OAKWOOD                 RCTL   43-40-46.11  079-26-05.79   150
+CHX448    TIMMINS SOUTH                    RCTL   48-27-41.50  081-19-38.20   307
+CHX604    HWY27/NASHVILLE RD               RCTL   43-51-07.70  079-38-19.30   229
+CHX752    COBOURG TOWN                     RCTL   43-58-22.50  078-10-03.80    97
+CHX757    GOODWOOD                         RCTL   44-01-41.00  079-11-56.00   351
+CHX928    HURONTARIO/DUNDAS HUB            TERAGO 43-34-47.51  079-37-29.82   130
+CHX992    RIM TOWER                        BMCE   43-28-46.01  080-32-39.06   344
+CHY997    HUSK1                            TERAGO 43-46-51.07  079-38-00.31   180
+CIA307    MELO58                           TERAGO 43-42-52.06  079-48-20.04   239
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  21
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CID224    KUEH65                           TERAGO 43-19-54.35  080-26-06.12   320
+CII526    HWY10&BRITANNIA                  RCTL   43-37-26.99  079-40-52.72   190
+CII529    401 & WINSTON C                  RCTL   43-36-04.91  079-47-19.47   210
+CII540    KENNEDY & 14TH                   RCTL   43-50-38.11  079-18-22.38   204
+CII544    THORNBURY TOWN                   RCTL   44-33-05.09  080-26-27.93   188
+CII607    BARTON@BAY ST                    RCTL   43-16-01.09  079-52-13.04    78
+CII653    COLLEGE&SPADINA                  RCTL   43-39-26.81  079-24-11.38   105
+CII672    ENGLEHARD/INDUST                 RCTL   43-59-20.66  079-27-21.13   270
+CII674    KENNEDY/19 TH                    RCTL   43-55-43.10  079-19-57.70   229
+CII675    DUFFERIN/KING-VA                 RCTL   43-54-43.48  079-30-01.42   305
+CII678    KEELE/KIRBY                      RCTL   43-53-48.20  079-31-26.97   300
+CII680    JANE/CREDITSTONE                 RCTL   43-48-52.84  079-30-59.51   208
+CIJ223    DERRY&TOMKEN                     RCTL   43-39-55.68  079-41-10.72   183
+CIJ237    KENNEDY/BLOOM                    RCTL   43-59-36.91  079-20-41.90   325
+CIJ376    KING&KINGSWAY CO                 RCTL   43-54-26.79  078-49-10.54   130
+CIJ532    HWY 7 & 9TH LINE                 RCTL   43-53-09.21  079-13-52.38   199
+CIJ603    407/UPPER MID RD                 RCTL   43-21-03.89  079-50-03.24   145
+CIJ744    CHRISTIES CORNERS                RCTL   43-16-27.31  080-02-41.58   250
+CIJ877    DERRY & MAVIS                    RCTL   43-38-11.10  079-43-08.17   198
+CIJ953    GEORGIAN MALL                    RCTL   44-24-53.89  079-42-41.35   286
+CIJ991    UPR MIDDLE/BRANT                 RCTL   43-21-31.72  079-50-34.58   163
+CIN209    HWY93& WYEBRIDGE                 RCTL   44-42-37.79  079-53-04.34   211
+CIN218    MEADOWVALE SITE                  TERAGO 43-35-06.00  079-45-00.00   193
+CIN222    KTNR WEBER ST N                  BMCE   43-29-59.17  080-32-53.45   348
+CIN234    PARRY SND 69 124                 BMCE   45-22-42.60  080-02-29.10   234
+CIN278    DUNDAS ST/MAVIS                  TLUSMC 43-33-59.21  079-38-15.31   131
+CIN300    QEW/HWY 10                       TLUSMC 43-34-22.21  079-36-47.30   105
+CIN312    LAKESHORE/3RD LN                 RCTL   43-23-59.86  079-42-15.43    76
+CIN317    CHARTWELL/COMWAL                 RCTL   43-28-00.22  079-40-22.25    98
+CIN329    WATSON @ YORK                    RCTL   43-33-46.30  080-12-17.43   331
+CIN346    HORSESHOE/8TH                    RCTL   44-34-39.70  079-36-22.73   290
+CIN351    BARRYS BAY                       RCTL   45-29-22.94  077-43-33.82   395
+CIN362    VICTORIA@WODLAWN                 RCTL   43-34-38.48  080-15-35.08   349
+CIN515    SPORTSWORLD@HWY8                 RCTL   43-24-45.88  080-23-31.29   319
+CIN535    PARLIAMENT/KG II                 RCTL   43-38-58.21  079-21-44.38    78
+CIN564    KINGST E@PRESTNS                 RCTL   43-26-25.78  080-27-57.94   328
+CIN594    LAKE ON& WALKERS                 RCTL   43-21-21.08  079-46-10.86    93
+CIN676    BIRDS CREEK                      RCTL   45-08-12.54  077-50-57.35   406
+CIN783    WATERDWN/403                     TLUSMC 43-18-46.89  079-51-25.74   111
+CIN854    HWY17@GARDEN                     RCTL   46-32-47.12  084-13-57.92   189
+CIN862    FOWLERS CORNERS                  RCTL   44-19-26.84  078-25-34.00   286
+CIN958    HORNER/30TH                      RCTL   43-36-11.70  079-31-54.98   100
+CIO207    ASTORVILLE (1409 VILLAGE RD) ON  TS0042 46-11-13.00  079-16-43.00   270
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  22
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CIO267    ALBAN (ON0202) ON                TS0042 46-07-28.00  080-35-32.00   240
+CIO268A   NOELVILLE (ON0203) ON            TS0042 46-09-11.00  080-25-59.00   213
+CIO268B   ONAPING (2526 ON-535) ON         TS0042 46-15-01.40  080-25-55.50   220
+CIO269    ST CHARLES (ON0204) ON           TS0042 46-21-52.00  080-25-00.00   228
+CIO291    CAMBERLAND BEACH                 RCTL   44-42-56.62  079-22-57.14   228
+CIO612    VALLEY EAST II                   RCTL   46-41-02.26  080-57-30.77   296
+CIO646    DUNDAS DT                        RCTL   43-15-49.17  079-57-22.17    92
+CIO648    RAGLAN                           RCTL   44-01-59.29  078-57-36.82   322
+CIO749    KEELE & TESTON                   RCTL   43-52-18.77  079-30-51.95   268
+CIO799    MELVILLE                         RCTL   43-53-53.98  080-04-17.05   486
+CIO811    HWY69/REGENT ST                  RCTL   46-26-23.29  080-57-57.22   277
+CIO839    CHURCH'S FARM                    RCTL   44-16-21.20  079-40-46.35   289
+CIO890    CENTENNIAL/ROBB                  RCTL   43-54-42.00  080-06-47.00   450
+CIO968    WHITNEY                          RCTL   45-29-57.17  078-11-16.93   489
+CIO994    BRADFORD POP                     XCI    44-08-10.80  079-34-08.22   277
+CIV881    GLS COBOURG                      BMCE   44-04-18.05  078-08-36.08   345
+CIV882    COBOURG                          BMCE   44-01-21.00  078-06-02.99   271
+CIX672    COMW59                           TERAGO 43-42-43.88  079-39-27.86   175
+CIX785    FIBR61                           TERAGO 43-41-50.71  079-33-57.48   155
+CIY288    ITEL666                          TERAGO 43-25-35.12  080-23-19.82   308
+CIZ331    BOUGH BEECHES                    TERAGO 43-37-38.70  079-36-26.72   150
+CIZ881    HRPS9                            TERAGO 43-33-58.00  079-50-35.00   194
+CIZ942    TORONTO (45 PARLIAMENT ST) ON    TS0023 43-39-04.08  079-21-41.90    77
+CJA266    ROCKCUT                          XCI    43-38-05.34  080-10-07.67   362
+CJA500    WIBA46                           TERAGO 43-47-52.53  079-46-04.86   241
+CJL858    CASINO RAMA                      RCTL   44-38-50.40  079-20-26.31   223
+CJL859    MINDEN                           RCTL   44-54-00.86  078-43-42.76   327
+CJL865    HWY 401 407                      BMCE   43-34-55.75  079-48-38.39   208
+CJL945    HOMER WATSON@401                 RCTL   43-22-52.36  080-24-43.04   339
+CJL961    LDN622                           RCTL   43-09-00.40  080-40-47.80   293
+CKA210    METROLINX ABERFOYLE POP          XCI    43-27-36.94  080-07-55.33   322
+CKG226    GREG BERGET MEMORIAL             TERAGO 43-23-46.09  079-45-40.76   125
+CKG319    MARMORA POP                      XCI    44-28-47.54  077-41-27.16   205
+CKG320    MARMORA NORTH                    XCI    44-31-57.45  077-43-09.31   241
+CKG624    CAMPBELLFORD NORTH               XCI    44-23-06.89  077-41-26.29   195
+CKG670    MADOC NORTH POP                  XCI    44-31-03.33  077-29-00.60   180
+CKG829    WASAUKSING                       BMCE   45-18-28.00  080-12-57.16   184
+CKG830    PARRY SOUND ISLAND               BMCE   45-19-25.80  080-10-33.96   195
+CKG875    DALE RD                          BMCE   44-01-24.56  078-10-55.06   170
+CKG884    BLACKT -HESPLER                  TERAGO 43-22-59.71  080-19-16.29   300
+CKG931    COBOURG EAST                     XCI    43-58-18.19  078-06-41.62    90
+CKG934    FENELLA POP                      XCI    44-08-35.68  078-05-32.89   294
+CKG935    GORES LANDING                    XCI    44-06-39.00  078-12-58.18   268
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  23
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CKJ203    BRUHAM                           BMCE   45-48-57.00  077-08-34.00   133
+CKJ204    D YOUVILLE RD                    BMCE   45-48-28.00  077-05-34.00   149
+CKJ212    90 BISCAYNE CRESCENT             TERAGO 43-40-53.83  079-42-49.00   198
+CKJ315    FRYING PAN                       BMCE   45-10-05.99  080-08-06.00   182
+CKJ739    COVERDALE                        BMCE   43-57-40.11  078-07-25.22    84
+CKJ773    PORT HOPE EAST                   XCI    43-58-02.34  078-17-14.01   113
+CKJ861    ULLSWATER                        BMCE   45-12-30.00  079-30-35.00   307
+CKJ902    NEW PARK X2                      XCI    44-09-20.09  078-43-52.97   300
+CKT221    40 WILLIAM ROE                   TERAGO 44-02-22.97  079-28-29.49   270
+CKT222    YONGE ST AURORA                  TERAGO 43-59-28.30  079-28-01.20   262
+CKT226    MUNN'S & 6TH LIN                 RCTL   43-28-09.90  079-43-10.70   147
+CKT227    DON MILLS                        TERAGO 43-45-17.88  079-20-51.51   133
+CKT229    YONGE/ST.CLAIR                   TERAGO 43-41-11.04  079-23-27.96   136
+CKT447    BADDOW                           XCI    44-36-55.08  078-45-18.00   291
+CKT473    HWY141&ULLSWATER                 RCTL   45-12-30.02  079-30-35.65   317
+CKT592    LAKEHURST                        XCI    44-31-37.06  078-25-59.73   284
+CKT701    BALLINAFAD                       RCTL   43-41-11.27  080-00-09.46   359
+CKT705    BARRYS BAY TOWN                  RCTL   45-29-40.10  077-40-39.80   300
+CKT823    OUTER HARBOR @ TELUS             RCTL   44-47-27.84  079-57-19.74   240
+CKY203    ST MARYS WT                      BMCE   43-15-08.01  081-08-18.39   324
+CKY217    MISSISSAUGA (72 STANDISH COURT)  WINMER 43-37-30.00  079-40-58.00   185
+CKY265    MEPHISTO LAKE                    BMCE   44-55-51.96  077-33-47.16   335
+CKY266    GUNTER                           BMCE   44-53-09.20  077-32-03.90   362
+CKY450    SALMON TROUT LAKE                BMCE   45-12-39.60  077-48-06.90   421
+CKY451    GRAPHITE                         BMCE   45-12-51.60  077-52-04.60   428
+CKY455    HIKEY                            BMCE   45-10-48.00  077-55-22.80   471
+CKY464    HURONTARIO                       TERAGO 43-37-14.88  079-40-26.04   184
+CKY465    SUPER 8 MOTEL                    TERAGO 43-38-51.04  079-40-58.72   194
+CKY513    INNISFIL (1104 LOCKHART RD) ON   INSFIL 44-21-02.00  079-33-52.00   249
+CKY515    INNISFIL (YONGE & 7285 SIMCOE 4) INSFIL 44-17-41.00  079-36-38.00   288
+CKY529    BROCK RD DERSAN STR              BMCE   43-53-11.67  079-04-48.83   130
+CKY563    HWY28 @ APSLEY                   RCTL   44-44-52.50  078-05-03.60   326
+CKY662    VALENS                           RCTL   43-22-35.60  080-08-06.20   277
+CKY721    SEBRIGHT POP                     XCI    44-41-36.26  079-10-05.55   249
+CKY726    BUCKHORN POP                     XCI    44-33-05.14  078-22-02.27   276
+CKY793    KITCHENER (381 PLAINS RD) ON     CONSER 43-22-28.00  080-29-05.00   355
+CKY796    KITCHENER (81 CHURCH ST) ON      CONSER 43-26-48.00  080-29-16.00   347
+CKY820    YONGE/401                        TERAGO 43-45-33.48  079-24-36.72   176
+CYF200    MCCOWAN/STEELES                  RCTL   43-49-29.21  079-16-28.28   191
+CYF202    FREEPORT                         RCTL   43-25-35.57  080-26-22.43   328
+CYF329    KEELE & 407                      RCTL   43-47-22.80  079-29-34.20   204
+CYF349    404/16AV                         RCTL   43-51-54.01  079-22-43.99   197
+CYF395    QEW/ERIN MILLS                   RCTL   43-31-39.71  079-38-46.61   118
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  24
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+CYF425    WHITBY DOWNTOWN                  RCTL   43-53-01.12  078-54-54.03   112
+CYF428    LAKESHORE/DIXIE                  RCTL   43-34-58.20  079-33-14.90    82
+CYF430    FINCH/ISLINGTN                   RCTL   43-44-37.50  079-34-02.00   138
+CYF433    401/PORT UNION                   RCTL   43-47-57.11  079-08-54.86   119
+CYF442    10/MATHESON                      RCTL   43-37-28.81  079-40-11.51   182
+CYF446    403/CAWTHRA                      RCTL   43-36-41.81  079-38-07.11   148
+CYF456    QEW & BURLOAK                    RCTL   43-23-26.19  079-45-19.72   111
+CYF459    AURORA                           RCTL   44-00-11.91  079-27-32.31   266
+CYF463    407/WESTON ROAD                  RCTL   43-46-30.30  079-32-50.20   185
+CYF473    KENNEDY/MAJ MACK                 RCTL   43-53-55.51  079-19-04.98   208
+CYF475    WINSTON CH/DUND                  RCTL   43-31-53.71  079-40-38.11   158
+CYF477    KENNEDY/KINGSTN                  RCTL   43-41-57.71  079-15-16.56   137
+CYF484    410 & CLARK                      RCTL   43-41-25.81  079-43-42.32   209
+CYF494    MARKHAM/MCNICOLL                 RCTL   43-49-16.51  079-14-55.78   181
+CYF507    401 & LIVERPOOL                  RCTL   43-49-33.42  079-05-26.35    86
+CYF511    BATTLEFORD/ W CH                 RCTL   43-34-46.50  079-45-27.33   195
+CYF518    407&STEELES                      RCTL   43-50-44.21  079-12-36.27   160
+CYF524    MEADOW/SHEPPARD                  RCTL   43-48-16.01  079-10-12.06   126
+CYF550    CHERRYWOOD                       BMCE   43-50-50.78  079-07-38.52   137
+CYF654    10/MAYFIELD                      RCTL   43-43-47.40  079-49-42.24   256
+CYF672    GUELPH DT                        RCTL   43-32-44.77  080-15-05.41   325
+CZL481    ECHO LAKE                        BMCE   46-32-14.84  084-00-24.55   282
+CZL718    KINCARDINE DT                    BMCE   44-10-32.00  081-38-09.69   196
+PPTGADLU1 ADLU1                            TERAGO 43-42-48.34  079-39-26.67   174
+PPTGEWD   EWD                              TERAGO 43-51-24.70  079-43-37.60   243
+PPTGGOOL2 GOOL2                            TERAGO 43-27-10.18  080-33-22.00   352
+PPTGGTTI9 GTTI9                            TERAGO 43-42-03.02  079-39-37.90   167
+PPTGLOG12 LOGX12                           TERAGO 43-47-01.24  079-38-54.13   191
+PPTGMAS19 MASG19                           TERAGO 43-43-06.59  079-17-38.45   154
+PPTGTM291 TMEN291                          TERAGO 43-45-58.39  079-38-17.10   182
+PPTGWIKH1 WIKH1                            TERAGO 43-25-53.18  080-28-40.19   323
+VAD400    HAMILTON CC                      RCTL   43-16-12.20  079-50-39.34    80
+VAD401    BURLGTN QEW                      RCTL   43-20-49.19  079-47-29.33    95
+VAD404    PEMBROKE                         RCTL   45-49-07.40  077-09-15.70   150
+VAD406    MOUNTAIN LK                      RCTL   45-00-17.59  078-42-42.62   322
+VAD416    KINGSWAY II                      RCTL   46-30-20.15  080-57-40.53   325
+VAD424    BOWMANVILLE                      RCTL   43-53-59.22  078-39-11.20    88
+VAD436    LEMONVILLE                       RCTL   43-57-24.32  079-19-37.33   244
+VAD440    MIDLAND UCI                      RCTL   44-44-50.19  079-52-47.39   205
+VAD455    BETHESDA                         RCTL   44-14-16.20  079-39-34.34   290
+VAD456    HOLLAND MSH                      RCTL   44-03-35.10  079-36-31.57   268
+VAD459    404/BLOOM                        RCTL   43-59-01.70  079-24-32.90   328
+VAD470    NORTH BAY                        RCTL   46-20-47.95  079-28-33.77   306
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  25
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+VAD471    QEW/TRAFALG                      RCTL   43-28-07.20  079-41-22.31   129
+VAD482    GODERICH                         RCTL   43-43-42.15  081-41-27.61   234
+VAD486    PT ELGIN                         RCTL   44-28-07.07  081-22-10.97   200
+VAD488    ABERFOYLE                        RCTL   43-27-48.15  080-10-32.96   313
+VAD490    BOLTON                           RCTL   43-52-31.20  079-44-13.33   248
+VAD491    400/RUTHFD                       RCTL   43-49-07.21  079-33-06.31   209
+VAD493    48/STEELES                       RCTL   43-51-12.40  079-15-03.50   177
+VAJ648    TOR 508CENT                      BMCE   43-47-34.21  079-09-12.26   118
+VBE603    DUFF/DUNDAS                      RCTL   43-39-01.21  079-25-53.28   106
+VBE643    DUND/DIXIE                       RCTL   43-36-27.21  079-35-12.30   126
+VBE646    WINDERMERE                       RCTL   45-10-59.20  079-31-23.35   283
+VBE647    MIDHURST                         RCTL   44-27-39.38  079-42-44.91   293
+VBE651    WIARTON                          RCTL   44-45-22.60  081-10-06.90   221
+VBE653    TIMMINS                          RCTL   48-29-24.00  081-19-49.00   315
+VBE659    QUEEN & DIXIE                    RCTL   43-42-45.91  079-43-41.48   221
+VBE669    BANCROFT                         RCTL   45-02-38.42  077-52-54.63   395
+VBE670    PAUDASH LAKE                     RCTL   44-59-13.54  078-05-35.17   463
+VBE671    MOHAWK                           RCTL   43-14-15.20  079-52-35.34   203
+VBE682    GREEN RIVER                      RCTL   43-54-20.21  079-12-11.27   209
+VBE683    OSHAWA DT                        RCTL   43-53-54.22  078-51-34.23   110
+VBE688    401/MORN                         RCTL   43-47-38.21  079-11-43.26   140
+VBE692    BATHURST & STEELES               RCTL   43-47-29.95  079-26-46.24   190
+VBE697    ELLIOT LAKE                      RCTL   46-22-52.11  082-39-09.74   378
+VBT229    WASAGA BEACH                     BMCE   44-33-13.00  079-58-36.00   203
+VDE830    1249 NORTH SHORE                 BMCE   43-19-07.96  079-48-12.91    82
+VDE867    MISS/BRIT                        RCTL   43-35-03.36  079-43-04.62   164
+VDE893    ALDERSHOT                        RCTL   43-19-22.19  079-49-45.33    98
+VDE896    YONGE/BLOOM                      RCTL   43-57-58.21  079-28-56.31   325
+VDE898    EGLINTON/BRIM                    RCTL   43-43-39.21  079-15-06.27   170
+VDS204    MAYFIELD/DIXIE                   RCTL   43-45-13.70  079-48-00.04   262
+VDS257    SW PETERBOROUGH                  RCTL   44-16-07.62  078-20-27.16   191
+VDS265    HWY48/16TH                       RCTL   43-54-08.21  079-15-45.28   207
+VDS271    MJRMAC/DUFFERIN2                 RCTL   43-52-45.11  079-29-21.41   275
+VEA437    AYR EAST                         RCTL   43-21-24.87  080-25-02.12   307
+VEA895    PORT HOPE                        RCTL   43-58-16.92  078-16-29.85   114
+VEA898    COURTICE                         RCTL   43-53-44.62  078-46-33.71   130
+VEA924    LAKESHORE/BRONTE                 RCTL   43-21-49.99  079-44-15.12    86
+VEA993    400/BARRIE                       RCTL   44-23-28.39  079-41-02.05   240
+VEH985    MISSISSAUGA (3185 AMERICAN DR) O WINMER 43-41-36.00  079-37-07.00   179
+VEL242    BRANTFORD II                     RCTL   43-11-51.08  080-15-52.00   226
+VEL264    WASHAGO                          RCTL   44-45-04.30  079-21-52.53   229
+VEL267    HWY11&ORILLA STH                 RCTL   44-31-12.90  079-27-53.23   271
+VEL288    BOVAIRD/TORBRAM                  RCTL   43-45-21.41  079-43-14.02   210
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  26
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+VEL306    WALKERS/PALMER                   RCTL   43-22-01.90  079-47-43.73   122
+VEL354    KINGSTON/CHURCH                  RCTL   43-50-40.42  079-03-39.65    85
+VEL409    ORILLIA CBC                      XCI    44-32-58.75  079-32-07.62   343
+VEL437    WEBER/BRIDGEPORT                 RCTL   43-28-17.17  080-30-43.44   326
+VEL486    LINDSAY                          RCTL   44-20-42.11  078-44-08.92   260
+VEL491    CHEDOKE EXPWY                    RCTL   43-15-28.70  079-53-47.14    97
+VEL581    HWY 7 & 27                       RCTL   43-46-42.91  079-37-20.61   175
+VEL583    HARPER CORNERS                   RCTL   43-21-03.39  079-58-24.75   254
+VEL600    MINETT                           RCTL   45-11-37.98  079-37-28.15   277
+VEL653    SAUBLE BEACH                     RCTL   44-37-23.89  081-14-29.15   193
+VEL660    ROSSEAU                          RCTL   45-16-10.58  079-39-08.15   271
+VEL662    HWY7&WESTNEY                     RCTL   43-55-43.72  079-03-34.15   186
+VEL667    BRACEBRIDGE II                   RCTL   45-01-44.30  079-20-37.53   265
+VEL705    SAULT SM II                      RCTL   46-31-28.20  084-16-49.50   192
+VEL757    TIMMINS II                       RCTL   48-29-40.90  081-12-34.66   297
+VEL813    50/MAYFIELD.                     RCTL   43-51-10.21  079-41-33.83   227
+VEL820    H.WATSON/BLEAMS                  RCTL   43-24-19.87  080-28-12.54   328
+VEL908    TOBERMORY                        RCTL   45-14-58.13  081-40-19.59   191
+VEL924    HWY401/6S                        RCTL   43-28-17.98  080-04-50.08   310
+VEM254    PARRY SOUND DTN                  RCTL   45-20-24.06  080-00-26.74   223
+VEM273    HWY409/AIRPORT                   RCTL   43-41-16.51  079-36-37.11   172
+VEM274    PORT MCNICOLL                    RCTL   44-43-43.49  079-48-50.58   207
+VEM283    HWY86/NORTHFIELD                 RCTL   43-29-43.87  080-31-49.85   342
+VEM317    THORNTON & GIBB                  RCTL   43-52-48.61  078-53-13.22   110
+VEM324    PEMBROKE EAST                    RCTL   45-48-55.81  077-05-46.32   153
+VEM407    CAN'S WONDERLAND                 RCTL   43-50-53.71  079-32-50.31   230
+VEM413    COPETOWN                         RCTL   43-14-44.49  080-03-45.57   237
+VEM464    PEFFERLAW                        RCTL   44-19-21.11  079-09-05.57   267
+VEM471    VAUGHAN 3300 HW                  TERAGO 43-47-36.20  079-31-55.30   198
+VEM475    KENNEDY & AURORA                 RCTL   44-01-28.52  079-20-59.70   327
+VEM479    HWY 5 & WALKERS                  RCTL   43-22-50.60  079-50-26.54   174
+VEM481    BURLINGTON 1225 KING             BMCE   43-19-56.19  079-49-56.33   101
+VEM519    WOODBINE (AKA MARKHAM)           TERAGO 43-48-51.12  079-21-01.08   179
+VEM542    SAULT SM NORTH                   RCTL   46-32-11.52  084-19-25.37   241
+VEM575    NORTH BAY DT                     RCTL   46-18-42.28  079-27-45.23   205
+VEM673    HWY7 (KITCHENER)                 RCTL   43-32-24.07  080-19-08.42   338
+VEM679    NE PETERBOROUGH                  RCTL   44-18-39.32  078-20-31.06   230
+VEM694    KNIGHTSBRIDGE (BRAMPTON)         TERAGO 43-43-05.88  079-42-56.16   207
+VEM695    DIX                              TERAGO 43-39-34.21  079-39-15.31   167
+VEM726    REXDALE (MAIN HUBSITE)           TERAGO 43-43-17.04  079-36-36.00   160
+VEM842    HWY7/SILVER CREEK                RCTL   43-39-26.37  080-00-26.19   360
+VEQ840    BRAMPTON (55 WEST DR) ON         WINMER 43-42-15.00  079-43-21.00   205
+VEU533    DURHAM                           BMCE   44-10-57.17  080-46-00.49   400
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  27
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+VEU573    HALIBURTON                       BMCE   45-04-18.55  078-33-13.36   385
+VFE243    UNIVERSITY RD                    RCTL   46-27-58.67  080-58-22.17   276
+VFE285    COURTICE NORTH                   RCTL   43-55-54.53  078-49-13.29   149
+VFE300    LASSALE & FOUNDRY                RCTL   46-31-25.06  080-54-06.05   266
+VFE301    LAKESHOR/MARSHAL                 RCTL   46-16-35.31  079-26-48.26   198
+VFE302    HWY 17/3RD AVE                   RCTL   46-29-56.15  080-55-05.32   294
+VFE304    GUELPH&BRK RD                    RCTL   43-29-56.20  080-12-52.10   331
+VFE364    HOMERT-PINNACLE DR               TERAGO 43-22-51.96  080-24-43.92   340
+VFE377    BARRIE (430 FERNDALE DR N) ON    CBARRI 44-23-27.00  079-44-02.00   302
+VFE378    BARRIE (65 MAPLEVIEW DR W) ON    CBARRI 44-19-58.00  079-41-28.00   307
+VFE461    HWY 400 & HWY 9                  RCTL   44-01-22.90  079-35-14.90   263
+VFE520    KOCHT                            TERAGO 43-24-26.30  080-20-12.80   295
+VFE543    WHITE OAKS                       TERAGO 43-52-24.00  078-57-51.00    80
+VFE578    NEW PARK MRS                     XCI    44-04-09.08  078-38-50.75   367
+VFE606    KENNIS LAKE                      RCTL   45-10-54.05  078-36-02.52   469
+VFE622    TALISMAN RESORT                  RCTL   44-23-34.67  080-33-11.12   328
+VFE624    BEAVER VALLEY                    RCTL   44-21-36.52  080-31-41.27   401
+VFE626    HWY7&PARKHILL RD                 RCTL   44-17-37.20  078-24-12.20   270
+VFE630    NEILSON & TAPSCOTT               RCTL   43-48-21.51  079-13-08.99   174
+VFE782    MOUNT ST.LOUIS                   RCTL   44-37-38.80  079-39-39.34   213
+VFE863    OAKWOOD                          XCI    44-20-54.64  078-51-29.84   275
+VFE864    MANILLA                          XCI    44-19-23.12  078-58-45.65   315
+VFE866    LAKE SCUGOG W                    XCI    44-13-44.75  078-56-19.90   283
+VFE939    ANGUS                            RCTL   44-18-19.20  079-52-05.02   190
+VFE960    YONGE ST@OAK RDG                 RCTL   43-57-54.51  079-27-40.30   329
+VFF238    NEWKIRK                          RCTL   43-53-08.21  079-25-53.30   231
+VFF284    403 PARIS RD                     RCTL   43-10-33.18  080-19-25.40   243
+VFF336A   DUNDAS/DON VALLEY PARKWAY        TERAGO 43-39-55.29  079-20-41.42    86
+VFF336B   DON VALLEY                       TERAGO 43-42-57.96  079-19-50.88   121
+VFF484    400&FAIRVIEW                     RCTL   44-21-28.75  079-41-24.80   282
+VFF502    ANSON NORTH                      XCI    44-22-36.52  077-36-07.27   170
+VFF704    7 & NOVA STAR                    RCTL   43-47-18.62  079-33-08.75   193
+VFF719    LAKE SCUGOG E                    XCI    44-11-22.23  078-46-10.55   261
+VFF729    HWYS 2 & 35/115                  RCTL   43-54-46.71  078-36-57.27   106
+VFF732    KING & DIVISION                  RCTL   43-54-43.20  078-41-12.44   110
+VFF777    KIPLING & KINGSWAY               RCTL   43-40-32.74  079-33-04.65   160
+VFF816    TERRY FOX&WINSOR                 RCTL   43-35-36.52  079-40-58.59   176
+VFF819    CTNEY PK&KENEDY                  RCTL   43-38-57.20  079-40-42.35   191
+VFF827    DANFORTH/BARING                  RCTL   43-41-17.55  079-18-01.95   127
+VFF829    CAMPBELLFORD POP                 XCI    44-18-35.28  077-48-21.63   189
+VFF836    YONGE&LAWRENECE                  RCTL   43-43-24.34  079-24-14.61   162
+VFF866    KIRKFIELD                        XCI    44-33-30.10  078-58-32.99   295
+VFF882    COBOCONK POP                     XCI    44-39-27.05  078-48-12.54   261
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  28
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+VFF887    NORLAND                          XCI    44-44-21.73  078-51-29.20   300
+VFF888    FENELON FALLS POP                XCI    44-32-20.51  078-43-59.27   279
+VFF889    CAMERON                          XCI    44-25-46.81  078-46-11.60   268
+VFF895    BETHANY                          XCI    44-11-48.50  078-33-32.66   326
+VFF896    OLD MILL                         RCTL   43-39-00.80  079-29-38.14    88
+VFG275    10TH LINE & MN                   RCTL   43-59-06.90  079-13-53.10   291
+VFG294    BON ECHO (15725 HWY 41) ON       UTKGTN 44-52-47.30  077-11-52.50   329
+VFG406    KILLALOE                         RCTL   45-33-19.70  077-24-16.40   179
+VFG430    YONGE/MAPLEVIEW                  RCTL   44-21-13.50  079-38-40.90   254
+VFG433    POND RD/SENTINEL                 RCTL   43-45-52.10  079-29-30.90   200
+VFG554    409/AIRPORT (MAIN HUBSITE)       TERAGO 43-41-14.33  079-36-28.83   165
+VFG589    TORONTO ZOO                      RCTL   43-49-36.80  079-10-40.40   151
+VFG773    ALGONQUIN PARK E GATE            RCTL   45-30-34.35  078-14-47.40   453
+VFG793    CARLING                          BMCE   45-24-28.30  080-12-10.90   195
+VOV863    HORNBY                           BMCE   43-33-50.20  079-50-31.34   193
+VOV881    PETERBOROUG                      BMCE   44-20-39.22  078-21-05.17   291
+VXJ291    ST MARY'S SOUTH                  BMCE   43-13-35.00  081-08-40.00   328
+VXJ353    WINDERMERE                       BMCE   45-10-59.02  079-31-23.99   284
+VXJ356    PINE HEIGHTS TRAIL 259           BMCE   43-51-57.96  079-07-49.80   161
+VXJ380    HWY 2 2935                       BMCE   43-54-32.00  078-38-31.00   106
+VXJ382    NEWCASTLE                        BMCE   43-55-25.00  078-36-25.00   110
+VXJ476    KINCARDINE SOUTH                 BMCE   44-09-13.03  081-36-58.90   198
+VXJ484    HIGHLAND TRUSSLER                BMCE   43-25-20.30  080-33-38.00   372
+VXJ485    WILMOT WILBY                     BMCE   43-27-03.60  080-36-03.50   393
+VXJ491    GRAND BEND BEACH                 BMCE   43-18-56.90  081-45-46.30   179
+VXJ492    GRAND BEND LINE 70572            BMCE   43-18-17.74  081-44-07.66   185
+VXJ519    WAHSOUNE ISLAND                  BMCE   45-09-38.99  080-05-48.01   176
+VXJ520    WASAGA BEACH WEST                BMCE   44-28-17.04  080-05-27.96   180
+VXJ704    VICTORIA PK& YORK MILLS          RCTL   43-45-47.90  079-19-09.10   174
+VXJ705    HALTON HILLS GS ON               ATURA  43-33-45.00  079-50-39.00   192
+VXJ716    MILTON GS ON                     ATURA  43-32-14.00  079-51-07.00   204
+VXJ717    TRAFALGAR GS ON                  ATURA  43-31-40.00  079-43-55.00   186
+VYA694    BOWMANVILLE ( 2548 CONCESSION R  RDWD   43-57-18.50  078-42-23.30   175
+VYA701    WHITBY (289 WATER STREET) ON     RDWD   43-51-04.70  078-55-29.90    77
+VYA702    AJAX (75 LAKE DRIVEWAY EAST) ON  RDWD   43-49-23.00  079-00-27.80    82
+VYA716    BROOKLYN (7705 DUFFS ROAD) ON    RDWD   43-59-05.60  078-57-57.80   214
+VYA739    OSHAWA (1540 RITSON ROAD SOUTH)  RDWD   43-51-32.30  078-50-12.40    77
+VYA740    OSHAWA (1265 GRANDVIEW STREET NO RDWD   43-56-17.10  078-50-10.60   182
+VYA741    CANNINGTON (220 PARK STREET) ON  RDWD   44-20-42.00  079-02-51.00   278
+VYA742    BEAVERTON (530 BAY STREET EAST)  RDWD   44-25-35.50  079-08-53.50   252
+VYA749    GREENBANK (20600 HIGHWAY 12) ON  RDWD   44-09-38.00  079-01-36.00   291
+VYA750    PORT PERRY (108 SILVER STREET) O RDWD   44-06-03.30  078-57-14.80   286
+VYA761    BEAVERTON (35 SIMCOE STREET) ON  RDWD   44-25-52.60  079-09-56.40   226
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  29
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+VYA762    BEAVERTON (B885 THORAH CON. 5) O RDWD   44-25-01.10  079-09-49.70   235
+VYA765    SUNDERLAND (32 JANE STREET) ON   RDWD   44-15-59.70  079-04-09.50   284
+VYA784    PICKERING (2255 ROSEBANK ROAD) O RDWD   43-50-34.00  079-08-12.00   156
+VYA788    BLACKSTOCK (132 GREENSBORO DRIVE RDWD   44-06-56.00  078-49-43.70   287
+VYA998    LOBL15                           TERAGO 43-25-43.90  080-22-40.89   314
+VYA999    HOMERT-PINNACLE DR               TERAGO 43-22-51.96  080-24-43.92   340
+VYB282    BROCK (16839 HIGHWAY 12) ON      RDWD   44-17-14.00  079-04-17.00   274
+VYB292    OAK STREET 220                   BMCE   43-39-47.05  079-21-29.06    91
+VYB293    DVP LAKESHORE                    BMCE   43-39-06.30  079-20-57.90    80
+VYB316    BEAVERTON (B885 THORAH CON. 5) O RDWD   44-25-01.10  079-09-49.70   235
+VYB377    TIMMINS (NORMAN ST) ON           BRAGG  48-30-19.70  081-22-03.20  1000
+VYC395A   TWINTOWERT                       TERAGO 43-33-21.83  080-16-21.17   335
+VYC395B   CHALKFARM (HAS BEEN KNOWN AS DOW TERAGO 43-43-27.39  079-30-38.61   130
+VYC396    EASG2                            TERAGO 43-36-34.52  080-17-31.19   363
+VYD464    WAUBAMIK (KIRKHAM RD/HWY 124) ON TS0042 45-27-33.10  080-01-10.30   260
+VYD465    MCKELLAR (BALSAM RD/CENTRE RD) O TS0042 45-30-38.51  079-54-29.65   259
+VYD598    TIMMINS (RIVERSIDE DR) ON        BRAGG  48-28-28.20  081-23-16.01  1000
+W0749     GUELPH WEST                      BMCE   43-29-44.60  080-16-24.70   321
+WQRV96101 STANDISH N                       F04046 44-00-39.40  083-55-11.60   189
+WRKS57501 LEWISTON                         F20230 44-53-36.30  084-17-34.20   388
+WRNR72401 BCWT2                            F20230 45-00-21.60  084-12-21.70   330
+WROW22001 WEST TWIN LA                     F20230 44-52-12.20  084-21-48.50   371
+WRTH31501 FIRE TOWER HILL                  F20230 44-51-29.10  084-19-27.10   417
+WRYE86601 GREENWOOD TW                     F20230 44-49-40.30  084-17-32.50   371
+WSIX76601 RC01353A                         F21353 45-03-33.10  083-27-05.00   182
+WSIX77001 RC01364A                         F21353 45-06-17.40  083-27-13.00   198
+WSMM71101 AVERY LAKE                       F20230 44-56-53.20  084-11-06.60   348
+WSMM71201 LEWISTON AIRPORT                 F20230 44-53-50.70  084-17-49.00   390
+X6238     CRIMEA                           BMCE   43-32-11.04  080-15-45.36   328
+XJV209    W CHURCHILL                      RCTL   43-29-45.21  079-38-35.30   100
+XJV211    RIVERDALE                        RCTL   43-40-40.60  079-21-38.20   119
+XJV212    MEADOWVALE                       RCTL   43-36-34.21  079-44-03.32   168
+XJV213    FORT YORK                        RCTL   43-38-34.21  079-24-12.28    87
+XJV214    PHARM/SHEP                       RCTL   43-46-34.21  079-19-17.28   177
+XJV215    MALTON                           RCTL   43-43-08.20  079-37-52.31   167
+XJV226    MILLIKEN                         RCTL   43-49-07.21  079-18-10.28   190
+XJV229    KIPLING & JUT                    RCTL   43-37-51.75  079-31-21.31   116
+XJV234    SCIENCE CTR                      RCTL   43-42-55.21  079-19-50.27   125
+XJV238    400/7                            RCTL   43-47-17.20  079-31-13.30   200
+XJV239    BRAMALEA                         RCTL   43-41-38.48  079-41-23.78   180
+XJV243    YORK M/LESLIE                    RCTL   43-45-12.21  079-21-39.28   140
+XJV246    HUMBER VLY                       RCTL   43-43-44.20  079-32-49.30   150
+XJV247    BRAMPTON C                       RCTL   43-42-06.21  079-45-30.33   228
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION                        DATE: 2026.11.03
+MASTER DATA BASE -- Interference Study Report -                         Page:  30
+                    Environment as Interferer - Station Summary
+Project Code [compa4_0]
+ 
+Stations Passed To Analysis
+Call Sign Station Name                     Oper   Latitude     Longitude     Grnd
+                                                                              (m)
+--------- -------------------------------- ------ -----------  ------------ -----
+ 
+XJV250    KINGST/VICT                      RCTL   43-40-52.21  079-16-59.27   132
+XJV251    HIGHLAND CK                      RCTL   43-47-01.21  079-09-55.26   110
+XJV254    ASH                              RCTL   43-27-20.82  079-49-08.25   180
+XJV272    ARMBRO HTS                       RCTL   43-39-55.21  079-44-30.32   218
+XJV275    KEELE/SHEPP                      RCTL   43-45-23.21  079-29-39.30   190
+XJV287    5/403                            RCTL   43-31-16.20  079-42-52.32   175
+XJV289    WHITBY                           RCTL   43-51-16.77  078-56-42.59    83
+XKU501    BURLINGTON                       RCTL   43-21-42.70  079-51-57.30   259
+XKU502    MISSISSAUGA                      RCTL   43-34-27.21  079-39-02.31   152
+XKU504    BRAMPTON                         RCTL   43-46-45.49  079-40-32.91   191
+XKU506    PICKERING                        RCTL   43-48-45.22  079-03-06.25    86
+XKU537    KITCHENER                        RCTL   43-26-51.17  080-29-22.44   343
+XKU545    JANE/SHEPP                       RCTL   43-44-21.21  079-30-55.30   155
+XKU547    KENNEDY/ELL                      RCTL   43-46-03.44  079-16-58.26   170
+XKU552    BRONTE                           RCTL   43-25-57.20  079-42-17.31   101
+XKU558    STOUFFVILLE                      RCTL   44-00-57.21  079-14-39.27   358
+XKU562    BRACEBRIDGE                      RCTL   45-04-34.70  079-17-30.40   296
+XKU572    HAMILTON                         RCTL   43-14-36.20  079-47-18.33    91
+XKU588    GUELPH                           RCTL   43-35-49.17  080-17-08.41   359
+XKU590    COBOURG                          RCTL   43-59-20.80  078-07-30.00   160
+XKX905    EARLSCOURT                       RCTL   43-40-05.21  079-26-47.29   120
+XKX910    MARKHAM                          RCTL   43-52-14.27  079-17-03.50   183
+XKX918    REXDALE                          RCTL   43-42-23.17  079-34-21.15   160
+XKX919    427/RATHBRN                      RCTL   43-39-05.21  079-33-52.30   146
+XKX923    PENETANG                         RCTL   44-46-18.06  079-59-27.04   315
+XKX924    ORILLIA                          RCTL   44-37-14.06  079-19-50.82   241
+XKX929    KIP/STEELES                      RCTL   43-45-23.20  079-35-14.31   150
+XKX930    DUNDAS                           RCTL   43-17-34.61  079-54-40.97   131
+XKX933    FREELTON                         RCTL   43-24-51.30  080-03-39.20   279
+XKX941    CLEAR LAKE                       RCTL   45-30-30.90  079-14-45.15   415
+ 
+1269 Records.

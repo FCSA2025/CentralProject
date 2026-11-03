@@ -2,7 +2,7 @@
 
 **Codebase:** remicsdev  
 **Status:** Active reference (call path + logging verified 2026-07-20; formulas 2026-06-17)  
-**See also:** [Working tables lifecycle](tsip-tt-tables.md), **[Implementation plan](tsip-implementation-plan.md)** (Phase 0 fix + archive), [Archive queries](tsip-archive-queries.md), [Application learnings](application-learnings.md)
+**See also:** [Working tables lifecycle](tsip-tt-tables.md), **[Implementation plan](tsip-implementation-plan.md)** (Phase 0 fix + archive), [Archive queries](tsip-archive-queries.md), [Application learnings](application-learnings.md), **[Rain-cell distance 2026-11-03](tsip-raincell-evdisttu-2026-11-03.md)** (development program only; rollback saved)
 
 TSIP identifies **radio interference** between proposed/new systems and existing terrestrial (TS) and earth (ES) stations. It is described in source as *"the core of the MICS system"*.
 

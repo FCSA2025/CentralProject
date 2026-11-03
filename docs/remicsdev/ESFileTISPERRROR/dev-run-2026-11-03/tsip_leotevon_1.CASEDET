@@ -1,0 +1,261 @@
+
+ 
+Number of reported ES-TS cases: 0
+
+Frequency Coordination System Association                                                                         Page:  1
+MASTER DATA BASE -- TS to ES Interference Study Report - Case Detail                                              Date:2026.11.03
+                                                                                                                  Time:     16:03
+                                                                     Environment  :  MDB_TS          Coord. Dist.: 0.00 km
+Maximum Frequency Separation:  300.00
+
+Case Number : 1              Interferer from Environment File        Analysis Type:  CHAN            PDF File    : leotevon_1
+                                                                     Margin       :   10.00
++-        Site Information                                                                          -+    Notes: Interference Case
+Call T    Call U   | Station  T       Station  U       | OP T   OP U   | Satellite Service | Radio/  |           Yes ____  No ____
+CALL E    Loc.Code | ES Site Name E   Satellite Name S | OP E   OP S   |  ARC 1     ARC 2  | Rain Zn |           Path Profile
++-------- --------- ---------------- -----------------   ------ ------    ---.---   --.---   ------- +           Yes ____  No ____
+=RCTL4395 =RCTL9170 CARR'S LANDING->                     RCTL   RCTL        0.00     0.00     A  8               Blockage: ____ dB
+                       OLD POUPORE MINE RD & COTE BLVD
+=TELSTEV  LEO_TEV   TEVIOTDALE          TELSLEOCNSTLTN   TELS   TS        Longitude:  45.00 Deg. W               At K=___
+ 
++----                      Case Geometry                    ---*+*---          Geometry to Rain Volume          ----+
+  Site     Dist     Azmth     Elev  |        Angle   Total Ant. |   Dist to Vol:   on ES     on TU    Azmth      Elev
+ T -> E    90.66    180.42     0.00 |                  Discr.   |   T -> Vol:      1.18      1.18    326.19      0.00
+ T -> U     4.13    326.19    -0.30 |  SET:    0.00      0.00   |   E -> Vol:     91.63    570.87      0.00     -0.01
+ E -> U    94.10    359.00    -0.34 |  UTE:  145.77     76.00   |
+ E -> T    90.66      0.41     0.00 |                           |     Angle SEV:   0.01       Scang:   0.81
+ E -> S               0.00     0.00 |                           +     Angle UTV:   0.81                         ----+
+ 
+-- TX Interferer Stn.Ant.Sys.Info  ----- Station T --- TS ---  *+*  -- RX   Victim   Stn.Ant.Sys.Info  ----- Station E   --- ES  -
+Antenna #: 11     AUse: TR     Gain: 47.8 dB                    |   Antenna #:                    Gain:  6.4 dB        Coord Dist.
+TX.Ant.Code: ANT3C1818H        Model:ANT3C1818H                 |   RX.Ant.Code: OMNI6.4_18G      Model:OMNI6.4_18G    Trop: 300 km
+Xref... Ant: ANT3C1818H                                         |   Xref... Ant: OMNI6.4_18G                           Prec: 300 km
+  Ant.Elev.:  378.00 m (AMSL)   TX.Ant.Ht:   53.0 m (AGL)       |     Ant.Elev.:  424.50 m (AMSL)   RX.Ant.Ht:    4.5 m (AGL)
+  Stn.Elev.:  325.00 m (AMSL)                                   +     Stn.Elev.:  420.00 m (AMSL)
+
+-- TX Interferer Sys.Eqp.CTX.Band Info - Station T --- TS ---  *+*  -  RX Victim Sys.Eqp.CTX.Band Info ----- Station E   --- ES  -
+Eqpt. Planned / Traffic Code: ML18G500  D18500                  |   Eqpt. Planned / Traffic Code: IS3600A   D8031
+      Default   Traffic Code:           D18500                  |   Eqpt. Default / Traffic Code: IS3600A   D8031
+                   Freq.Bnd : 18B                               +                      Freq.Bnd : 18B
+-                                                               -                                                                  -
+SC
+UA    TX.Freq.     RX.Freq.   Chn  Freq.   INT.   INT.   INT.   INT.   VIC.   VIC.  VIC.            Interference Req.: FCSA (CALC.)
+BS     (MHz)        (MHz)     Sts  Sep.    TXPwr  AFLS   Net    EIRP   Net    AFSL  RXPwr           Loss    CALC.    REQD.
+ E     STN.T        STN.E     T.R  (MHz)   (dBm)         ATGn   (dBw)  AtGn         (dBw)           (dB)     -I       -I    Margin
+--- ------.----  ------.----  -.- ----.--  --.--  --.- ---.--  ---.-- ---.--  --.- ----.--          ---.-- ----.--  ----.-- ----.--
+  1 17,865.0000  17,854.0000  5 5   11.94  21.00  1.00 -29.20  -38.20   6.40  0.00 -112.40   20% S: 156.90 -188.70  -139.93   48.78
+              Station U Ant. gain:         38.0                  Energy Dispersal:    0.00  .01% T: 163.24 -195.04  -139.93   55.11
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 122.52 -131.52  -139.93   -8.40
+  1 17,865.0000  17,890.0000  5 5   24.06  21.00  1.00 -29.20  -38.20   6.40  0.00 -112.40   20% S: 156.90 -188.70  -130.50   58.20
+              Station U Ant. gain:         38.0                  Energy Dispersal:    0.00  .01% T: 163.24 -195.04  -130.50   64.54
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 122.56 -131.56  -130.50    1.06
+
+Case Number : 2              Interferer from Environment File        Analysis Type:  CHAN            PDF File    : leotevon_1
+                                                                     Margin       :   10.00
++-        Site Information                                                                          -+    Notes: Interference Case
+Call T    Call U   | Station  T       Station  U       | OP T   OP U   | Satellite Service | Radio/  |           Yes ____  No ____
+CALL E    Loc.Code | ES Site Name E   Satellite Name S | OP E   OP S   |  ARC 1     ARC 2  | Rain Zn |           Path Profile
++-------- --------- ---------------- -----------------   ------ ------    ---.---   --.---   ------- +           Yes ____  No ____
+=RCTL8358 =RCTL6275 ROBERTSON SUBDIVISION->              RCTL   RCTL        0.00     0.00     A  8               Blockage: ____ dB
+                                SW BYPASS & MIDDLELAKE
+=TELSTEV  LEO_TEV   TEVIOTDALE          TELSLEOCNSTLTN   TELS   TS        Longitude:  45.00 Deg. W               At K=___
+ 
++----                      Case Geometry                    ---*+*---          Geometry to Rain Volume          ----+
+  Site     Dist     Azmth     Elev  |        Angle   Total Ant. |   Dist to Vol:   on ES     on TU    Azmth      Elev
+ T -> E    71.99    163.11     0.00 |                  Discr.   |   T -> Vol:     71.89    156.81    163.29      0.00
+ T -> U     3.96    172.14     0.43 |  SET:    0.00      0.00   |   E -> Vol:      0.10     86.47    179.84      1.64
+ E -> U    68.08    342.79    -0.29 |  UTE:    9.03     29.17   |
+ E -> T    71.99    343.31     0.00 |                           |     Angle SEV: 178.35       Scang:   9.09
+ E -> S               0.00     0.00 |                           +     Angle UTV:   9.09                         ----+
+ 
+-- TX Interferer Stn.Ant.Sys.Info  ----- Station T --- TS ---  *+*  -- RX   Victim   Stn.Ant.Sys.Info  ----- Station E   --- ES  -
+Antenna #: 11     AUse: TR     Gain: 38.0 dB                    |   Antenna #:                    Gain:  6.4 dB        Coord Dist.
+TX.Ant.Code: ANT2/2B18/80      Model:ANT2/2B0.618/80            |   RX.Ant.Code: OMNI6.4_18G      Model:OMNI6.4_18G    Trop: 300 km
+Xref... Ant: ANT2/2B18/80                                       |   Xref... Ant: OMNI6.4_18G                           Prec: 300 km
+  Ant.Elev.:  297.40 m (AMSL)   TX.Ant.Ht:   30.0 m (AGL)       |     Ant.Elev.:  424.50 m (AMSL)   RX.Ant.Ht:    4.5 m (AGL)
+  Stn.Elev.:  267.40 m (AMSL)                                   +     Stn.Elev.:  420.00 m (AMSL)
+
+-- TX Interferer Sys.Eqp.CTX.Band Info - Station T --- TS ---  *+*  -  RX Victim Sys.Eqp.CTX.Band Info ----- Station E   --- ES  -
+Eqpt. Planned / Traffic Code: ML18G079  D18079                  |   Eqpt. Planned / Traffic Code: IS3600A   D8031
+      Default   Traffic Code:           D18079                  |   Eqpt. Default / Traffic Code: IS3600A   D8031
+                   Freq.Bnd : 18B                               +                      Freq.Bnd : 18B
+-                                                               -                                                                  -
+SC
+UA    TX.Freq.     RX.Freq.   Chn  Freq.   INT.   INT.   INT.   INT.   VIC.   VIC.  VIC.            Interference Req.: FCSA (CALC.)
+BS     (MHz)        (MHz)     Sts  Sep.    TXPwr  AFLS   Net    EIRP   Net    AFSL  RXPwr           Loss    CALC.    REQD.
+ E     STN.T        STN.E     T.R  (MHz)   (dBm)         ATGn   (dBw)  AtGn         (dBw)           (dB)     -I       -I    Margin
+--- ------.----  ------.----  -.- ----.--  --.--  --.- ---.--  ---.-- ---.--  --.- ----.--          ---.-- ----.--  ----.-- ----.--
+  1 18,065.0000  18,070.0000  2 5    5.94  25.00  1.00   7.83    2.83   6.40  0.00 -112.40   20% S: 154.73 -145.50  -139.93    5.58
+              Station U Ant. gain:         42.3                  Energy Dispersal:    0.00  .01% T: 154.73 -145.50  -139.93    5.58
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 185.18 -190.18  -139.93   50.25
+
+Case Number : 3              Interferer from Environment File        Analysis Type:  CHAN            PDF File    : leotevon_1
+                                                                     Margin       :   10.00
++-        Site Information                                                                          -+    Notes: Interference Case
+Call T    Call U   | Station  T       Station  U       | OP T   OP U   | Satellite Service | Radio/  |           Yes ____  No ____
+CALL E    Loc.Code | ES Site Name E   Satellite Name S | OP E   OP S   |  ARC 1     ARC 2  | Rain Zn |           Path Profile
++-------- --------- ---------------- -----------------   ------ ------    ---.---   --.---   ------- +           Yes ____  No ____
+=RCTL9170 =RCTL4395 OLD POUPORE MINE RD & COTE BLVD->    RCTL   RCTL        0.00     0.00     A  8               Blockage: ____ dB
+                                        CARR'S LANDING
+=TELSTEV  LEO_TEV   TEVIOTDALE          TELSLEOCNSTLTN   TELS   TS        Longitude:  45.00 Deg. W               At K=___
+ 
++----                      Case Geometry                    ---*+*---          Geometry to Rain Volume          ----+
+  Site     Dist     Azmth     Elev  |        Angle   Total Ant. |   Dist to Vol:   on ES     on TU    Azmth      Elev
+ T -> E    94.10    178.98     0.00 |                  Discr.   |   T -> Vol:      2.96      2.95    146.19      0.00
+ T -> U     4.13    146.17     0.28 |  SET:    0.00      0.00   |   E -> Vol:     91.63     91.63    360.00      0.03
+ E -> U    90.66      0.41    -0.31 |  UTE:   32.81     42.50   |
+ E -> T    94.10    359.00     0.00 |                           |     Angle SEV:   0.03       Scang:   0.81
+ E -> S               0.00     0.00 |                           +     Angle UTV:   0.81                         ----+
+ 
+-- TX Interferer Stn.Ant.Sys.Info  ----- Station T --- TS ---  *+*  -- RX   Victim   Stn.Ant.Sys.Info  ----- Station E   --- ES  -
+Antenna #: 11     AUse: TR     Gain: 38.0 dB                    |   Antenna #:                    Gain:  6.4 dB        Coord Dist.
+TX.Ant.Code: ANT2/2B18/80      Model:ANT2/2B0.618/80            |   RX.Ant.Code: OMNI6.4_18G      Model:OMNI6.4_18G    Trop: 300 km
+Xref... Ant: ANT2/2B18/80                                       |   Xref... Ant: OMNI6.4_18G                           Prec: 300 km
+  Ant.Elev.:  357.00 m (AMSL)   TX.Ant.Ht:   54.0 m (AGL)       |     Ant.Elev.:  424.50 m (AMSL)   RX.Ant.Ht:    4.5 m (AGL)
+  Stn.Elev.:  303.00 m (AMSL)                                   +     Stn.Elev.:  420.00 m (AMSL)
+
+-- TX Interferer Sys.Eqp.CTX.Band Info - Station T --- TS ---  *+*  -  RX Victim Sys.Eqp.CTX.Band Info ----- Station E   --- ES  -
+Eqpt. Planned / Traffic Code: ML18G500  D18500                  |   Eqpt. Planned / Traffic Code: IS3600A   D8031
+      Default   Traffic Code:           D18500                  |   Eqpt. Default / Traffic Code: IS3600A   D8031
+                   Freq.Bnd : 18B                               +                      Freq.Bnd : 18B
+-                                                               -                                                                  -
+SC
+UA    TX.Freq.     RX.Freq.   Chn  Freq.   INT.   INT.   INT.   INT.   VIC.   VIC.  VIC.            Interference Req.: FCSA (CALC.)
+BS     (MHz)        (MHz)     Sts  Sep.    TXPwr  AFLS   Net    EIRP   Net    AFSL  RXPwr           Loss    CALC.    REQD.
+ E     STN.T        STN.E     T.R  (MHz)   (dBm)         ATGn   (dBw)  AtGn         (dBw)           (dB)     -I       -I    Margin
+--- ------.----  ------.----  -.- ----.--  --.--  --.- ---.--  ---.-- ---.--  --.- ----.--          ---.-- ----.--  ----.-- ----.--
+  1 19,425.0000  19,438.0000  5 5   12.06  21.00  1.00  -5.50  -14.50   6.40  0.00 -112.40   20% S: 160.71 -168.81  -139.93   28.88
+              Station U Ant. gain:         47.8                  Energy Dispersal:    0.00  .01% T: 165.23 -173.33  -139.93   33.40
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 136.20 -145.20  -139.93    5.27
+  1 19,425.0000  19,402.0000  5 5   22.06  21.00  1.00  -5.50  -14.50   6.40  0.00 -112.40   20% S: 160.71 -168.81  -137.44   31.37
+              Station U Ant. gain:         47.8                  Energy Dispersal:    0.00  .01% T: 165.23 -173.33  -137.44   35.89
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 136.10 -145.10  -137.44    7.66
+
+Case Number : 4              Interferer from Environment File        Analysis Type:  CHAN            PDF File    : leotevon_1
+                                                                     Margin       :   10.00
++-        Site Information                                                                          -+    Notes: Interference Case
+Call T    Call U   | Station  T       Station  U       | OP T   OP U   | Satellite Service | Radio/  |           Yes ____  No ____
+CALL E    Loc.Code | ES Site Name E   Satellite Name S | OP E   OP S   |  ARC 1     ARC 2  | Rain Zn |           Path Profile
++-------- --------- ---------------- -----------------   ------ ------    ---.---   --.---   ------- +           Yes ____  No ____
+CGL330A   CGL335    AHMIC HARBOUR (BAYVIEW RD / AHMI->   TS0042 TS0042      0.00     0.00     A  8               Blockage: ____ dB
+                             DUNCHURCH (193 ON-520) ON
+=TELSTEV  LEO_TEV   TEVIOTDALE          TELSLEOCNSTLTN   TELS   TS        Longitude:  45.00 Deg. W               At K=___
+ 
++----                      Case Geometry                    ---*+*---          Geometry to Rain Volume          ----+
+  Site     Dist     Azmth     Elev  |        Angle   Total Ant. |   Dist to Vol:   on ES     on TU    Azmth      Elev
+ T -> E    79.76    285.59     0.00 |                  Discr.   |   T -> Vol:     80.65     80.67    287.12      0.00
+ T -> U     5.08    287.83    -0.20 |  SET:    0.00      0.00   |   E -> Vol:      3.25      3.29    359.67      8.36
+ E -> U    74.68    104.73    -0.32 |  UTE:    2.24     13.79   |
+ E -> T    79.76    104.89     0.00 |                           |     Angle SEV:   8.36       Scang:   0.34
+ E -> S               0.00     0.00 |                           +     Angle UTV:   0.34                         ----+
+ 
+-- TX Interferer Stn.Ant.Sys.Info  ----- Station T --- TS ---  *+*  -- RX   Victim   Stn.Ant.Sys.Info  ----- Station E   --- ES  -
+Antenna #: 79     AUse: TR     Gain: 38.9 dB                    |   Antenna #:                    Gain:  6.4 dB        Coord Dist.
+TX.Ant.Code: VHLP2-18B         Model:VHLP2-18                   |   RX.Ant.Code: OMNI6.4_18G      Model:OMNI6.4_18G    Trop: 300 km
+Xref... Ant: VHLP2-18B                                          |   Xref... Ant: OMNI6.4_18G                           Prec: 300 km
+  Ant.Elev.:  329.30 m (AMSL)   TX.Ant.Ht:   18.3 m (AGL)       |     Ant.Elev.:  424.50 m (AMSL)   RX.Ant.Ht:    4.5 m (AGL)
+  Stn.Elev.:  311.00 m (AMSL)                                   +     Stn.Elev.:  420.00 m (AMSL)
+
+-- TX Interferer Sys.Eqp.CTX.Band Info - Station T --- TS ---  *+*  -  RX Victim Sys.Eqp.CTX.Band Info ----- Station E   --- ES  -
+Eqpt. Planned / Traffic Code: DFLT50    D7550                   |   Eqpt. Planned / Traffic Code: IS3600A   D8031
+      Default   Traffic Code:           D7550                   |   Eqpt. Default / Traffic Code: IS3600A   D8031
+                   Freq.Bnd : 18A                               +                      Freq.Bnd : 18B
+-                                                               -                                                                  -
+SC
+UA    TX.Freq.     RX.Freq.   Chn  Freq.   INT.   INT.   INT.   INT.   VIC.   VIC.  VIC.            Interference Req.: CCIR (CALC.)
+BS     (MHz)        (MHz)     Sts  Sep.    TXPwr  AFLS   Net    EIRP   Net    AFSL  RXPwr           Loss    CALC.    REQD.
+ E     STN.T        STN.E     T.R  (MHz)   (dBm)         ATGn   (dBw)  AtGn         (dBw)           (dB)     -I       -I    Margin
+--- ------.----  ------.----  -.- ----.--  --.--  --.- ---.--  ---.-- ---.--  --.- ----.--          ---.-- ----.--  ----.-- ----.--
+  1 17,865.0000  17,854.0000  5 5   12.31  18.00  0.30  24.81   12.81   6.40  0.00 -112.40   20% S: 155.52 -136.31  -139.36   -3.05
+              Station U Ant. gain:         38.9                  Energy Dispersal:    0.00  .01% T: 155.52 -136.31  -139.36   -3.05
+                                                               20% RAC/TAC Factor:  -21.73  .01% P: 154.80 -166.80  -139.36   27.44
+  1 17,865.0000  17,890.0000  5 5   23.69  18.00  0.30  24.81   12.81   6.40  0.00 -112.40   20% S: 155.52 -136.31  -138.99   -2.68
+              Station U Ant. gain:         38.9                  Energy Dispersal:    0.00  .01% T: 155.52 -136.31  -138.99   -2.68
+                                                               20% RAC/TAC Factor:  -21.73  .01% P: 154.84 -166.84  -138.99   27.85
+
+Case Number : 5              Interferer from Environment File        Analysis Type:  CHAN            PDF File    : leotevon_1
+                                                                     Margin       :   10.00
++-        Site Information                                                                          -+    Notes: Interference Case
+Call T    Call U   | Station  T       Station  U       | OP T   OP U   | Satellite Service | Radio/  |           Yes ____  No ____
+CALL E    Loc.Code | ES Site Name E   Satellite Name S | OP E   OP S   |  ARC 1     ARC 2  | Rain Zn |           Path Profile
++-------- --------- ---------------- -----------------   ------ ------    ---.---   --.---   ------- +           Yes ____  No ____
+CGV303    =RCTL9193 MONETVILLE   VICTORIA RD  SHANK RD   RCTL   RCTL        0.00     0.00     A  8               Blockage: ____ dB
+=TELSTEV  LEO_TEV   TEVIOTDALE          TELSLEOCNSTLTN   TELS   TS        Longitude:  45.00 Deg. W               At K=___
+ 
++----                      Case Geometry                    ---*+*---          Geometry to Rain Volume          ----+
+  Site     Dist     Azmth     Elev  |        Angle   Total Ant. |   Dist to Vol:   on ES     on TU    Azmth      Elev
+ T -> E    63.34    216.61     0.00 |                  Discr.   |   T -> Vol:     63.25     70.10      0.00      0.00
+ T -> U     4.19    212.70    -0.02 |  SET:    0.00      0.00   |   E -> Vol:      0.10      8.17    180.29      3.49
+ E -> U    59.16     36.54    -0.35 |  UTE:    3.92     27.70   |
+ E -> T    63.34     36.26     0.00 |                           |     Angle SEV: 176.50       Scang: 176.50
+ E -> S               0.00     0.00 |                           +     Angle UTV:   3.99                         ----+
+ 
+-- TX Interferer Stn.Ant.Sys.Info  ----- Station T --- TS ---  *+*  -- RX   Victim   Stn.Ant.Sys.Info  ----- Station E   --- ES  -
+Antenna #: 11     AUse: TR     Gain: 44.7 dB                    |   Antenna #:                    Gain:  6.4 dB        Coord Dist.
+TX.Ant.Code: ANT3C1218H        Model:ANT3C1218H                 |   RX.Ant.Code: OMNI6.4_18G      Model:OMNI6.4_18G    Trop: 300 km
+Xref... Ant: ANT3C1218H                                         |   Xref... Ant: OMNI6.4_18G                           Prec: 300 km
+  Ant.Elev.:  253.80 m (AMSL)   TX.Ant.Ht:   42.0 m (AGL)       |     Ant.Elev.:  424.50 m (AMSL)   RX.Ant.Ht:    4.5 m (AGL)
+  Stn.Elev.:  211.80 m (AMSL)                                   +     Stn.Elev.:  420.00 m (AMSL)
+
+-- TX Interferer Sys.Eqp.CTX.Band Info - Station T --- TS ---  *+*  -  RX Victim Sys.Eqp.CTX.Band Info ----- Station E   --- ES  -
+Eqpt. Planned / Traffic Code: ML18M440  D18440                  |   Eqpt. Planned / Traffic Code: IS3600A   D8031
+      Default   Traffic Code:           D18440                  |   Eqpt. Default / Traffic Code: IS3600A   D8031
+                   Freq.Bnd : 18A                               +                      Freq.Bnd : 18B
+-                                                               -                                                                  -
+SC
+UA    TX.Freq.     RX.Freq.   Chn  Freq.   INT.   INT.   INT.   INT.   VIC.   VIC.  VIC.            Interference Req.: FCSA (CALC.)
+BS     (MHz)        (MHz)     Sts  Sep.    TXPwr  AFLS   Net    EIRP   Net    AFSL  RXPwr           Loss    CALC.    REQD.
+ E     STN.T        STN.E     T.R  (MHz)   (dBm)         ATGn   (dBw)  AtGn         (dBw)           (dB)     -I       -I    Margin
+--- ------.----  ------.----  -.- ----.--  --.--  --.- ---.--  ---.-- ---.--  --.- ----.--          ---.-- ----.--  ----.-- ----.--
+  1 19,425.0000  19,438.0000  5 5   12.06  16.00  1.00  16.00    2.00   6.40  0.00 -112.40   20% S: 154.25 -145.85  -139.93    5.92
+              Station U Ant. gain:         38.9                  Energy Dispersal:    0.00  .01% T: 154.25 -145.85  -139.93    5.92
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 174.08 -188.08  -139.93   48.15
+  1 19,525.0000  19,510.0000  5 5   14.06  16.00  1.00  16.00    2.00   6.40  0.00 -112.40   20% S: 154.29 -145.90  -139.93    5.97
+              Station U Ant. gain:         38.9                  Energy Dispersal:    0.00  .01% T: 154.29 -145.90  -139.93    5.97
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 174.44 -188.44  -139.93   48.51
+  1 19,525.0000  19,546.0000  5 5   20.06  16.00  1.00  16.00    2.00   6.40  0.00 -112.40   20% S: 154.29 -145.90  -139.75    6.15
+              Station U Ant. gain:         38.9                  Energy Dispersal:    0.00  .01% T: 154.29 -145.90  -139.75    6.15
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 174.50 -188.50  -139.75   48.75
+  1 19,425.0000  19,402.0000  5 5   22.06  16.00  1.00  16.00    2.00   6.40  0.00 -112.40   20% S: 154.25 -145.85  -137.43    8.42
+              Station U Ant. gain:         38.9                  Energy Dispersal:    0.00  .01% T: 154.25 -145.85  -137.43    8.42
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 173.98 -187.98  -137.43   50.55
+
+Case Number : 6              Interferer from Environment File        Analysis Type:  CHAN            PDF File    : leotevon_1
+                                                                     Margin       :   10.00
++-        Site Information                                                                          -+    Notes: Interference Case
+Call T    Call U   | Station  T       Station  U       | OP T   OP U   | Satellite Service | Radio/  |           Yes ____  No ____
+CALL E    Loc.Code | ES Site Name E   Satellite Name S | OP E   OP S   |  ARC 1     ARC 2  | Rain Zn |           Path Profile
++-------- --------- ---------------- -----------------   ------ ------    ---.---   --.---   ------- +           Yes ____  No ____
+VAD416    VFE302    KINGSWAY II         HWY 17/3RD AVE   RCTL   RCTL        0.00     0.00     A  8               Blockage: ____ dB
+=TELSTEV  LEO_TEV   TEVIOTDALE          TELSLEOCNSTLTN   TELS   TS        Longitude:  45.00 Deg. W               At K=___
+ 
++----                      Case Geometry                    ---*+*---          Geometry to Rain Volume          ----+
+  Site     Dist     Azmth     Elev  |        Angle   Total Ant. |   Dist to Vol:   on ES     on TU    Azmth      Elev
+ T -> E    74.88    168.08     0.00 |                  Discr.   |   T -> Vol:     15.67     15.67    102.75      0.00
+ T -> U     3.39    102.61    -0.66 |  SET:    0.00      0.00   |   E -> Vol:     69.84     69.84    360.00     -0.10
+ E -> U    73.53    350.63    -0.30 |  UTE:   65.47     49.00   |
+ E -> T    74.88    348.22     0.00 |                           |     Angle SEV:   0.10       Scang:   0.45
+ E -> S               0.00     0.00 |                           +     Angle UTV:   0.45                         ----+
+ 
+-- TX Interferer Stn.Ant.Sys.Info  ----- Station T --- TS ---  *+*  -- RX   Victim   Stn.Ant.Sys.Info  ----- Station E   --- ES  -
+Antenna #: 11     AUse: TR     Gain: 39.8 dB                    |   Antenna #:                    Gain:  6.4 dB        Coord Dist.
+TX.Ant.Code: ANT00.618HPX      Model:ANT00.618HPX               |   RX.Ant.Code: OMNI6.4_18G      Model:OMNI6.4_18G    Trop: 300 km
+Xref... Ant: ANT00.618HPX                                       |   Xref... Ant: OMNI6.4_18G                           Prec: 300 km
+  Ant.Elev.:  377.00 m (AMSL)   TX.Ant.Ht:   52.0 m (AGL)       |     Ant.Elev.:  424.50 m (AMSL)   RX.Ant.Ht:    4.5 m (AGL)
+  Stn.Elev.:  325.00 m (AMSL)                                   +     Stn.Elev.:  420.00 m (AMSL)
+
+-- TX Interferer Sys.Eqp.CTX.Band Info - Station T --- TS ---  *+*  -  RX Victim Sys.Eqp.CTX.Band Info ----- Station E   --- ES  -
+Eqpt. Planned / Traffic Code: ML18M248  D18248                  |   Eqpt. Planned / Traffic Code: IS3600A   D8031
+      Default   Traffic Code:           D18248                  |   Eqpt. Default / Traffic Code: IS3600A   D8031
+                   Freq.Bnd : 18B                               +                      Freq.Bnd : 18B
+-                                                               -                                                                  -
+SC
+UA    TX.Freq.     RX.Freq.   Chn  Freq.   INT.   INT.   INT.   INT.   VIC.   VIC.  VIC.            Interference Req.: FCSA (CALC.)
+BS     (MHz)        (MHz)     Sts  Sep.    TXPwr  AFLS   Net    EIRP   Net    AFSL  RXPwr           Loss    CALC.    REQD.
+ E     STN.T        STN.E     T.R  (MHz)   (dBm)         ATGn   (dBw)  AtGn         (dBw)           (dB)     -I       -I    Margin
+--- ------.----  ------.----  -.- ----.--  --.--  --.- ---.--  ---.-- ---.--  --.- ----.--          ---.-- ----.--  ----.-- ----.--
+  1 17,920.0000  17,926.0000  5 5    6.94  22.00  0.70  -9.90  -17.90   6.40  0.00 -112.40   20% S: 155.00 -166.50  -140.33   26.17
+              Station U Ant. gain:         39.8                  Energy Dispersal:    0.00  .01% T: 155.00 -166.50  -140.33   26.17
+                                                               20% RAC/TAC Factor:  -17.47  .01% P: 142.01 -150.01  -140.33    9.68
+ 
+Number of reported TS-ES cases: 6

@@ -1,0 +1,91 @@
+ 
+     FREQUENCY COORDINATION SYSTEM ASSOCIATION                        PAGE:   1
+     MASTER DATA BASE -- TS-ES Interference Study Summary                 16:03
+          Project Number            : compa4_0
+          PDF File Name             : LEO_TEV_ON
+          Run Name                  : 1
+          PDF Type                  : E
+          Environment Type          : MDB_TS
+          Environment Name          :
+          Country (CAN/USA/ALL)     : ALL
+          Selected Environment Sites: ALL
+          Operator Codes            : ALL
+          Call Sign Codes           : ALL
+ 
+          Study Date                : 2026.11.03
+          Study Time                : 15:40
+          CPU Time                  : 00:02:31.218
+          Elapsed Time              : 00:23:24
+ 
+          Geostationary Orbit Study    : N
+          Propagation Loss Model       : TSIP CCIR-SJM
+          Maximum Frequency Separation :   300
+          Coordination Distance (km)   :   300
+          Analysis type                :  CHAN
+          Margin (dB)                  :  10.0
+          Channel Status Codes (0 - 9) : 0,1,2,3,4,5,6,7,8,9
+ 
+          Reports run:
+          Execution Report             : Y
+          Study Summary Report         : Y
+          Stations Analyzed Report     : Y
+          Case Detail Report           : Y
+          Case Summary Report          : Y
+ 
+          Number of TS-ES Stations Passed :  1268
+          Number of ES->TSStations Passed :  0
+          Number of TS Cases        :    0
+          Number of ES Cases        :    6
+               Interference Tables:-
+                    tt_leotevon_1_parm Table
+                    tt_leotevon_1_erro Table
+                    tt_leotevon_1_site Table
+                    tt_leotevon_1_ante Table
+                    tt_leotevon_1_chan Table
+ 
+     FREQUENCY COORDINATION SYSTEM ASSOCIATION                        PAGE:   1
+     MASTER DATA BASE -- ES-TS Interference Study Summary                 16:03
+          Project Number                 : compa4_0
+          PDF File Name                  : LEO_TEV_ON
+          Run Name                       : 1
+          PDF Type                       : E
+          Environment Type               : MDB_TS
+          Environment Name               :
+          Country (CAN/USA/ALL)          : ALL
+          Selected Environment Sites     : ALL
+          Operator Codes                 : ALL
+          Call Sign Codes                : ALL
+ 
+          Study Date                     : 2026.11.03
+          Study Time                     : 15:40
+          CPU Time                       : 00:02:31.218
+          Elapsed Time                   : 00:23:24
+ 
+          Geostationary Orbit Study (Y/N): N
+          Propagation Loss Model         : TSIP CCIR-SJM
+          Maximum Frequency Separation   : 300
+          TX Tropospheric Dist.          : 300   km
+          RX Tropospheric Dist.          : 300   km
+          TX Precipitation Dist.         : 300   km
+          RX Precipitation Dist.         : 300   km
+          Analysis type                  : CHAN
+          Margin (dB)                    : 10.0
+          Channel Status Codes (0 - 9)   : 0,1,2,3,4,5,6,7,8,9
+ 
+          Reports run:
+          Execution Report               : Y
+          Study Summary Report           : Y
+          Stations Analyzed Report       : Y
+          Case Detail Report             : Y
+          Case Summary Report            : Y
+ 
+          Number of TS-ES Stations Passed: 1268
+          Number of ES-TS Stations Passed: 0
+          Number of TS Cases             : 0
+          Number of ES Cases             : 6
+               Interference Tables:-
+                    tt_leotevon_1_parm Table
+                    tt_leotevon_1_erro Table
+                    tt_leotevon_1_site Table
+                    tt_leotevon_1_ante Table
+                    tt_leotevon_1_chan Table

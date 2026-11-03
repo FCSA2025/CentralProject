@@ -1,0 +1,31 @@
+
+*
+* TSIP PARAMETER FILE NAME: leotevon
+* Project Code [compa4_0]
+
+FREQUENCY COORDINATION SYSTEM ASSOCIATION
+
+TSIP build 261103-1533/64-R Error Report for Run Name '1', at 2026.11.03 15:40
+Project Code [compa4_0] Process ID 10144
+Proposed type...........: E
+Environment type........: MDB_TS
+Proposed Name...........: LEO_TEV_ON
+Environment Name........: 
+TSORB Report............: N
+Loss Calculation Type...: 1
+Frequency Separation....: 300.00
+Coordination Distance...:- (by site)
+             LEO_TEV      Call1            Tropo Precip
+                        : =TELSTEV     TX    300    300
+                                       RX    300    300
+Analysis Option.........: CHAN
+Margin Requested........: 10.00
+Channel Status Codes....: (10) 0,1,2,3,4,5,6,7,8,9
+Country Selection.......: ALL
+Site Selection..........: ALL
+Codes...................: (0) 
+Run Name................: 1
+Keyword Parameter Field.: ""
+Date....................: 2026.11.03
+Time....................: 15:40
+Working . . .

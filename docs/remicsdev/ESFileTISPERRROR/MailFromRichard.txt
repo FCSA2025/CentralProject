@@ -1,0 +1,14 @@
+Hello again, Jason.
+
+ 
+
+I ran an interference analysis in MICS yesterday for an earth station and received the attached error log file after executing the TSIP. I’ve also attached the ES data file (the TSIP Parameter file has the same name). I carried out the validation of the file in MICS prior to running the analysis, and there were no errors or warnings.
+
+ 
+
+Could you please take a look when you have a chance?
+
+ 
+
+Thanks.
+Richard
