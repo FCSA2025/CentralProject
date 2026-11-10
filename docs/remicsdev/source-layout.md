@@ -1,7 +1,7 @@
 # ReMICS Dev — where source code lives
 
 **Codebase:** remicsdev  
-**Verified:** 2026-06-23 (filesystem search, `mics.csproj`, first live markup edit on `Tlogin.aspx`)  
+**Verified:** 2026-06-23 (filesystem search, `mics.csproj`, first live markup edit on `Tlogin.aspx`). Import / validate / update paths rechecked 2026-11-10 on this server.  
 **Prerequisite:** [Infrastructure mapping](infrastructure-mapping.md), [Web application structure](web-app-structure.md)  
 **Context file:** [`context/codebases/remicsdev.yaml`](../../context/codebases/remicsdev.yaml)
 
@@ -82,6 +82,28 @@ Unlike the web app, batch tools follow a **source → build → deploy** pattern
 Some console projects also live as **IIS site-root siblings** (`D:\inetpub\remicsdev\KillTable\`, etc.) and are referenced from `mics.sln` via `..\`. Batch source of truth for most new work is still **`MicsBatchProgs`**, not a missing `..\BatchProgs` path in the solution.
 
 See [Batch programs](batch-programs.md) for build/deploy detail.
+
+---
+
+## Import, validate, and update (checked 2026-11-10)
+
+This website server is **IIS-REMICS-PROD**, `IIS-REMICS-PROD.cloudmicsdev.ca`, IP **10.0.0.39** (the 39 server). The new site is RemIcsReWrite. The C# it is running is on this server, not in a second source tree.
+
+| Step | Website code the new site uses | Program that does the work |
+|------|--------------------------------|----------------------------|
+| Import | `D:\inetpub\remicsdev\mics\RemIcsReWrite\upload.ashx`, then `D:\inetpub\remicsdev\mics\Tfileactions\TwsTabUtil.asmx.cs` (`importTable`) | `D:\MicsBatchProgs\MicsBat\FtImport` and `FeImport` |
+| Validate | The same `TwsTabUtil.asmx.cs` (`valFile`). RemIcsReWrite has no separate validate engine. | `D:\MicsBatchProgs\MicsBat\FtValidate` and `FeValidate` |
+| Update | `D:\inetpub\remicsdev\mics\RemIcsReWrite\dbupdate.ashx` (gate and notify), then `TwsTabUtil.asmx.cs` (`exportForUpdate`) | `FtPrint` and `FePrint` stage the file. Member post is `MtUpdate` and `MeUpdate`. |
+
+The site launches the built programs from `D:\develbat\`.
+
+The old website pages are still on this server. The new site does not show them. It still calls the same `TwsTabUtil` service and the same `D:\develbat` programs.
+
+- `D:\inetpub\remicsdev\mics\Tfileactions\import.aspx.cs`
+- `D:\inetpub\remicsdev\mics\Tfileactions\validate.aspx.cs`
+- `D:\inetpub\remicsdev\mics\Tpcnmenu\DbUpdate.aspx.cs`
+
+`D:\inetpub\remicsdev\mics\RemIcsReWrite\` is a real directory, not a symlink. On 2026-11-10, `upload.ashx`, `dbupdate.ashx`, and `files.ashx` there were last written 2026-11-05. The copy under `config/remicsdev/source/mics/RemIcsReWrite/` was last written 2026-09-02. Edit the live tree on this server when changing the site that is actually running.
 
 ---
 

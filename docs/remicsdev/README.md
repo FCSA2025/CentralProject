@@ -11,7 +11,7 @@ Machine-readable context: [`context/codebases/remicsdev.yaml`](../../context/cod
 | Doc | Status | Summary |
 |-----|--------|---------|
 | [Database access](database-access.md) | **Complete** | sqlcmd wrapper, schemas, read/write conventions |
-| [Source layout — where to edit code](source-layout.md) | **Complete** | Web vs batch paths; inetpub = web source; env copies |
+| [Source layout — where to edit code](source-layout.md) | **Complete** | Web vs batch paths; inetpub = web source; import/validate/update on the 39 server (2026-11-10) |
 | [Environments & URLs](environments-and-urls.md) | **Complete** | IIS/DNS verified; prod URLs not on this server |
 | [Web application structure](web-app-structure.md) | **Complete** | Folders, shared libs, batch invoke path, verification script |
 | [Login flow & session model](login-flow.md) | **Complete** | Auth path, session keys — source + browser validated |
