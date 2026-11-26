@@ -1,0 +1,8 @@
+*===========================================================================
+* ES-PDF: p05es_lk, Phase 0.5 OPTIONAL location rename (LK) - classic only
+* Apply ONLY while =P05ES1 exists. Renames to =P05ESX then back with reverse file.
+* 2026.11.26 17:31:27
+*===========================================================================
+TE,U,P05ESLK, ,2022.01.17,12:08
+TD,
+LK,=P05ES1,=P05ESX,

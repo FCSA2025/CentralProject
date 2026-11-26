@@ -1,10 +1,12 @@
--- ProcessESFileSQL step 1: SelectFile
+-- LEGACY multi-step ProcessESFileSQL. Current job is AllInOne under
+-- docs/remicsdev/sql/es-tsql-sync/remicsdev/job_AllInOne.sql
+-- Inbox: \\10.0.0.39\d$\updates\ESFiles\RelInbox
 DECLARE @p_Directory varchar(510)
 DECLARE @p_FileNameLoaded varchar(510)
 DECLARE @SuccessYN char(1) = 'Y'
 DECLARE @Username varchar(125) = 'FCSA'
 
-SET @p_Directory = '\\10.0.0.39\d$\updates\primary\UnprocessedESFiles'
+SET @p_Directory = '\\10.0.0.39\d$\updates\ESFiles\RelInbox'
 
 EXEC usp_ESSelect @p_Directory, @Username, @p_FileNameLoaded OUTPUT
 

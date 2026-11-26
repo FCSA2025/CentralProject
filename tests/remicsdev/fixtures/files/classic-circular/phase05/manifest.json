@@ -1,0 +1,67 @@
+﻿{
+    "phase":  "0.5",
+    "purpose":  "Classic ProcessESFileSQL / ProcessTSFileSQL full cmd circular coverage",
+    "submitter_hint":  "fwmda",
+    "es_inbox":  "D:\\updates\\ESFiles\\RelInbox",
+    "ts_inbox":  "D:\\updates\\TSFiles\\RelInbox (or clean temp RelInbox)",
+    "es_site":  "=P05ES1",
+    "ts_sites":  [
+                     "Q9P501",
+                     "Q9P502"
+                 ],
+    "run_order_es":  [
+                         "p05es_01_add",
+                         "p05es_02_n",
+                         "p05es_03_u",
+                         "p05es_04_b",
+                         "p05es_05_del"
+                     ],
+    "run_order_ts":  [
+                         "p05ts_01_add",
+                         "p05ts_02_n",
+                         "p05ts_03_u",
+                         "p05ts_04_b",
+                         "p05ts_05_del"
+                     ],
+    "cmds_covered":  [
+                         "A",
+                         "N",
+                         "U",
+                         "B",
+                         "D"
+                     ],
+    "es_row_types":  [
+                         "TE",
+                         "TD",
+                         "SK",
+                         "SD",
+                         "AK",
+                         "AT",
+                         "AR",
+                         "AS",
+                         "ZK",
+                         "CK",
+                         "CT",
+                         "CR"
+                     ],
+    "ts_row_types":  [
+                         "TT",
+                         "SK",
+                         "SD",
+                         "AK",
+                         "AQ",
+                         "AO",
+                         "CK",
+                         "CT",
+                         "CR",
+                         "CQ",
+                         "CO"
+                     ],
+    "zk_cmd_field":  3,
+    "notes":  [
+                  "Do not use seq10 MeUpdate fixtures for classic usp_ES* jobs.",
+                  "phase0es1_* used ZK,A,N,N which sets cmd_azim=N (field 3); Phase 0.5 uses ZK,N,{cmd},N.",
+                  "Blank (B) is validate-legal; update may no-op â€” still included for coverage.",
+                  "optional/ LK files are separate and rename the ES location PK."
+              ]
+}

@@ -29,12 +29,12 @@ WHERE OriginalFilename = @p_FileNameLoaded
 
 IF @SuccessYN = 'Y'
 BEGIN
-    DECLARE @Source Varchar(2055) = 'copy \\10.0.0.39\d$\updates\primary\UnprocessedESFiles\' + @p_FileNameLoaded + ' '
-    DECLARE @Destination Varchar(2055) = '\\10.0.0.39\d$\updates\primary\UnprocessedESFiles\RelCompleted\' + @p_FileNameLoaded
+    DECLARE @Source Varchar(2055) = 'copy "\\10.0.0.39\d$\updates\ESFiles\RelInbox\' + @p_FileNameLoaded + '" '
+    DECLARE @Destination Varchar(2055) = '"\\10.0.0.39\d$\updates\ESFiles\RelInbox\RelCompleted\' + @p_FileNameLoaded + '"'
     DECLARE @SQLCopyCommand Varchar(4300) = @Source + @Destination
     EXEC master..xp_cmdshell @SQLCopyCommand
 
-    DECLARE @SQLDelCommand Varchar(4300) = 'del \\10.0.0.39\d$\updates\primary\UnprocessedESFiles\' + @p_FileNameLoaded + ' '
+    DECLARE @SQLDelCommand Varchar(4300) = 'del "\\10.0.0.39\d$\updates\ESFiles\RelInbox\' + @p_FileNameLoaded + '"'
     EXEC master..xp_cmdshell @SQLDelCommand
 
     DELETE FROM t_ESLoadRaw WHERE OriginalFileName = @p_FileNameLoaded AND Username = @Username

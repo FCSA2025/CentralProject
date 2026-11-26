@@ -4,10 +4,11 @@
     Simulate production ES files arriving in the remicsdev ES inbox.
 
 .DESCRIPTION
-    Copies one or more ES fixtures into D:\updates\primary\UnprocessedESFiles using
-    the same username_timestamp_pdf.txt naming the SQL job and auto-processor expect.
-    Does not INSERT adm.t_UpdateQueue_local (prod copy does not enqueue). ProcessESFileSQL
-    picks the file on its 20-minute cycle, or immediately with -StartJob.
+    Copies one or more ES fixtures into D:\updates\ESFiles\RelInbox using
+    the same username_timestamp_pdf.txt naming the classic ProcessESFileSQL job expects.
+    Does not INSERT adm.t_UpdateQueue_local. ProcessESFileSQL picks the file on its
+    20-minute cycle, or immediately with -StartJob.
+    Rewrite MeUpdate still uses D:\updates\primary\UnprocessedESFiles (separate tree).
 
 .PARAMETER Source
     Fixture .txt to copy. Default: seq10 cyces01d.
@@ -40,7 +41,7 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 $RepoRoot = Split-Path $PSScriptRoot -Parent
-$Inbox = 'D:\updates\primary\UnprocessedESFiles'
+$Inbox = 'D:\updates\ESFiles\RelInbox'
 $Completed = Join-Path $Inbox 'RelCompleted'
 $DefaultSource = Join-Path $RepoRoot 'tests\remicsdev\fixtures\files\updates-primary\circular\seq10\es\cyc1_2608061112_cyces01d.txt'
 $InvokeSql = Join-Path $PSScriptRoot 'Invoke-RemicsDevSql.ps1'

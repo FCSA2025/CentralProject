@@ -1,15 +1,11 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-    Create or replace SQL Agent job ProcessESFileSQL on remicsdev.
+    DEPRECATED wrapper — use Deploy-RemicsDevEsTsqlSync.ps1.
 
 .DESCRIPTION
-    Clone of ProcessTSFileSQL for ES files dropped in
-    \\10.0.0.39\d$\updates\primary\UnprocessedESFiles (IIS inbox; SQL is on EC2AMAZ-9DKDM82).
-    Uses dbo.usp_ES* on remicsdev. Skips files already queued in adm.t_UpdateQueue_local
-    (N/P) so rewrite MeUpdate and this job do not steal from each other.
-    Schedule: every 20 minutes (same as ProcessTSFileSQL). Step 1 fail = quit success
-    when the inbox is empty.
+    ProcessESFileSQL is now the prod-shaped AllInOne job on
+    \\10.0.0.39\d$\updates\ESFiles\RelInbox. This script forwards to the sync deploy.
 #>
 [CmdletBinding()]
 param(
@@ -19,6 +15,16 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
+$forward = Join-Path $PSScriptRoot 'Deploy-RemicsDevEsTsqlSync.ps1'
+Write-Warning "Deploy-ProcessESFileSQLJob.ps1 is deprecated; forwarding to Deploy-RemicsDevEsTsqlSync.ps1"
+if ($Disabled) {
+    & $forward
+} else {
+    & $forward -Enabled
+}
+return
+
+# --- legacy body kept below for reference only (unreachable) ---
 $RepoRoot = Split-Path $PSScriptRoot -Parent
 $StepDir = Join-Path $RepoRoot 'docs\remicsdev\sql\process-es-file-sql'
 $InvokeSql = Join-Path $PSScriptRoot 'Invoke-RemicsDevSql.ps1'
