@@ -12,14 +12,14 @@ Both environments use a **single T-SQL step** (`AllSteps`) that runs:
 |--|------------|-----------|
 | Job name | `ESLoad - Production - AllInOne` | `ProcessESFileSQL` |
 | Step DB | `micsprod` | `remicsdev` |
-| Inbox | `\\10.0.0.104\d$\updates\ESFiles\RelInbox` | `\\10.0.0.39\d$\updates\ESFiles\RelInbox` |
-| Completed | `...\ESFiles\RelInbox\RelCompleted\` | same pattern on `.39` |
+| Inbox | `\\10.0.0.104\d$\updates\ESFiles\RelInbox` | `\\IIS-REMICS-PROD\Updates\ESFiles\RelInbox` |
+| Completed | `...\ESFiles\RelInbox\RelCompleted\` | `\\IIS-REMICS-PROD\Updates\ESFiles\RelInbox\RelCompleted` |
 | Enabled after script | **0** (disabled) | **0** (disabled) |
 | Category | `Database Maintenance` | `Database Maintenance` |
 | Schedule | attach/create `Run Every 20  mins.` | same |
 | Script idempotency | drop job if exists, then recreate | same |
 
-Rewrite / MeUpdate remains on `primary\UnprocessedESFiles` (separate tree). Classic jobs must not point there.
+Rewrite / MeUpdate remains on `primary\UnprocessedESFiles` (separate tree). Classic jobs must not point there. Website Transfer (`exportForUpdate`) writes RelInbox as of Phase 3 (2026-11-27); see [phase1-classic-relinbox-plan.md](phase1-classic-relinbox-plan.md).
 
 ## Production job extras (from script)
 
@@ -43,10 +43,13 @@ Source of truth for recreate:
 | | remicsdev instance |
 |--|-------------------|
 | Job | `ProcessTSFileSQL` → `ReMicsProd` |
-| Default inbox in live steps | `\\10.0.0.67\d$\...\TSFiles\RelInbox` (large backlog hazard) |
+| Default inbox in live steps | `\\IIS-REMICS-PROD\Updates\TSFiles\RelInbox` (Phase 2, 2026-11-27; job still disabled) |
 | Phase 0 / 0.5 test inbox | `\\10.0.0.39\d$\updates\_phase0\TSFiles\RelInbox` (temporary) |
 
-## Phase 0.5 fixture run (2026-11-26)
+## Phase 0.5 fixture run
 
-- ES RelInbox cycle A/N/U/B/D: all completed OK.
-- TS clean inbox: A/N/U/D OK; **B rejected by TS validate** (A/D/N/U only). See [phase05-classic-circular-fixtures-2026-11-26.md](phase05-classic-circular-fixtures-2026-11-26.md).
+Closed 2026-11-27. See [phase05-classic-circular-fixtures-2026-11-26.md](phase05-classic-circular-fixtures-2026-11-26.md).
+
+- ES RelInbox: A, LK round-trip, N, U, B, D all `CompletedYN='Y'`. `=P05ES1` / `=P05ESX` net-zero.
+- TS clean inbox: A/N/U/D OK. B fails validate (A/D/N/U only). `Q9P501` / `Q9P502` net-zero.
+- Both jobs left disabled. TS path put back on the `.67` RelInbox. Phase 2 later moved both jobs to `\\IIS-REMICS-PROD\Updates\...` and left them disabled. Phase 4 (2026-11-27) retested those share paths end-to-end; see [phase1-classic-relinbox-plan.md](phase1-classic-relinbox-plan.md).

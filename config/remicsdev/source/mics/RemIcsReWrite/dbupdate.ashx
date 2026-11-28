@@ -270,10 +270,10 @@ namespace RemIcsReWrite
         {
             stagingFile = null;
             stagingPath = null;
-            string primaryRoot = @"D:\updates\primary";
+            // Classic Transfer (exportForUpdate) writes RelInbox. MeUpdate / Update Queue still use D:\updates\primary.
             string searchDir = string.Equals(filetype, "ES", StringComparison.OrdinalIgnoreCase)
-                ? Path.Combine(primaryRoot, "UnprocessedESFiles")
-                : primaryRoot;
+                ? @"D:\updates\ESFiles\RelInbox"
+                : @"D:\updates\TSFiles\RelInbox";
             if (!Directory.Exists(searchDir)) return;
 
             string prefix = user + "_";

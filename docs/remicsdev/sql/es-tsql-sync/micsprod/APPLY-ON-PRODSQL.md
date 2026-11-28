@@ -29,4 +29,4 @@ Leave the job **disabled** until a single file is walked through RelInbox → Re
 
 ## 4. Website / Transfer
 
-Classic T-SQL ES drop path must become `...\ESFiles\RelInbox`. Rewrite `dbupdate.ashx` / MeUpdate stays on `primary\UnprocessedESFiles`.
+Classic T-SQL ES drop path must become `...\ESFiles\RelInbox`. On remicsdev that Transfer cutover is done (Phase 3, 2026-11-27): `exportForUpdate` and `dbupdate.ashx` staging lookup use RelInbox; MeUpdate / Update Queue stay on `primary\UnprocessedESFiles`. Production `.104` still needs the same Transfer path change when its RelInbox job is enabled.

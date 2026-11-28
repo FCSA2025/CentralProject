@@ -1,6 +1,6 @@
 ---
 name: Prod move gap review
-overview: "Phase 0 is everything that can be done before server 39 joins cloudmicsprod. The production domain controller is Windows Server 2012, so the account, policy, and DNS clicks are written for that server. The join, web.config cutover, and nightly TSIP compare still come after."
+overview: "Phase 0 is everything that can be done before server 39 joins cloudmicsprod. DC AD/GPO/DNS work completed 2026-11-23 on Windows Server 2012 (WIN-BICBDCV88UR). GPO user rights were written via SYSVOL GptTmpl.inf because the Impersonate GPMC dialog blocks OK without Administrators+SERVICE. Remaining Phase 0 is on server 39. Join and cutover still come after."
 todos:
   - id: diag-script
     content: "Specify the 2014 read-only script: identity, jobs, mail, and a connectivity check to development SQL. Disk space is not a gate."
@@ -30,9 +30,9 @@ isProject: false
 
 Saved into this repo on 2026-11-12. This file is the copy on `E:\` and on GitHub. The Cursor profile copy is not the one to use after a different Windows login. Passwords are not in this file.
 
-Source: [prod-domain-move.md](prod-domain-move.md). Status is still draft (2026-11-06). Nothing has been created on the production domain: no account, database, job, or domain join.
+Source: [prod-domain-move.md](prod-domain-move.md). Status draft (**2026-11-27**). **Snapshot:** [prod-domain-move-status-2026-11-27.md](prod-domain-move-status-2026-11-27.md). **Architecture:** two prod websites → `micsprod` + `ReMicsDev`; each loads only its own RelInbox; compare jobs for testing; no post-cutover load from `cloudmicsdev`. **`ReMics ProcessTSFile` required.** DC Phase 0 + `05` PASS done. No domain join yet.
 
-This move does **not** replace `micsprod`. It puts this website server (`IIS-REMICS-PROD`, `10.0.0.39`) into `cloudmicsprod`, and creates a second database, `ReMicsDev`, on the production SQL Server 2014 computer. The live site keeps using development SQL Server 2022 (`EC2AMAZ-9DKDM82\REMICS_DEV` / `remicsdev`) until the cutover sitting.
+This move does **not** replace `micsprod`. It puts this website server (`IIS-REMICS-PROD`, `10.0.0.39`) into `cloudmicsprod` (`cloudmicsprod.ca` / NetBIOS `CLOUDMICSPROD`), and creates a second database, `ReMicsDev`, on the production SQL Server 2014 instance `WIN-P1HBPCLS6V4\PRODSQL`. The domain controller is a separate EC2 instance: `WIN-BICBDCV88UR` at `10.0.0.85`. The live site keeps using development SQL Server 2022 (`EC2AMAZ-9DKDM82\REMICS_DEV` / `remicsdev`) until the cutover sitting.
 
 A SQL Server 2022 backup cannot be restored onto SQL Server 2014 (`12.0.6024.0`). `ReMicsDev` is scripted for 2014 and the rows are copied.
 
@@ -46,63 +46,60 @@ flowchart TD
   reviewProc["3. Read the eight procedures"]
   adAccount["4. Confirm the Phase 0 account, policy, and DNS record"]
   joinBox["5. Snapshot, DNS, join, restart, new app-pool account"]
-  mailJob["6. Database Mail and one mail job, still disabled"]
+  mailJob["6. Two mail jobs, file-import pairs, and the inbox copy"]
   website["7. Point the website at ReMicsDev"]
   compare["8. Compare, then one TS and one ES PDF"]
   tsipStore["9. micsprod TSIP store, capture job, nightly compare"]
   phase0 --> diag2014 --> buildDb --> reviewProc --> adAccount --> joinBox --> mailJob --> website --> compare --> tsipStore
 ```
 
-**Jobs to create** on the 2014 server, disabled until reviewed. Three run in `ReMicsDev` only: `Email Queue ReMicsDev`, `ProcessESFileSQL ReMicsDev`, `User Tables Reconcile ReMicsDev`. Two more, in step 9, read and write `micsprod` plus `ReMicsDev`: a 15-minute TSIP capture and a 03:30 compare. They do not change live working tables or billing jobs.
+**Jobs to create** on PRODSQL, disabled until after cutover tests. `ReMics*` prefix = writes `ReMicsDev` from the remicsdev site RelInbox only. Production loaders write `micsprod` from the `.104` site. Names: `Email Queue micsprod`, `ReMics Email Queue`, **`ReMics ProcessTSFile` (required)**, `ReMics ProcessESFileSQL` (done via `05`), `ReMics User Tables Reconcile` (done), plus **TSIP dual-run compare** jobs (section 9): every TSIP is run against **both** databases; a 15‑minute capture and a 03:30 nightly compare (`tsip_compare`) record and diff the two sides. After the website points at `ReMicsDev`: step 8 Reconcile; step 9 `AlertMailProfile` + Email Queue test; **step 10** enables **`ReMics ProcessESFileSQL` and `ReMics ProcessTSFile` on PRODSQL** after one Transfer each — not `ProcessTSFileSQL` on `REMICS_DEV`. Mail only from the submitting site’s queue. Compare jobs do not replace RelInbox loaders. Details: [prod-domain-move.md](prod-domain-move.md).
 
-**Jobs to leave** on development SQL: the three `acctw_*` billing jobs, anything that writes `micsprod`, backup/DBCC, the duplicate email jobs, and `ReMicsProd` jobs (`ProcessTSFileSQL`, `MtoTLAML`, `TtoMLAML`, `Generate MicsId`).
+**Jobs to leave** on development SQL: `acctw_*`, backup/DBCC, refresh/restore, and `ReMicsProd` LAML jobs (`ProcessTSFileSQL`, `MtoTLAML`, `TtoMLAML`, `Generate MicsId`). Those are **not** the post-cutover remicsdev website load path.
 
 **Account, policy, and DNS** are created in Phase 0 on the Windows Server 2012 domain controller, before server 39 joins. Step 4 later only confirms they are still in place.
 
-**Website cutover** edits [config/remicsdev/mics/web.config](../../config/remicsdev/mics/web.config): `SQL_INSTANCE` to the 2014 name, `ADDomain` to `CLOUDMICSPROD`, `ADUser` / LDAP to the production domain controller, `SiteName` and `SiteDomain` to the new browser name. `DBName` stays `remicsdev` (SQL treats that as the same database as `ReMicsDev`). `UseDbAuth` stays `true`. System DSN `remicsdev` is repointed at the 2014 instance, database `ReMicsDev`.
+**Website cutover** edits [config/remicsdev/mics/web.config](../../config/remicsdev/mics/web.config): `SQL_INSTANCE` to `WIN-P1HBPCLS6V4\PRODSQL`, `ADDomain` to `CLOUDMICSPROD`, `ADUser` / LDAP to `WIN-BICBDCV88UR.cloudmicsprod.ca`, `SiteName` and `SiteDomain` to `remicsdev.cloudmicsprod.ca`. `DBName` stays `remicsdev` (SQL treats that as the same database as `ReMicsDev`). `UseDbAuth` stays `true`. System DSN `remicsdev` is repointed at `WIN-P1HBPCLS6V4\PRODSQL`, database `ReMicsDev`.
 
 ## Already called out as not written
 
 The draft’s own “Still to refine” list:
 
-- The read-only script for the 2014 computer (name, domain controller, jobs, Database Mail, Agent account).
-- The 2014 schema script and the table-by-table row copy.
+- Remaining before cutover (2026-11-27 clarify): **required** disabled `ReMics ProcessTSFile`; verify TS objects in `ReMicsDev`; disabled compare jobs; item 11; cutover paper. `05` PASS covered procs + ES + AllInOne. `AlertMailProfile` / pool login / enable jobs = cutover+.
+- Build scripts: [`sql/remicsdev-build/01_CloneMicsprodToReMicsDev.sql`](sql/remicsdev-build/01_CloneMicsprodToReMicsDev.sql) on PRODSQL, then [`sql/remicsdev-build/02_DiffMicsprodToRemicsDev.sql`](sql/remicsdev-build/02_DiffMicsprodToRemicsDev.sql) on development. See [sql/remicsdev-build/README.md](sql/remicsdev-build/README.md).
 - The read-only compare of tables, views, procedures, and row counts.
 - A line-by-line read of these eight objects before any new job is enabled: `dbo.user_schema`, `dbo.usp_ESSelect`, `dbo.usp_TSSelect`, `dbo.usp_CalculateBillingEstimateAndActual`, `releases.AssignReleaseType`, `hulme.IOgetFileSizeBytes`, `hulme.IOgetFileSizeBytesAsString`, `hulme.IOlistFilesinDirAsTable`.
 
 ## Phase 0 — before server 39 joins the domain
 
-The production domain controller is a **Windows Server 2012** instance. The clicks below use that version: Server Manager opens at sign-in, and the tools are under **Tools** at the top right. Windows Server 2012 R2 has the same Tools menu. The SQL computer is a different machine (Windows Server 2012 R2, SQL Server 2014). Server 39 is Windows Server 2022. If the domain controller has no desktop, stop and do the same settings with PowerShell. Do not guess menu names from a newer Windows.
+The production domain controller is a **Windows Server 2012** instance (`WIN-BICBDCV88UR`, `10.0.0.85`). The clicks below use that version: Server Manager opens at sign-in, and the tools are under **Tools** at the top right. Windows Server 2012 R2 has the same Tools menu. The SQL computer is a **different EC2 instance**: `WIN-P1HBPCLS6V4` running SQL Server 2014 instance `WIN-P1HBPCLS6V4\PRODSQL`. Server 39 is Windows Server 2022. If the domain controller has no desktop, stop and do the same settings with PowerShell. Do not guess menu names from a newer Windows.
+
+Confirmed 2026-11-16 from `nltest` / `@@SERVERNAME` / `sys.dm_server_services` / mail / jobs: DNS / forest `cloudmicsprod.ca`, NetBIOS `CLOUDMICSPROD`, DC `WIN-BICBDCV88UR` / `10.0.0.85`, SQL `WIN-P1HBPCLS6V4\PRODSQL`, SQL Agent (`PRODSQL`) = `CLOUDMICSPROD\SQLAgentService` (Running). Database Mail profile `FCSA Mail Profile` (accounts `SES`, `SESProd`; SMTP `email-smtp.ca-central-1.amazonaws.com:587`). No `AlertMailProfile` yet. Collation seen: `Latin1_General_CI_AI`. Empty `ReMicsDev` exists. Existing Agent jobs include enabled `acctw_*` and `ProcessTSFile` on `micsprod`; no `ReMicsDev` jobs yet.
 
 Server 39 cannot see `cloudmicsprod` (`nltest` status 1355). Nothing in Phase 0 changes its DNS or joins it. Passwords are typed into the password store and into the wizards. They are not written into this plan, the repo, or a text file.
 
+### Windows Server 2012: PowerShell and RDP paste (learned 2026-11-23)
+
+The production DC is **Windows Server 2012**. The default blue **Windows PowerShell** console host fights RDP clipboard: pasted text often does not appear, Ctrl+V does nothing, and you only discover the paste worked after Enter. That is a 2012 console-host problem, not a wrong PowerShell *language* version.
+
+**Use on this DC (recommended order):**
+
+1. **Windows PowerShell ISE** (built into Server 2012) — Start → **PowerShell ISE** → Run as administrator. Ctrl+V works in the script pane and the console pane. Prefer this for any interactive work on `WIN-BICBDCV88UR`.
+2. **Notepad → `.ps1` → run** — Paste into Notepad (Ctrl+V usually works), save under `C:\Temp\`, then in elevated ISE or PowerShell: `Set-ExecutionPolicy Bypass -Scope Process -Force` then `& C:\Temp\YourScript.ps1`.
+3. Blue console only if needed — title bar → **Properties** → **Options** → enable **QuickEdit Mode**; paste with **right-click**, not Ctrl+V. Also set **Defaults** the same way for new windows.
+4. On the **local** RDP client: Show Options → Local Resources → **Clipboard** checked, then reconnect if paste never arrives at all.
+
+**Do not install PowerShell 7 on the DC for this work.** Windows PowerShell 4.x + **ISE** (or script files) is enough and matches Server 2012. PowerShell 7 is optional later on Server 2022 (server 39), where the console paste story is already better.
+
+**UAC:** Domain Admins still need an elevated window to write under `C:\Windows\SYSVOL`. Prefer Run as administrator for ISE/PowerShell over turning UAC off on a production DC. Non-elevated Notepad often cannot save `GptTmpl.inf`.
+
 ### 0.1 Read-only check on the SQL Server 2014 computer
 
-Do this on the computer where you already open `micsprod`, not on server 39. Sign in the way you already do. Open PowerShell (on Server 2012 R2: Server Manager, Tools, Windows PowerShell). Paste the script. It only reads.
+Do this on the SQL computer `WIN-P1HBPCLS6V4` (instance `WIN-P1HBPCLS6V4\PRODSQL`), not on server 39 and not on the DC. Sign in the way you already do. Domain / DC facts from 2026-11-16 are already recorded: DNS `cloudmicsprod.ca`, NetBIOS `CLOUDMICSPROD`, DC `WIN-BICBDCV88UR` / `10.0.0.85`. The SQL host and DC are different EC2 instances.
 
-```powershell
-Write-Output '--- computer ---'
-$cs = Get-WmiObject Win32_ComputerSystem
-'{0}  domain={1}' -f $cs.Name, $cs.Domain
+Open PowerShell (on Server 2012 R2: Server Manager, Tools, Windows PowerShell) only if you still need a local DNS printout on the SQL host. Prefer Management Studio for the remaining SQL checks.
 
-Write-Output '--- domain controller for cloudmicsprod ---'
-nltest /dsgetdc:cloudmicsprod
-
-Write-Output '--- netbios name ---'
-cmd /c 'echo %USERDOMAIN%'
-
-Write-Output '--- dns servers on this computer ---'
-Get-WmiObject Win32_NetworkAdapterConfiguration -Filter 'IPEnabled=true' |
-  ForEach-Object { '{0}  ip={1}  dns={2}' -f $_.Description, ($_.IPAddress -join ','), ($_.DNSServerSearchOrder -join ',') }
-```
-
-Write down, and do not guess any of them:
-
-- The SQL computer's short name and the domain printed next to it.
-- From `nltest`: the domain controller name (`DC:`), its IP (`Address:`), and the DNS suffix (`Dom:` or the name after the first dot).
-- The NetBIOS name from `%USERDOMAIN%` while you are signed in with a `cloudmicsprod` account. The later account will look like `THATNAME\IISReMicsSer`. Development uses `CLOUDMICSDEV`. Production is expected to be `CLOUDMICSPROD`. If the script prints something else, use the printed name.
-
-Then in SQL Server Management Studio, on that same instance, run:
+In SQL Server Management Studio, connected to `WIN-P1HBPCLS6V4\PRODSQL`, run:
 
 ```sql
 SELECT @@SERVERNAME AS server_name, @@SERVICENAME AS instance_name, @@VERSION AS version;
@@ -118,33 +115,32 @@ FROM msdb.dbo.sysmail_account a
 JOIN msdb.dbo.sysmail_server s ON s.account_id = a.account_id;
 ```
 
-Do not select the mail account's user name or password. Those columns can hold the Amazon key. If a profile is already named `AlertMailProfile`, stop and pick another name before step 6. `xp_cmdshell` is already enabled; the result is only a confirmation. Disk space is not a reason to stop.
+`@@SERVERNAME`, Agent account, mail profiles, and the job list are already confirmed (see Environment facts in [prod-domain-move.md](prod-domain-move.md)). `AlertMailProfile` is free to create; leave `FCSA Mail Profile` alone. Do not select mail account user names or passwords. Disk space is not a reason to stop.
 
-Remote Desktop to the domain controller from a computer that can reach the IP `nltest` printed. Server 39 is not that computer. On your workstation or on the SQL computer: Start, type `mstsc`, Computer = that IP. Sign in with your existing `cloudmicsprod` domain admin. If Remote Desktop refuses the connection, on the domain controller someone with a console session turns it on: Server Manager, Local Server, Remote Desktop, Enabled. Do not turn it on from server 39.
+Remote Desktop to the domain controller at `10.0.0.85` (`WIN-BICBDCV88UR`) from a computer that can reach it. Server 39 is not that computer. On your workstation or on the SQL computer: Start, type `mstsc`, Computer = `10.0.0.85`. Sign in with your existing `CLOUDMICSPROD` domain admin. If Remote Desktop refuses the connection, on the domain controller someone with a console session turns it on: Server Manager, Local Server, Remote Desktop, Enabled. Do not turn it on from server 39.
 
 ### 0.2 Confirm the Windows Server 2012 desktop, then the NetBIOS name
 
-On the domain controller, Server Manager should be open. If you see a command prompt and no Server Manager, this is Server Core. Stop the click steps.
+On the domain controller `WIN-BICBDCV88UR`, Server Manager should be open. If you see a command prompt and no Server Manager, this is Server Core. Stop the click steps.
 
-Server Manager, Tools, Active Directory Domains and Trusts. In the left pane, right-click the domain (the name under Active Directory Domains and Trusts), Properties. On the General tab, write down both boxes:
-
-- Domain name (pre-Windows 2000). This is the NetBIOS name you will type before the backslash.
-- The DNS name shown above it. This is the suffix you will use in the DNS zone and in the user logon dropdown.
-
-Close the properties. Leave Domains and Trusts open only if you still need the names.
+Confirmed names (2026-11-16): DNS name `cloudmicsprod.ca`, pre-Windows 2000 / NetBIOS `CLOUDMICSPROD`. Optional double-check: Server Manager, Tools, Active Directory Domains and Trusts → right-click the domain → Properties → General tab. Close the properties when done.
 
 ### 0.3 Your own login, before the service account
+
+**Done 2026-11-23:** `CLOUDMICSPROD\jscott` confirmed Domain Admins on the DC.
 
 Server Manager, Tools, Active Directory Users and Computers. The window title on Server 2012 is Active Directory Users and Computers. The left pane starts with Saved queries, then the domain name.
 
 Right-click the domain name, Find. Find is Computers, change the dropdown to Users, Contacts, and Groups. Name: the logon you already use. Find Now.
 
 - If your account is already in this domain and is a member of Domain Admins, do not create a second one. Open that user, Member Of, and confirm Domain Admins is listed. That is the account you will type at the join.
-- If it is not in this domain, create it. Right-click the `Users` container (or an existing admins folder if you already keep admins there), New, User. Full name: your name. User logon name: the same logon you use now. In the suffix dropdown, pick the DNS name from step 0.2. The pre-Windows 2000 box fills in by itself and must be 20 characters or fewer. Next. Set the password. Leave "User must change password at next logon" checked for this human account. Do not check "Password never expires" on your own account. Next, Finish. Stay in Users, open the group Domain Admins, Members, Add, type the pre-Windows 2000 name, Check Names, OK.
+- If it is not in this domain, create it. Right-click the `Users` container (or an existing admins folder if you already keep admins there), New, User. Full name: your name. User logon name: the same logon you use now. In the suffix dropdown, pick `cloudmicsprod.ca`. The pre-Windows 2000 box fills in by itself and must be 20 characters or fewer. Next. Set the password. Leave "User must change password at next logon" checked for this human account. Do not check "Password never expires" on your own account. Next, Finish. Stay in Users, open the group Domain Admins, Members, Add, type the pre-Windows 2000 name, Check Names, OK.
 
-Write the password only in the password store.
+Optional command check: `whoami` and `whoami /groups | findstr /i "Domain Admins"`. Write the password only in the password store.
 
 ### 0.4 Organizational unit and the service account
+
+**Done 2026-11-23:** OU `MICS IIS` and user `IIS ReMics Service` / `IISReMicsSer` (Domain Users only; password never expires).
 
 Still in Active Directory Users and Computers.
 
@@ -154,8 +150,8 @@ Right-click `MICS IIS`, New, User.
 
 - Full name: `IIS ReMics Service`
 - User logon name: `IISReMicsSer`
-- Suffix dropdown: the DNS name from step 0.2, not a name you type yourself
-- User logon name (pre-Windows 2000): `IISReMicsSer`, with the NetBIOS name from step 0.2 already shown in front of the box
+- Suffix dropdown: `cloudmicsprod.ca`
+- User logon name (pre-Windows 2000): `IISReMicsSer`, with `CLOUDMICSPROD` already shown in front of the box
 
 Next.
 
@@ -165,11 +161,15 @@ Next.
 - Leave "User cannot change password" unchecked.
 - Leave "Account is disabled" unchecked.
 
-Next, Finish. The account you will type later is `NETBIOS\IISReMicsSer`, using the NetBIOS name from step 0.2. Leave the account in Domain Users only. Do not add it to Domain Admins, Administrators, or Account Operators.
+Next, Finish. The account you will type later is `CLOUDMICSPROD\IISReMicsSer`. Leave the account in Domain Users only. Do not add it to Domain Admins, Administrators, or Account Operators.
 
 If the wizard says the password does not meet the complexity requirements, the Default Domain Policy on this 2012 domain is rejecting it. Pick a different password in the password store. Do not weaken the domain policy.
 
+Confirmed SID for `IISReMicsSer` (2026-11-23): `S-1-5-21-222493761-4099781843-3581977685-1321`.
+
 ### 0.5 Pre-create the computer account in that folder
+
+**Done 2026-11-23:** computer `IIS-REMICS-PROD` created under `MICS IIS` (not under Computers).
 
 The server is still on `cloudmicsdev`, so this domain should not already contain `IIS-REMICS-PROD`. Confirm before you create it: right-click the domain, Find, Computers, name `IIS-REMICS-PROD`, Find Now. The list should be empty.
 
@@ -184,34 +184,68 @@ OK. When server 39 joins later, it will use this account and it will already be 
 
 ### 0.6 Group policy on Windows Server 2012
 
+**Done 2026-11-23:** GPO `MICS IIS Server Rights` linked only to OU `MICS IIS`. Unique ID `{4AB59DD9-EF2A-4976-9452-92D831913CF8}`. User rights written via SYSVOL template (see below), not the Impersonate GPMC dialog.
+
 Server Manager, Tools, Group Policy Management. On a domain controller this tool is already installed. If Tools does not list it: Server Manager, Manage, Add Roles and Features, Next through the wizard until Features, check Group Policy Management, Install. Add nothing else.
 
 In the left pane expand Forest, Domains, and the domain. Press F5 if `MICS IIS` is missing. Right-click `MICS IIS`, "Create a GPO in this domain, and Link it here". Name: `MICS IIS Server Rights`. Source Starter GPO: (none). OK.
 
 Click the new GPO. On the Scope tab, "Links" must list only `MICS IIS`. If the domain itself is listed, right-click that link, Delete. Deleting the link does not delete the policy. Leave Security Filtering as Authenticated Users. On a patched Server 2012 domain controller, computer policy is skipped if Authenticated Users is removed from that list. Do not remove it.
 
-Right-click the policy, Edit. In Group Policy Management Editor go to Computer Configuration, Policies, Windows Settings, Security Settings, Local Policies, User Rights Assignment.
+#### Why the Impersonate dialog blocked OK (learned 2026-11-23)
 
-For each of these five, double-click the right, check "Define these policy settings", click Add User or Group, type the name, Check Names, OK, then OK again:
+**Define these policy settings** replaces the **entire** privilege list for computers in that OU. It does not append. Server 2012 will not enable **OK** / **Apply** on **Impersonate a client after authentication** unless the list already includes **both** `BUILTIN\Administrators` and `NT AUTHORITY\SERVICE`. Adding only `IISReMicsSer`, or only Administrators, always fails with: *Administrators and SERVICE must be granted Impersonate a client after authentication privilege.*
 
-- Impersonate a client after authentication — add `NETBIOS\IISReMicsSer` and `Administrators`
-- Replace a process level token — the same two
-- Adjust memory quotas for a process — the same two
-- Log on as a batch job — the same two
-- Log on as a service — the same two
+Also:
 
-When Check Names finds `Administrators`, choose `BUILTIN\Administrators` if it asks. Do not add Domain Users to any of these rights. Defining a right here replaces the list for computers in `MICS IIS`, which is why Administrators has to be in the list beside the service account.
+- **Administrator** (singular user) is not **Administrators** (BUILTIN group).
+- Browse **Locations** = the DC computer for built-ins (`Administrators`, `SERVICE`, `LOCAL SERVICE`, `NETWORK SERVICE`); Locations = domain for `IISReMicsSer`.
+- Outer OK stays dead until Administrators **and** SERVICE are both already in the same list — do not expect OK after each single add.
+- On this DC the GUI still would not accept Impersonate even with the required names. **Use the template path below** instead of fighting the dialog. Cancel out of Impersonate rather than saving an empty define.
 
-Close the editor.
+The five rights this GPO must define:
+
+| Privilege (GptTmpl.inf) | UI name | Accounts |
+|---|---|---|
+| `SeImpersonatePrivilege` | Impersonate a client after authentication | Local Service, Network Service, SERVICE, Administrators, `IISReMicsSer` |
+| `SeAssignPrimaryTokenPrivilege` | Replace a process level token | Administrators, `IISReMicsSer` |
+| `SeIncreaseQuotaPrivilege` | Adjust memory quotas for a process | Administrators, `IISReMicsSer` |
+| `SeBatchLogonRight` | Log on as a batch job | Administrators, `IISReMicsSer` |
+| `SeServiceLogonRight` | Log on as a service | Administrators, `IISReMicsSer` |
+
+(Older runbook text listed four rights and omitted Log on as a service; include all five.)
+
+#### Preferred method: write `GptTmpl.inf` with the repo script
+
+Copy [`scripts/Set-MicsIisServerRightsGpo.ps1`](../../scripts/Set-MicsIisServerRightsGpo.ps1) to the DC (e.g. `C:\Temp\`). On Server 2012 prefer **PowerShell ISE** Run as administrator, or Notepad → save `.ps1` → run (see paste section above). Then:
+
+```powershell
+Set-ExecutionPolicy Bypass -Scope Process -Force
+& C:\Temp\Set-MicsIisServerRightsGpo.ps1
+```
+
+Defaults in that script: GPO GUID `4AB59DD9-EF2A-4976-9452-92D831913CF8`, service SID `S-1-5-21-222493761-4099781843-3581977685-1321`, domain `cloudmicsprod.ca`. It writes:
+
+`C:\Windows\SYSVOL\sysvol\cloudmicsprod.ca\Policies\{4AB59DD9-EF2A-4976-9452-92D831913CF8}\MACHINE\Microsoft\Windows NT\SecEdit\GptTmpl.inf`
+
+and bumps `GPT.ini` Version (computer policy). Must run elevated; non-elevated save under SYSVOL fails with Access Denied.
+
+Verified success output (2026-11-23): all five `Se*` lines present with that SID; `GPT.ini` Version `65539`. AWS EC2 does not change this — same SYSVOL edit as any 2012 DC.
+
+After join, server 39 still needs `gpupdate /force` (and a restart in the join steps) so the rights apply before the app pool uses `CLOUDMICSPROD\IISReMicsSer`.
 
 ### 0.7 DNS host record on the Windows Server 2012 DNS server
 
-Server Manager, Tools, DNS. In the left pane expand the server (the domain controller), then Forward Lookup Zones. Click the zone whose name is the DNS suffix from step 0.2. Do not click the `_msdcs` zone. Do not create a new zone. Do not change any existing `micsprod` record.
+**Done 2026-11-23:** `nslookup remicsdev 127.0.0.1` → `remicsdev.cloudmicsprod.ca` / `10.0.0.39`.
+
+**Why:** Cutover `SiteName` / `SiteDomain` will use `remicsdev.cloudmicsprod.ca`. Creating the A record now means the hostname exists before join/config flip. It does not join server 39, does not move live `micsprod` traffic, and does not change server 39 DNS (`10.0.0.131` until the join window).
+
+Server Manager, Tools, DNS. In the left pane expand the server (the domain controller), then Forward Lookup Zones. Click the zone `cloudmicsprod.ca`. Do not click the `_msdcs` zone. Do not create a new zone. Do not change any existing `micsprod` record.
 
 Right-click that zone, New Host (A or AAAA). On Server 2012 the menu item is "New Host (A or AAAA)...".
 
 - Name: `remicsdev`
-- The fully qualified name shown under the box should be `remicsdev.` plus the zone name. If it shows anything else, Cancel.
+- The fully qualified name shown under the box should be `remicsdev.cloudmicsprod.ca`. If it shows anything else, Cancel.
 - IP address: `10.0.0.39`
 - Uncheck "Create associated pointer (PTR) record"
 
@@ -223,7 +257,7 @@ On the domain controller, open a command prompt (Server Manager, Tools, Command 
 nslookup remicsdev 127.0.0.1
 ```
 
-The answer must be `10.0.0.39`. If `nslookup` uses some other server, run `nslookup remicsdev` and then the domain controller's own IP from step 0.1.
+The answer must be `10.0.0.39`. If `nslookup` uses some other server, run `nslookup remicsdev 10.0.0.85`.
 
 Creating this record does not make server 39 able to see the domain. Server 39's only DNS server is still `10.0.0.131`. Leave Ethernet 3 alone until the join window. Do not add this host record on `10.0.0.131`.
 
@@ -284,7 +318,7 @@ The website `web.config` edit, the app-pool identity change, and enabling the Ag
 
 - `xp_cmdshell` is already enabled on the 2014 instance and is used throughout. The procedure review still checks paths and `micsprod` references. Enabling `xp_cmdshell` is not a separate decision.
 - Free disk is not a gate. The databases are similar in size and the 2014 server has terabytes free.
-- Acceptance is a parallel run, not one sample file. Every production TSIP and every file import is also run on this server (39) against `ReMicsDev`. Mail from the parallel side is redirected so users do not get a second copy.
+- Acceptance is a parallel run, not one sample file. Every file import is processed on `PRODSQL` twice, once into `micsprod` and once into `ReMicsDev`. Files submitted on either web server are copied to the other web server's inbox first. Mail is sent only by the web server that received the submission. The copied file updates the other database and does not send a second message.
 - When a TSIP finishes on `micsprod`, the same study is run a few minutes later on server 39 against `ReMicsDev`, and the two outputs are compared.
 
 ## What micsprod keeps for a TSIP compare
@@ -339,7 +373,7 @@ The tables can be created as soon as the 2014 session is open. The jobs stay off
 
 **The row copy in step 2 is stale by step 7.** The site keeps writing to development SQL through the procedure review, the AD work, and the join. The plan needs a freeze (`Site_active=2`) and a final copy inside the window. Step 2 should be schema plus a practice copy only.
 
-**Nobody has shown that the 2014 computer can reach development SQL.** This website server cannot see `cloudmicsprod` at all (`nltest` 1355). The copy is described as Import/Export started on the 2014 computer, before the join. The read-only check has to prove a path: the 2014 host can open port 1433 to `EC2AMAZ-9DKDM82\REMICS_DEV`, or this IIS server can open 1433 to the 2014 instance after its DNS server is changed and before it joins. Without one of those, step 2 has no machine that can see both databases.
+**Prod→dev SQL 1433 failed.** Shared `ReMicsDev` content is cloned from same-instance `micsprod` by running `01_CloneMicsprodToReMicsDev.sql` in SSMS on PRODSQL. Website-only objects come from `02_DiffMicsprodToRemicsDev.sql`, generated on development (`micsprod` compared with `RemicsDev`) and pasted onto `ReMicsDev`. Server 39 still needs DNS to `10.0.0.85` later for the website cutover.
 
 **Rollback is only an EC2 snapshot of this IIS server.** That does not undo a computer account in `MICS IIS`, the GPO, the `remicsdev` DNS record, Database Mail, or `ReMicsDev`. The plan should say, for each of those, what “undo” is. It should also confirm this IIS VM is actually EC2 (its name is `IIS-REMICS-PROD`, not `EC2AMAZ-*`) and who can take the snapshot.
 
@@ -363,19 +397,22 @@ The tables can be created as soon as the 2014 session is open. The jobs stay off
 
 Not mentioned, and still pointed at `cloudmicsdev.ca`: `SiteNameRemote`, `DevUrl`, `TestUrl`, `ProdUrl`, `ProdUrl2`, `ImportUrl`, `HelpUrl`. `Remote_server` is still `WIN-V9206VTNL3J`, which [environments-and-urls.md](environments-and-urls.md) already lists as unconfirmed. `EmailRedirectAllTo` is empty in the repo copy; the draft says keep it as `jscott@fcsa.ca`. That is a safety change to make during the window, not the current setting. `EmailQueueTable` is `adm.t_EmailQueue_local`.
 
-**“Log on as a service” is not in the GPO.** The four rights match the June 2026 fix for `CreateProcessAsUser` (1314) and `LogonUser` (1385). With `UseDbAuth=true`, batch jobs start as the pool identity and do not impersonate the user, so 1314/1385 are the wrong pass/fail for this cutover. The pool does need “Log on as a service.” A domain GPO that defines that right without `IISReMicsSer` will wipe a local grant on the next `gpupdate`. Add it to `MICS IIS Server Rights`.
+**“Log on as a service”** was added in DC Phase 0 (2026-11-23) via [`scripts/Set-MicsIisServerRightsGpo.ps1`](../../scripts/Set-MicsIisServerRightsGpo.ps1) (`SeServiceLogonRight` for Administrators + `IISReMicsSer`). Confirm after join that `gpupdate` did not drop it.
 
-**Other sites on this box.** The draft says `remicstest` and any other site still using `CLOUDMICSDEV\IISReMicsSer` gets the new account or is stopped in the same sitting. There is no site list, and `remicstest` has its own database on the development instance. Stopping or repointing it is a separate decision.
+**Other IIS sites on server 39 (prep item 7) — closed 2026-11-27.** Only remicsdev matters for this move. Other sites on this box are vestigial; their primary code lives on Bill’s IIS server. Do not block cutover on inventory or re-ACL of those sites.
 
-**Scheduled task vs Agent job.** The draft says recreate Windows task `Remicsdev Update Queue Local`. The `web.config` comment calls the same work “Update Queue Local agent job,” and `UpdateQueueEnabled` is `true`. Confirm which one actually runs, then write its program, schedule, and account.
+**Local admin / password-store / snapshot (prep item 11) — incomplete.** Still need a verified local-admin `runas`, password-store openable off this Windows profile, and a named owner for the IIS/EC2 snapshot before the join window.
+
+**Scheduled task vs Agent job.** The draft says recreate Windows task `Remicsdev Update Queue Local`. The `web.config` comment calls the same work “Update Queue Local agent job,” and `UpdateQueueEnabled` is `true`. On remicsdev the live object is the Windows task (currently disabled). Recreate it after join with `CLOUDMICSPROD\IISReMicsSer` only if MeUpdate on `primary` is needed again.
 
 ## Gaps before any job is enabled
 
-- **Database Mail name collision.** If `AlertMailProfile` already exists on the 2014 instance, stop. The profile name to use instead is not chosen. The Amazon SMTP key is typed into the wizard on that server; it is not stored in this repo.
+- **Database Mail.** Production already has `FCSA Mail Profile` / `SES` / `SESProd`. `AlertMailProfile` does not exist. Step 9 of [prod-domain-move.md](prod-domain-move.md) creates it for `ReMics Email Queue` after the website is on `ReMicsDev`, then sends one test message. Do not edit the existing profile. `Email Queue micsprod` uses the production profile and the production queue, and that test is separate. The Amazon SMTP key is typed into the wizard on that server; it is not stored in this repo.
 - **SQL Server 2014 syntax.** The draft covers `CREATE OR ALTER` only. The script pass also has to catch constructs 2014 cannot run (`STRING_AGG`, `CONCAT_WS`, `TRIM`, `OPENJSON`, `DROP ... IF EXISTS`, temporal tables). Instance collation versus `remicsdev` collation is not checked; a mismatch breaks the copy.
 - **Which tables are skipped** besides the two email queues. Update-queue and inbox tables (`adm.t_UpdateQueue_local`, `adm.t_InboxProcessing_local`) would replay old work if their rows are copied.
-- **Share access for `ProcessESFileSQL ReMicsDev`.** The inbox stays `\\10.0.0.39\d$\updates\primary\UnprocessedESFiles`. The 2014 Agent account needs that share, and the eight job steps are not pasted anywhere in the plan. `xp_cmdshell` is already on; the procedure review is about paths and `micsprod` references.
-- **File-import parallels still need a compare rule.** Production `TpRunTsip` is build `230502-1201`; this server’s copy is newer, so report text can differ when the calculation matches. The TSIP side of that compare is step 9. `import`, `venn2`, and `hulme2` still fail because `remicsimport` and `remicsproddev` are not copied. ISED stays out. `EmailRedirectAllTo` on the parallel side is what keeps the second run from mailing the user; it is empty in the repo `web.config` today.
+- **Share access for both inboxes.** remicsdev: `\\IIS-REMICS-PROD\Updates\...\RelInbox` → `ReMics ProcessES/TS` → `ReMicsDev`. Production: `.104` RelInbox → `micsprod` loaders. After join, re-ACL Updates for `CLOUDMICSPROD` accounts. MeUpdate stays on `primary\UnprocessedESFiles`.
+- **Each site loads its own files.** Cross-inbox copy is optional for forced parallel replay; primary testing is the compare jobs. No post-cutover dependency on `cloudmicsdev` inboxes or `REMICS_DEV` for remicsdev.
+- **File-import parallels still need a compare rule.** Production `TpRunTsip` is build `230502-1201`; this server’s copy is newer, so report text can differ when the calculation matches. The TSIP side of that compare is section 9 of this working plan. `import`, `venn2`, and `hulme2` still fail because `remicsimport` and `remicsproddev` are not copied. ISED stays out. The second database is kept from mailing the user because the copied file does not write a mail-queue row. `EmailRedirectAllTo` is empty in the repo `web.config` today and is no longer the thing that suppresses the second message.
 
 ## Suggested order to fill this in
 
@@ -385,5 +422,5 @@ Write the missing detail into [prod-domain-move.md](prod-domain-move.md) before 
 2. Cutover sequence: practice copy, then in one stopped window the final copy, the `CLOUDMICSPROD\IISReMicsSer` login and grants, NTFS ACLs, DSN, `web.config`, and the pool identity together. Rollback line for AD, DNS, mail, and `ReMicsDev` beside the IIS snapshot.
 3. Key-by-key `web.config` / DSN before-and-after, including the URLs the draft skips and `EmailRedirectAllTo`.
 4. Schema-script rules for SQL Server 2014, the table skip list, and the eight-procedure review sheet.
-5. Confirm the update-queue task, the other IIS sites, and whether 1314/1385 are still the acceptance test under `UseDbAuth`.
-6. Step 9: `tsip_compare` in `micsprod`, the capture job, and the nightly compare job. Write the SQL Server 2014 script before any job is enabled.
+5. Confirm the update-queue task recreate recipe. Other IIS sites on server 39 are closed (remicsdev only). Under `UseDbAuth`, 1314/1385 are not the acceptance test.
+6. Working-plan section 9: `tsip_compare` in `micsprod`, the capture job, and the nightly compare job. Write the SQL Server 2014 script before any job is enabled.

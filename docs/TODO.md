@@ -2,7 +2,40 @@
 
 Tracked documentation, investigation, and implementation work. Update as items complete or priorities change.
 
-**Last updated:** 2026-09-21
+**Last updated:** 2026-11-27
+
+## Active — Move IIS-REMICS-PROD to cloudmicsprod (pre-join)
+
+- [x] **DC Phase 0** (AD / GPO / DNS) — 2026-11-23 on `WIN-BICBDCV88UR`.
+- [x] **`ReMicsDev` clone+overlay on PRODSQL** — verified `LIKELY_CLONE_PLUS_OVERLAY` 2026-11-27 ([`00_Verify…`](remicsdev/sql/remicsdev-build/00_VerifyReMicsDevPrep.sql)).
+- [x] **RelInbox Phases 1–5** on remicsdev — Transfer → RelInbox; classic jobs still disabled until step 10.
+- [x] **Prep item 7** — other IIS sites closed (remicsdev only).
+- [x] **`05_FixOutstandingPrep.sql` APPLY** — 2026-11-27 `overall=PASS` (procs + disabled `ReMics ProcessESFileSQL` + AllInOne RelInbox).
+- [x] **`web.config` before/after + no domain auto-detect** — [prod-domain-move.md](remicsdev/prod-domain-move.md) §7; cutover-only.
+- [x] **Architecture clarify** — two prod websites → `micsprod` + `ReMicsDev`; own RelInbox only; compare jobs; `ReMics ProcessTSFile` **required** (not REMICS_DEV after cutover).
+- [ ] **Before cutover:** create disabled `ReMics ProcessTSFile`; verify TS objects in `ReMicsDev`; draft disabled **TSIP dual-run compare** jobs (every TSIP on both DBs); item 11; DNS/password-store paper.
+- [ ] **Join / cutover** — pool login, live config/DSN, steps 8–10 (enable both ReMics ES+TS jobs).
+- Status: [prod-domain-move-status-2026-11-27.md](remicsdev/prod-domain-move-status-2026-11-27.md).
+
+## Active — ISED earth-station PDF from TAFL (pick up later)
+
+- [ ] **Automate the ES PDF from `TAFL_LTAF_Satellite.csv`.** Chain the existing `ISEDESInfo` steps and pause only for a new satellite type, a new member who must be linked to an existing operator, or a new antenna model. Note: [ISED26CES-S26C.md](remicsdev/ised/ISED26CES-S26C.md). Source: `D:\inetpub\remicsdev\mics\ISEDESInfo\`.
+- [ ] **Receive rows must carry `SatelliteName`.** The current receive insert into `ISEDMerged` omits it, so `BuildAnte` prints `UNKNOWN` on a receive-only antenna. The S26C PDF has a real name on all 289 of those antennas.
+- [ ] **Blank satellite names.** ISED column 47 is the only source. Repeat blanks: `UNKNOWN` once its type is set (S25B–S26A), and Yellowknife OneWeb (62.44133333°N, 114.47633333°W) as `ONEWEB-LEO1`. Do not stop the run for those. A name that is neither of those still needs a type once.
+- [ ] **Production posting stays deliberate.** The import database can be updated by the chain. Production still gets the `CE` delete, the operator SDF, and the PDF post.
+
+## Active — TSIP rain-cell distance (production push later)
+
+- [ ] **Push build `261103-1533` to the 2012 server.** Intended, not done. That server still runs `230502-1201` and still stops on a level hop. This host’s `D:\prod\bin\TpRunTsip.exe` is a different binary (`260506-1423`); do not copy `D:\develbat` over it as the deploy. Take `_Utillib.dll` and `_Auxlib.dll` from `D:\develbat` with the exe. Note: [tsip-raincell-evdisttu-2026-11-03.md](remicsdev/tsip-raincell-evdisttu-2026-11-03.md). Rollback of the dev exe: `scripts/Restore-TpRunTsipRainCell.ps1`.
+- [ ] **Al Moreno has not yet confirmed the zero-sine treatment.** He agrees no distance ceiling is needed. He asked whether a zero sine should store 0.1 km. The code keeps the geometric distance instead (Drumquin’s earth-to-satellite ray stays 268.91 km; the hop stores 7,378.34 km). Confirm that with him before the push if his sign-off is required.
+- [x] **Both PDF files completed with no errors.** `LEO_TEV_ON` (300 km, 23 min, six cases) and `LEO_TEV_QC` (receive 200 km, 8 min, the same six cases). Reports: [dev-run-2026-11-03](remicsdev/ESFileTISPERRROR/dev-run-2026-11-03/), [dev-run-2026-11-05](remicsdev/ESFileTISPERRROR/dev-run-2026-11-05/).
+- [x] **Evening production errors are the same bug.** `=GLWOB544` and `=RCTL6275` die on parameter 44 (`tvdistes`) after Richard shortened receive precip. Drumquin died on parameter 47 (`evdisttu`). The guard covers both. Logs: [MoreErrors](remicsdev/ESFileTISPERRROR/MoreErrors/).
+- [x] **2026-11-11: the zero look angle is the service arc.** Both PDFs put the satellite at 45°W and the arc at longitude 0, which is below the horizon at Teviotdale. Polarization `C` is legal on an earth-station file. −3 is `ODBC_EXECUTE_FAILED` from the antenna insert. Setting the arc center to `45.00` lets build `230502-1201` finish this file and changes the rain geometry to a 26.7° look. Noted in [tsip-raincell-evdisttu-2026-11-03.md](remicsdev/tsip-raincell-evdisttu-2026-11-03.md).
+- [x] **2026-11-11: Peter’s borrowed arc is a different study.** Arc center `114.38`, half-width `1`, finishes on the old program and aims Teviotdale southwest (azimuth 223°) instead of at the filed 45°W (azimuth 135°). Cases can drop out and new ones can appear. Same note.
+
+## Active — Combined TS+ES CASEDET (paused 2026-10-27)
+
+- [ ] **Two production CASEDET files vs one local file** — Handoff: [tsip-combined-casedet-2026-10-27.md](remicsdev/tsip-combined-casedet-2026-10-27.md). The filename-preserving fix is deployed to `D:\develbat\TpRunTsip.exe` only (2026-10-28). Combined run keeps `HILO`, `ORBIT`, and `CASESUM`; `CASEDET` is still one file and holds the last study. The 2014 server still has two physical `CASEDET` files, example `tsip_tcomm260111g_es.CASEDET`. Rollback: [tsip-combined-casedet-rollback-test.md](remicsdev/tsip-combined-casedet-rollback-test.md).
 
 ## Active — Inbound IMAP mail store (demo)
 

@@ -8,7 +8,7 @@ Classic T-SQL ES (this job) — parallel to `TSFiles\RelInbox`:
 
 | Env | Inbox | Completed |
 |-----|-------|-----------|
-| remicsdev | `\\10.0.0.39\d$\updates\ESFiles\RelInbox` | `...\ESFiles\RelInbox\RelCompleted` |
+| remicsdev | `\\IIS-REMICS-PROD\Updates\ESFiles\RelInbox` | `...\ESFiles\RelInbox\RelCompleted` |
 | prod (.104) | `\\10.0.0.104\d$\updates\ESFiles\RelInbox` | `...\ESFiles\RelInbox\RelCompleted` |
 
 Rewrite / MeUpdate stays on `D:\updates\primary\UnprocessedESFiles` (separate tree). Do not point this job at that folder.
@@ -34,7 +34,7 @@ Under `micsprod/` and `SSMS_01_micsprod_*` / `SSMS_02_micsprod_*`:
 | `usp_ESImport.sql` | `[micsprod].[dbo].t_ESLoadRaw` → `[dbo].t_ESLoadRaw` (LK kept) |
 | Job AllInOne | RelInbox on `.104`; optional mirror into remicsdev RelInbox; left **disabled** |
 
-Job/path snapshot: [es-classic-jobs-prod-and-dev-2026-11-26.md](../es-classic-jobs-prod-and-dev-2026-11-26.md). Enable only after RelInbox folders exist and classic Transfer drops into RelInbox.
+Job/path snapshot: [es-classic-jobs-prod-and-dev-2026-11-26.md](../es-classic-jobs-prod-and-dev-2026-11-26.md). RelInbox folders exist. remicsdev Transfer (`exportForUpdate`) drops into RelInbox as of Phase 3 (2026-11-27). Enable jobs only after Phase 4 retest.
 
 ## Regenerate proc scripts from exports
 

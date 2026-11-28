@@ -2,8 +2,8 @@
 ProcessESFileSQL - remicsdev AllInOne (synced with prod ESLoad - Production - AllInOne).
 
 Paths (saner RelInbox tree, parallel to TSFiles\RelInbox):
-  Inbox:     \\10.0.0.39\d$\updates\ESFiles\RelInbox
-  Completed: \\10.0.0.39\d$\updates\ESFiles\RelInbox\RelCompleted
+  Inbox:     \\IIS-REMICS-PROD\Updates\ESFiles\RelInbox
+  Completed: \\IIS-REMICS-PROD\Updates\ESFiles\RelInbox\RelCompleted
 
 Rewrite MeUpdate continues to use D:\updates\primary\UnprocessedESFiles (separate tree).
 
@@ -20,7 +20,7 @@ DECLARE @ErrorMessage VARCHAR(4000)
 DECLARE @ErrorSeverity INT = 16
 DECLARE @ErrorState INT = 1
 
-SET @p_Directory = '\\10.0.0.39\d$\updates\ESFiles\RelInbox'
+SET @p_Directory = '\\IIS-REMICS-PROD\Updates\ESFiles\RelInbox'
 
 EXEC usp_ESSelect @p_Directory, @Username, @p_FileNameLoaded OUTPUT
 
@@ -141,12 +141,12 @@ AND ID = (SELECT MAX(ID) FROM t_ProcessingFilesListES)
 
 IF @SuccessYN = 'Y'
 BEGIN
-	DECLARE @Source Varchar(2055) = 'copy "\\10.0.0.39\d$\updates\ESFiles\RelInbox\' + @p_FileNameLoaded + '" '
-	DECLARE @Destination Varchar(2055) = '"\\10.0.0.39\d$\updates\ESFiles\RelInbox\RelCompleted\' + @p_FileNameLoaded + '"'
+	DECLARE @Source Varchar(2055) = 'copy "\\IIS-REMICS-PROD\Updates\ESFiles\RelInbox\' + @p_FileNameLoaded + '" '
+	DECLARE @Destination Varchar(2055) = '"\\IIS-REMICS-PROD\Updates\ESFiles\RelInbox\RelCompleted\' + @p_FileNameLoaded + '"'
 	DECLARE @SQLCopyCommand Varchar(4300) = @Source + @Destination
 	EXEC master..xp_cmdshell @SQLCopyCommand
 
-	DECLARE @SQLDelCommand Varchar(4300) = 'del "\\10.0.0.39\d$\updates\ESFiles\RelInbox\' + @p_FileNameLoaded + '"'
+	DECLARE @SQLDelCommand Varchar(4300) = 'del "\\IIS-REMICS-PROD\Updates\ESFiles\RelInbox\' + @p_FileNameLoaded + '"'
 	EXEC master..xp_cmdshell @SQLDelCommand
 
 	DELETE FROM t_ESLoadRaw WHERE OriginalFileName = @p_FileNameLoaded AND Username = @Username
