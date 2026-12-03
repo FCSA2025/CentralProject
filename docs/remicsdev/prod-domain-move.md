@@ -1,8 +1,10 @@
 ﻿# Move the website server into cloudmicsprod
 
-Working plan, including Phase 0: [prod-domain-move-plan.md](prod-domain-move-plan.md).
+Explicit operator runbook: [prod-domain-move-cutover-runbook.md](prod-domain-move-cutover-runbook.md).
 
-**Status:** Draft, updated 2026-11-27. DC Phase 0 done. `ReMicsDev` clone+overlay verified; `05` APPLY `overall=PASS`. No domain join yet. Progress, findings, and **pre-cutover remaining list**: [prod-domain-move-status-2026-11-27.md](prod-domain-move-status-2026-11-27.md).
+Working/history plan, including Phase 0: [prod-domain-move-plan.md](prod-domain-move-plan.md).
+
+**Status:** Historical design/reference. No domain join yet. Use the explicit runbook above for all new pre-cutover checks and the maintenance window. Progress and evidence: [prod-domain-move-status-2026-11-27.md](prod-domain-move-status-2026-11-27.md).
 
 ### Target shape on `cloudmicsprod` (clarified 2026-11-27)
 
@@ -402,6 +404,6 @@ Superseded by `05` APPLY `PASS` and the clarified target shape — see [prod-dom
 
 ### Still open before cutover
 
-See status doc **What remains before cutover**. Highlights: item 11; create disabled **`ReMics ProcessTSFile`** (required); verify TS objects in `ReMicsDev`; draft/disable compare (`tsip_compare`) jobs; cutover paper (DNS / password store). Do not flip live `web.config` yet.
+See status doc **What remains before cutover**. Highlights: item 11; apply [`09_TsipCompare.sql`](sql/remicsdev-build/09_TsipCompare.sql) disabled on PRODSQL; cutover paper (DNS / password store). Items 1–3 / `07` / `08` closed. Do not flip live `web.config` yet.
 
 Do not re-clone `ReMicsDev` unless you mean a full reload. Final row refresh stays inside the stopped cutover window.

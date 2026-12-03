@@ -30,6 +30,8 @@ isProject: false
 
 Saved into this repo on 2026-11-12. This file is the copy on `E:\` and on GitHub. The Cursor profile copy is not the one to use after a different Windows login. Passwords are not in this file.
 
+**Operator runbook:** [prod-domain-move-cutover-runbook.md](prod-domain-move-cutover-runbook.md). This file remains the investigation/design history; do not execute its old step order as the cutover checklist.
+
 Source: [prod-domain-move.md](prod-domain-move.md). Status draft (**2026-11-27**). **Snapshot:** [prod-domain-move-status-2026-11-27.md](prod-domain-move-status-2026-11-27.md). **Architecture:** two prod websites → `micsprod` + `ReMicsDev`; each loads only its own RelInbox; compare jobs for testing; no post-cutover load from `cloudmicsdev`. **`ReMics ProcessTSFile` required.** DC Phase 0 + `05` PASS done. No domain join yet.
 
 This move does **not** replace `micsprod`. It puts this website server (`IIS-REMICS-PROD`, `10.0.0.39`) into `cloudmicsprod` (`cloudmicsprod.ca` / NetBIOS `CLOUDMICSPROD`), and creates a second database, `ReMicsDev`, on the production SQL Server 2014 instance `WIN-P1HBPCLS6V4\PRODSQL`. The domain controller is a separate EC2 instance: `WIN-BICBDCV88UR` at `10.0.0.85`. The live site keeps using development SQL Server 2022 (`EC2AMAZ-9DKDM82\REMICS_DEV` / `remicsdev`) until the cutover sitting.
@@ -65,7 +67,7 @@ flowchart TD
 
 The draft’s own “Still to refine” list:
 
-- Remaining before cutover (2026-11-27 clarify): **required** disabled `ReMics ProcessTSFile`; verify TS objects in `ReMicsDev`; disabled compare jobs; item 11; cutover paper. `05` PASS covered procs + ES + AllInOne. `AlertMailProfile` / pool login / enable jobs = cutover+.
+- Remaining before cutover: item 11; cutover paper. `05` PASS + items 1–5 closed 2026-11-30 (`09` disabled; `00d` path PASS). `AlertMailProfile` / pool login / enable jobs = cutover+.
 - Build scripts: [`sql/remicsdev-build/01_CloneMicsprodToReMicsDev.sql`](sql/remicsdev-build/01_CloneMicsprodToReMicsDev.sql) on PRODSQL, then [`sql/remicsdev-build/02_DiffMicsprodToRemicsDev.sql`](sql/remicsdev-build/02_DiffMicsprodToRemicsDev.sql) on development. See [sql/remicsdev-build/README.md](sql/remicsdev-build/README.md).
 - The read-only compare of tables, views, procedures, and row counts.
 - A line-by-line read of these eight objects before any new job is enabled: `dbo.user_schema`, `dbo.usp_ESSelect`, `dbo.usp_TSSelect`, `dbo.usp_CalculateBillingEstimateAndActual`, `releases.AssignReleaseType`, `hulme.IOgetFileSizeBytes`, `hulme.IOgetFileSizeBytesAsString`, `hulme.IOlistFilesinDirAsTable`.
