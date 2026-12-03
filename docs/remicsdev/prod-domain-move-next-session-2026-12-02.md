@@ -33,6 +33,8 @@ Verified DC and server-39 inventory:
 This file is the authoritative cross-profile handoff. Cursor chat/profile data
 is not required to continue the project.
 
+- Root-level entry point:
+  `E:\AIProjects\CentralProject\RESUME-PROD-DOMAIN-MOVE.md`
 - Repository: `E:\AIProjects\CentralProject`
 - Branch: `cursor/fcsa-static-site`
 - Current phase: A12 in progress; A1–A11 must not be repeated.
