@@ -129,7 +129,19 @@ Verified environment inventory:
   - Path-access and IIS Manager checks have not yet been recorded.
   - Do not treat A5 as complete until a reliable current recovery credential
     and independent AWS recovery path are proven. Do not record any password.
-- [ ] **A6 — Cursor and current Windows profile preserved**
+- [ ] **A6 — Cursor and current Windows profile preserved — IN PROGRESS**
+  - Focused production-domain move documentation and verification scripts
+    committed as `46b39c5` and pushed to
+    `origin/cursor/fcsa-static-site` on `2026-12-03`.
+  - Restricted destination created:
+    `E:\DomainMoveEvidence\20261202-1211\A6-CursorProfileBackup-20261203`.
+    ACL is limited to SYSTEM, local Administrators, and
+    `CLOUDMICSDEV\jscott`.
+  - Cursor profile export is still pending because it requires the interactive
+    Cursor export/save dialog; no `.code-profile` file exists in the evidence
+    root yet.
+  - Final closed-Cursor copies of Roaming Cursor, `.cursor`, and AgentStores
+    are still pending.
 - [ ] **A7 — IIS/server configuration exported**
 - [ ] **A8 — Current ACLs exported and post-join ACL matrix approved**
 - [ ] **A9 — Scheduled task confirmed disabled**
