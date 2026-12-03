@@ -3,8 +3,10 @@
 Saved 2026-12-02 at approximately 17:30 EST.
 
 Updated 2026-12-03 after the copied evidence was verified, the final A2
-post-correction run passed, and A4 passed. **Current resume point is A5. Do not
-repeat A1 through A4 unless the evidence is invalidated by a relevant change.**
+post-correction run passed, A4 passed, A5 was accepted complete, A6 was
+waived, and A7 through A11 passed. **Current resume point is A12. Do not repeat
+A1 through A11 unless the
+evidence or recorded operator decisions are invalidated by a relevant change.**
 
 Authoritative runbook:
 [prod-domain-move-cutover-runbook.md](prod-domain-move-cutover-runbook.md).
@@ -25,6 +27,39 @@ Verified DC and server-39 inventory:
 - All new `ReMics*`, LAML, mail, reconcile, and compare jobs must remain
   disabled.
 - Cutover remains **NO-GO**.
+
+## Local-Administrator transition checkpoint — 2026-12-03 18:38 EST
+
+This file is the authoritative cross-profile handoff. Cursor chat/profile data
+is not required to continue the project.
+
+- Repository: `E:\AIProjects\CentralProject`
+- Branch: `cursor/fcsa-static-site`
+- Current phase: A12 in progress; A1–A11 must not be repeated.
+- Next command, from elevated Windows PowerShell:
+
+  ```powershell
+  Set-ExecutionPolicy Bypass -Scope Process -Force
+  & 'E:\AIProjects\CentralProject\scripts\Test-ProdDomainMoveA12Ldap.ps1'
+  ```
+
+- The test prompts for `CLOUDMICSPROD\IISReMicsSer`, changes nothing in AD,
+  and saves sanitized evidence under
+  `E:\DomainMoveEvidence\20261202-1211`.
+- The current temporary credential was confirmed by the operator but is
+  intentionally absent from the repository, evidence, scripts, and Git
+  history. Before abandoning the old profile, save it in an approved secure
+  store that can be retrieved while logged in locally, and record only the
+  secure-store entry name in the A12 decision sheet.
+- Suggested secure-store entry label:
+  `ReMics / cloudmicsprod / IISReMicsSer / temporary cutover`.
+- Never paste the credential into a script, Markdown file, command line,
+  evidence file, commit message, or future chat.
+- No live DSN, `web.config`, IIS identity, task, job, NIC DNS, domain, or ACL
+  change is authorized at this checkpoint.
+
+After local login, open this file first, confirm the repository branch, resolve
+`E:\DomainMoveEvidence\CURRENT.txt`, and run only the A12 LDAP test above.
 
 ## Do not start over
 
@@ -135,14 +170,107 @@ and required DC ports were reachable, and server 39's NIC DNS remained
 unchanged at `10.0.0.131`. Evidence:
 `E:\DomainMoveEvidence\20261202-1211\A4-ProductionReachability-20261203-133902.txt`.
 
-**A5 is partial:** actual RDP login as
-`IIS-REMICS-PROD\Administrator` succeeded, but `net user` reports that the
-password expired on 2026-07-16. Reset was deferred for operator-accessibility
-reasons, and the independent AWS recovery path and final path/IIS checks are
-not yet recorded. A5 remains a pre-join blocker.
+**A5 is complete by operator acceptance:** actual RDP login as
+`IIS-REMICS-PROD\Administrator` succeeded. The expired-password condition was
+deferred to post-cutover A16.
 
-Continue with **A6 — preserve Cursor and the current Windows profile** while
-A5 remains open. Do not join the domain yet.
+**A6 was waived by operator decision:** repository changes were pushed through
+`cc57eef`, but no Cursor profile export or closed-Cursor folder backup was
+achieved. Preserve the old `C:\Users\jscott` profile through acceptance.
+
+**A7 passed:** the elevated export completed at `2026-12-03 14:59 EST`.
+Evidence:
+`E:\DomainMoveEvidence\20261202-1211\A7-ServerConfig-20261203-145917`.
+IIS backup: `BeforeProdDomainMove-20261203-145917`. The scheduled task was
+disabled; the 64-bit `remicsdev` System DSN was present and the 32-bit DSN was
+absent.
+
+**A8 export passed:** all six paths were present and all recursive ACL saves
+passed without changing permissions. Evidence:
+`E:\DomainMoveEvidence\20261202-1211\A8-Acls-20261203-153030`.
+
+The operator approved
+`docs\remicsdev\prod-domain-move-a8-acl-matrix.md` at
+`2026-12-03 15:48 EST`. The matrix remains unapplied and must not be applied
+before the join.
+
+**A9 passed:** the read-only assertion confirmed
+`\Remicsdev\Remicsdev Update Queue Local` is disabled. Evidence:
+`E:\DomainMoveEvidence\20261202-1211\A9-TaskState-20261203-160404`.
+
+**A10 passed:** the operator ran the all-in-one verification locally on
+PRODSQL. Result: `pass=24 review=8 fail=0`, `OVERALL=PASS`. The eight reviews
+were accepted as expected or deferred conditions. Final evidence:
+`E:\DomainMoveEvidence\20261202-1211\A10-ManualRun-20261203-172024-PASS.txt`.
+
+**A11 passed:** the corrected idempotent APPLY returned
+`pass=19 review=0 fail=0`, `OVERALL=PASS`. The production pool login is enabled
+with the verified SID, mapped only into `ReMicsDev`, has no server-role
+elevation, and passed the transactional identity tests. Evidence:
+`E:\DomainMoveEvidence\20261202-1211\A11-Apply-20261203-174702-PASS.txt`.
+
+**A12 is in progress** using
+`docs\remicsdev\prod-domain-move-a12-configuration-sheet.md`. SQL, DSN, pool,
+LDAP path/bind identity, site identity, email-safety, and legacy-link
+disposition are recorded. Live-source inspection proved that several legacy
+URL keys are active, but no tested replacement points to a working MICS site;
+the five legacy cross-environment values therefore remain unchanged and their
+dependent features are excluded during stabilization.
+
+The next action is the credentialed, non-mutating LDAP bind/search:
+`scripts\Test-ProdDomainMoveA12Ldap.ps1`. It prompts securely and writes only
+sanitized evidence. After PASS, record only the approved password-store entry
+name and confirm it is retrievable outside the old profile, then approve the
+sanitized A12 sheet. Do not join the domain yet.
+
+Post-cutover A17 now separately requires rotation of
+`CLOUDMICSPROD\IISReMicsSer` and coordinated updates to IIS, LDAP settings,
+and any deliberately recreated scheduled task. No password is recorded.
+
+## Local-Administrator pickup location
+
+After signing in locally, open:
+
+- Project: `E:\AIProjects\CentralProject`
+- Start here:
+  `docs\remicsdev\prod-domain-move-next-session-2026-12-02.md`
+- Current checklist:
+  `docs\remicsdev\prod-domain-move-cutover-sheet.md`
+- Commands and acceptance criteria:
+  `docs\remicsdev\prod-domain-move-cutover-runbook.md`
+- Evidence pointer: `E:\DomainMoveEvidence\CURRENT.txt`
+- Current evidence root: `E:\DomainMoveEvidence\20261202-1211`
+- A7 evidence:
+  `E:\DomainMoveEvidence\20261202-1211\A7-ServerConfig-20261203-145917`
+- A7 reusable script: `scripts\Export-ProdDomainMoveA7.ps1`
+- A8 evidence:
+  `E:\DomainMoveEvidence\20261202-1211\A8-Acls-20261203-153030`
+- A8 matrix:
+  `docs\remicsdev\prod-domain-move-a8-acl-matrix.md`
+- A8 reusable export script: `scripts\Export-ProdDomainMoveA8Acls.ps1`
+- A9 evidence:
+  `E:\DomainMoveEvidence\20261202-1211\A9-TaskState-20261203-160404`
+- A9 reusable assertion: `scripts\Test-ProdDomainMoveA9.ps1`
+- A10 blocked-attempt evidence:
+  `E:\DomainMoveEvidence\20261202-1211\A10-ConnectionAttempt-20261203-163654.txt`
+- A10 final PASS evidence:
+  `E:\DomainMoveEvidence\20261202-1211\A10-ManualRun-20261203-172024-PASS.txt`
+- A11 dry-run/apply script:
+  `docs\remicsdev\sql\remicsdev-build\10_A11_StagePoolLogin.sql`
+- A11 dry-run PASS evidence:
+  `E:\DomainMoveEvidence\20261202-1211\A11-DryRun-20261203-172704-PASS.txt`
+- A11 corrected APPLY-attempt evidence:
+  `E:\DomainMoveEvidence\20261202-1211\A11-ApplyAttempt-20261203-172900-REVERT-ERROR.txt`
+- A11 final PASS evidence:
+  `E:\DomainMoveEvidence\20261202-1211\A11-Apply-20261203-174702-PASS.txt`
+- A12 decision sheet:
+  `docs\remicsdev\prod-domain-move-a12-configuration-sheet.md`
+- A12 LDAP test:
+  `scripts\Test-ProdDomainMoveA12Ldap.ps1`
+
+The next action is A12. Do not repeat A1–A11, change NIC DNS, join the domain, or
+enable jobs/tasks unless the current evidence has been invalidated and the
+runbook explicitly calls for it.
 
 ## Historical completion instructions
 

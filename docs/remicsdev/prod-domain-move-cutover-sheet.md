@@ -115,8 +115,8 @@ Verified environment inventory:
     `46C8CA0CC2E7E7AFBB81D0DCBCE11E107FF7CDAFF07B2AF542E91E37F8D4F76E`.
   - Raw evidence: `server39-ipconfig-before.txt` and
     `server39-time-before.txt`.
-- [ ] **A5 — Local recovery login proven through the real recovery path —
-  PARTIAL / PASSWORD ISSUE DEFERRED**
+- [x] **A5 — Local recovery login proven through the real recovery path —
+  COMPLETE BY OPERATOR ACCEPTANCE**
   - Actual RDP login as `IIS-REMICS-PROD\Administrator` succeeded on
     `2026-12-03` using the existing local credential.
   - The built-in RID-500 account is enabled and is a local Administrator.
@@ -127,30 +127,146 @@ Verified environment inventory:
     manual entry of a long password in the non-pasteable Windows Security field
     was not practical for the operator.
   - Path-access and IIS Manager checks have not yet been recorded.
-  - Do not treat A5 as complete until a reliable current recovery credential
-    and independent AWS recovery path are proven. Do not record any password.
-- [ ] **A6 — Cursor and current Windows profile preserved — IN PROGRESS**
+  - On `2026-12-03`, the operator accepted the successful real RDP login as
+    sufficient proof for A5 and moved password rotation to post-cutover A16.
+    Do not record any password.
+- [x] **A6 — Cursor and current Windows profile preservation — WAIVED**
   - Focused production-domain move documentation and verification scripts
-    committed as `46b39c5` and pushed to
+    committed through `cc57eef` and pushed to
     `origin/cursor/fcsa-static-site` on `2026-12-03`.
   - Restricted destination created:
     `E:\DomainMoveEvidence\20261202-1211\A6-CursorProfileBackup-20261203`.
     ACL is limited to SYSTEM, local Administrators, and
     `CLOUDMICSDEV\jscott`.
-  - Cursor profile export is still pending because it requires the interactive
-    Cursor export/save dialog; no `.code-profile` file exists in the evidence
-    root yet.
-  - Final closed-Cursor copies of Roaming Cursor, `.cursor`, and AgentStores
-    are still pending.
-- [ ] **A7 — IIS/server configuration exported**
-- [ ] **A8 — Current ACLs exported and post-join ACL matrix approved**
-- [ ] **A9 — Scheduled task confirmed disabled**
-- [ ] **A10 — Read-only SQL verification rerun and saved**
-- [ ] **A11 — Production pool SQL login staged and tested**
-- [ ] **A12 — Every cutover configuration value settled**
+  - Cursor profile export and final closed-Cursor folder copies were not
+    achieved; all available routes were reported failed by the operator.
+  - The destination remains empty and no `.code-profile` file was found.
+  - Risk accepted on `2026-12-03`: repository history is the durable fallback.
+    Preserve the old `C:\Users\jscott` profile through post-cutover acceptance.
+- [x] **A7 — IIS/server configuration exported — PASS**
+  - Completed elevated on `IIS-REMICS-PROD`:
+    `2026-12-03 14:59 EST`.
+  - Restricted evidence:
+    `E:\DomainMoveEvidence\20261202-1211\A7-ServerConfig-20261203-145917`.
+  - IIS backup: `BeforeProdDomainMove-20261203-145917`.
+  - Captured IIS sites, application pools, bindings, scheduled task XML/state,
+    SMB shares/access, both ODBC registry branches, DSN inventory, and live
+    `web.config.before`.
+  - `Remicsdev Update Queue Local` was confirmed `Disabled`.
+  - `remicsdev` System DSN inventory: 64-bit present (one); 32-bit absent.
+  - Evidence contains 18 files, with 17 artifact hashes in `A7-sha256.txt`.
+    ACL is restricted to SYSTEM, local Administrators, and
+    `CLOUDMICSDEV\jscott`.
+  - Reusable capture script:
+    `scripts/Export-ProdDomainMoveA7.ps1`.
+- [x] **A8 — ACL export and post-join matrix approval — PASS**
+  - Read-only export completed elevated on `IIS-REMICS-PROD`:
+    `2026-12-03 15:30 EST`.
+  - Restricted evidence:
+    `E:\DomainMoveEvidence\20261202-1211\A8-Acls-20261203-153030`.
+  - All six paths were present; all recursive `icacls /save` operations passed.
+    Evidence contains 20 files and 19 artifact hashes.
+  - No permission-changing command was used.
+  - Proposed matrix:
+    [prod-domain-move-a8-acl-matrix.md](prod-domain-move-a8-acl-matrix.md).
+  - Matrix approved by the operator on `2026-12-03 15:48 EST`.
+  - The approved matrix remains unapplied. Do not apply it before the join.
+- [x] **A9 — Scheduled task confirmed disabled — PASS**
+  - Read-only verification completed elevated on `IIS-REMICS-PROD`:
+    `2026-12-03 16:04 EST`.
+  - Restricted evidence:
+    `E:\DomainMoveEvidence\20261202-1211\A9-TaskState-20261203-160404`.
+  - `\Remicsdev\Remicsdev Update Queue Local`: `State=Disabled`,
+    `Enabled=False`, `LogonType=Password`, `RunLevel=Limited`.
+  - No task mutation command was used. Six evidence files were written, with
+    five artifact hashes.
+  - Reusable assertion script: `scripts/Test-ProdDomainMoveA9.ps1`.
+- [x] **A10 — Read-only SQL verification rerun and saved — PASS**
+  - Attempted from server 39 on `2026-12-03 16:36 EST`.
+  - Short-name DNS remained unavailable under the unchanged development DNS.
+  - `sqlcmd` reached `10.0.0.253\PRODSQL`, but SQL Server rejected
+    `CLOUDMICSDEV\jscott` as an untrusted-domain Windows login.
+  - No SQL batch executed and no SQL state changed.
+  - Evidence:
+    `E:\DomainMoveEvidence\20261202-1211\A10-ConnectionAttempt-20261203-163654.txt`.
+  - Run
+    `docs\remicsdev\sql\remicsdev-build\00e_A10_AllInOneMessages.sql`
+    locally on PRODSQL under an authorized `CLOUDMICSPROD` identity.
+  - Copy the complete `A10_COPY_START` through `A10_COPY_END` block from the
+    SSMS Messages tab into chat for verification, then preserve it in
+    restricted evidence.
+  - Manual PRODSQL rerun completed `2026-12-03 17:20 EST`:
+    `pass=24 review=8 fail=0`, `OVERALL=PASS`.
+  - The eight reviews were accepted: five expected `xp_cmdshell` file helpers,
+    harmless `AssignReleaseType` comment text, deferred `AlertMailProfile`, and
+    the production pool login intentionally deferred to A11.
+  - Final evidence:
+    `E:\DomainMoveEvidence\20261202-1211\A10-ManualRun-20261203-172024-PASS.txt`.
+- [x] **A11 — Production pool SQL login staged and tested — PASS**
+  - Idempotent SQL Server 2014 script:
+    `docs\remicsdev\sql\remicsdev-build\10_A11_StagePoolLogin.sql`.
+  - First run with `@Apply = 0`; copy the complete A11 Messages block into chat
+    for review.
+  - After approval, set `@Apply = 1`. The script creates/enables only
+    `CLOUDMICSPROD\IISReMicsSer`, maps it only in `ReMicsDev`, applies the
+    established UseDbAuth roles/grants, and rejects any explicit mapping in
+    `micsprod` or another database.
+  - `EXECUTE AS LOGIN` tests reads, required functions, `getnextsession`, and
+    scratch DDL. Procedure and DDL tests run inside a transaction that is
+    rolled back; the script verifies no scratch table remains.
+  - Dry run passed on PRODSQL at `2026-12-03 17:27 EST`:
+    `pass=7 review=2 fail=0`, `OVERALL=DRY_RUN_PASS`.
+  - The two reviews were expected: login absent before APPLY and no changes in
+    dry-run mode. APPLY is approved.
+  - Dry-run evidence:
+    `E:\DomainMoveEvidence\20261202-1211\A11-DryRun-20261203-172704-PASS.txt`.
+  - First APPLY attempt reached the identity test but hit Msg 15199 because
+    the script switched to `master` before `REVERT`.
+  - Corrected: `REVERT` now runs in `ReMicsDev`, where `EXECUTE AS LOGIN`
+    began, before returning to `master`. The corrected ordering passed a full
+    development identity/function/procedure/transactional-DDL test.
+  - Close the original PRODSQL query connection before rerunning so no
+    session-scoped impersonation remains. The APPLY is idempotent.
+  - Attempt evidence:
+    `E:\DomainMoveEvidence\20261202-1211\A11-ApplyAttempt-20261203-172900-REVERT-ERROR.txt`.
+  - Corrected idempotent APPLY passed on PRODSQL at
+    `2026-12-03 17:47 EST`: `pass=19 review=0 fail=0`, `OVERALL=PASS`.
+  - Login is enabled with the A2-verified SID and `ReMicsDev` default database;
+    fixed-server-role membership is public only.
+  - User exists only in `ReMicsDev`, with the established UseDbAuth roles and
+    grants; no explicit mapping exists in `micsprod` or another database.
+  - `EXECUTE AS LOGIN` read, function, procedure, and transactional scratch-DDL
+    tests passed. The transaction rolled back and no scratch table remains.
+  - Final evidence:
+    `E:\DomainMoveEvidence\20261202-1211\A11-Apply-20261203-174702-PASS.txt`.
+- [ ] **A12 — Every cutover configuration value settled — IN PROGRESS**
+  - Sanitized decision sheet:
+    [prod-domain-move-a12-configuration-sheet.md](prod-domain-move-a12-configuration-sheet.md).
+  - SQL, DSN, app-pool, AD domain/LDAP path/bind identity, site identity,
+    email redirect, and local path/queue values are settled.
+  - Live-source inspection confirmed that several legacy cross-environment
+    URLs are active. No tested replacement resolves to a working MICS site, so
+    the five legacy values will remain unchanged and their dependent
+    alternate-site/navigation/release features are out of scope during
+    stabilization.
+  - Pending: credentialed LDAP bind/search PASS, named secure-store entry
+    retrievable outside the old profile, and final sanitized-sheet approval.
+  - No live DSN, `web.config`, or app-pool value changes during A12.
 - [ ] **A13 — Final data refresh rehearsed, timed, and reconciled**
 - [ ] **A14 — Hard-freeze and quiescence checks rehearsed**
 - [ ] **A15 — Rollback actions, boundaries, and owners completed**
+- [ ] **A16 — POST-CUTOVER: local Administrator password rotated and tested**
+  - This is an end-of-project stabilization task, not a pre-cutover Phase A
+    gate.
+  - Set a new password through an approved secure method, store it in the
+    approved password store, and prove a new RDP login before closing the
+    project. Do not record the password in project files or evidence.
+- [ ] **A17 — POST-CUTOVER: production service-account password rotated and tested**
+  - Rotate `CLOUDMICSPROD\IISReMicsSer` after stabilization; update the IIS
+    pool, LDAP settings, and any deliberately recreated task in one controlled
+    change.
+  - Verify pool startup, LDAP login/search, SQL access, filesystem access, and
+    applicable task state. Store no password in project files or evidence.
 
 ## Named owners and contacts
 
@@ -177,7 +293,8 @@ Verified environment inventory:
 
 ## Go/no-go
 
-- [ ] Every Phase A item above is complete.
+- [ ] Every pre-cutover item A1–A15 is complete or explicitly waived. A16 and
+  A17 are post-cutover and are not part of this gate.
 - [ ] Every Phase B gate in the runbook is checked.
 - [ ] Named owners and reachable backup contacts are recorded.
 - [ ] Evidence root still exists and is accessible through `CURRENT.txt`.

@@ -335,6 +335,11 @@ Do not change NIC DNS yet.
 
 `runas` proves a password, not RDP recovery.
 
+Status: **COMPLETE BY OPERATOR ACCEPTANCE, 2026-12-03.** An actual RDP login
+as `IIS-REMICS-PROD\Administrator` succeeded. The operator accepted that test
+as sufficient for A5. The expired-password condition is deferred to
+post-cutover A16; do not record the password.
+
 1. Confirm someone has AWS console, EC2 Serial Console, SSM, or equivalent console access.
 2. Sign out of `CLOUDMICSDEV\jscott`; do not merely switch user.
 3. RDP or console-login as `IIS-REMICS-PROD\Administrator` (or the chosen local administrator).
@@ -350,6 +355,12 @@ Record PASS/FAIL and the recovery method. Do not record the password.
 ### A6. Preserve Cursor and the current Windows profile
 
 The repository is the authoritative runbook. Local chat restoration is best-effort.
+
+Status: **WAIVED, 2026-12-03.** The repository was pushed through `cc57eef`,
+but no `.code-profile` export or closed-Cursor folder backup was achieved after
+the available routes failed. The restricted destination exists but is empty.
+The operator accepted this risk. Preserve the old `C:\Users\jscott` profile
+through post-cutover acceptance.
 
 Before the join:
 
@@ -368,6 +379,14 @@ Do not redirect the new domain SID to the old profile and do not copy `NTUSER.DA
 The unexecuted junction procedure in [cursor-shared-history-handoff.md](cursor-shared-history-handoff.md) is not part of this cutover unless separately reviewed and tested.
 
 ### A7. Export the IIS/server configuration
+
+Status: **PASS, 2026-12-03 14:59 EST.** Evidence is in
+`E:\DomainMoveEvidence\20261202-1211\A7-ServerConfig-20261203-145917`.
+IIS backup `BeforeProdDomainMove-20261203-145917` exists. All requested
+configuration was captured; the task was disabled, the 64-bit `remicsdev`
+System DSN was present, and no 32-bit `remicsdev` System DSN was present.
+Use `scripts/Export-ProdDomainMoveA7.ps1` only if a relevant configuration
+change invalidates this capture.
 
 On server 39, elevated PowerShell:
 
@@ -405,6 +424,14 @@ Treat the evidence folder as secret because `web.config`, IIS configuration, Cur
 
 ### A8. Export current ACLs
 
+Status: **PASS, 2026-12-03.** Read-only
+evidence is in
+`E:\DomainMoveEvidence\20261202-1211\A8-Acls-20261203-153030`. All six paths
+were present and all recursive `icacls /save` operations passed. No permissions
+were changed. The operator approved
+[prod-domain-move-a8-acl-matrix.md](prod-domain-move-a8-acl-matrix.md) at
+`15:48 EST`; do not apply the matrix before the join.
+
 At minimum:
 
 ```powershell
@@ -439,6 +466,11 @@ Specify both share rights and NTFS rights. Do not grant any service account loca
 
 The current task is `\Remicsdev\Remicsdev Update Queue Local` and was recorded disabled.
 
+Status: **PASS, 2026-12-03 16:04 EST.** The read-only assertion confirmed
+`State=Disabled` and `Enabled=False`; no task setting was changed. Evidence:
+`E:\DomainMoveEvidence\20261202-1211\A9-TaskState-20261203-160404`. Reusable
+assertion: `scripts/Test-ProdDomainMoveA9.ps1`.
+
 ```powershell
 $task = Get-ScheduledTask -TaskPath '\Remicsdev\' -TaskName 'Remicsdev Update Queue Local'
 $task | Select-Object TaskPath,TaskName,State,
@@ -452,22 +484,33 @@ The cutover plan does **not** enable this task. If MeUpdate is needed later, rec
 
 ### A10. Re-run read-only SQL verification
 
-On `WIN-P1HBPCLS6V4\PRODSQL`, run:
+Status: **PASS, 2026-12-03 17:20 EST.** The server-39 attempt was rejected as
+an untrusted-domain login before SQL execution, so the operator ran the
+all-in-one script locally on PRODSQL under an authorized production-domain
+session. Result: `pass=24 review=8 fail=0`, `OVERALL=PASS`. The reviews were
+accepted as five expected `xp_cmdshell` file helpers, harmless
+`AssignReleaseType` comment text, deferred `AlertMailProfile`, and the A11 pool
+login. Final evidence:
+`E:\DomainMoveEvidence\20261202-1211\A10-ManualRun-20261203-172024-PASS.txt`.
 
-1. `00_VerifyReMicsDevPrep.sql`
-2. `00b_VerifyRemainingPrep.sql`
-3. `00c_VerifyItems1and2_ProcessTSFile.sql`
-4. `00d_VerifyItem5_ReMicsJobPaths.sql`
+On `WIN-P1HBPCLS6V4\PRODSQL`, run the single script:
+
+`docs\remicsdev\sql\remicsdev-build\00e_A10_AllInOneMessages.sql`
 
 Expected:
 
-- `00c` PASS.
-- `00d` PASS.
+- Output appears in the SSMS **Messages** tab between `A10_COPY_START` and
+  `A10_COPY_END`.
+- `OVERALL=PASS`.
+- Any `REVIEW` lines are explained and accepted; the expected pre-A11 pool
+  login and pre-mail-step `AlertMailProfile` conditions do not force failure.
 - New `ReMics*`, LAML, reconcile, mail, and compare jobs remain disabled.
 - `ReMicsDev` queue tables contain no unexpected rows.
 - `CLOUDMICSPROD\IISReMicsSer` login may still be reported missing until A11.
 
-Save result grids in the evidence folder or paste the small VERIFY blocks into the project status document. Do not store secrets.
+Copy the complete Messages block into chat for verification, then preserve the
+reviewed block in restricted evidence. The script changes no permanent data;
+it uses local `#temp` tables only. Do not store secrets.
 
 ### A11. Pre-stage and test the production SQL login
 
@@ -483,9 +526,52 @@ Required result:
 
 Do not run `ddl/grant-iisremicsser-universal.sql` unchanged: it names `CLOUDMICSDEV\IISReMicsSer`. Create and review a PRODSQL-specific idempotent script first.
 
+The reviewed A11 candidate is:
+`sql/remicsdev-build/10_A11_StagePoolLogin.sql`.
+
+Run it locally on PRODSQL under an authorized production-domain administrator:
+
+1. Leave `@Apply = 0`, execute, and copy `A11_COPY_START` through
+   `A11_COPY_END` into chat.
+2. After dry-run approval, set `@Apply = 1` and execute again.
+3. Preserve the reviewed APPLY Messages block in restricted evidence.
+
+The script validates the A2-recorded SID, refuses any explicit mapping outside
+`ReMicsDev`, grants the established UseDbAuth roles and permissions, rejects
+fixed-server-role membership, and performs `EXECUTE AS LOGIN` read/function/
+procedure/scratch-DDL tests. The procedure and DDL tests are wrapped in an
+outer transaction that is rolled back.
+
+Dry run passed at `2026-12-03 17:27 EST`: `pass=7 review=2 fail=0`,
+`OVERALL=DRY_RUN_PASS`. The expected reviews were the absent pre-APPLY login
+and dry-run no-change marker. APPLY is approved. Evidence:
+`E:\DomainMoveEvidence\20261202-1211\A11-DryRun-20261203-172704-PASS.txt`.
+
+The first APPLY attempt hit Msg 15199 in the test because the script changed
+from `ReMicsDev` to `master` before `REVERT`. The login/grant section is
+idempotent, and the transactional test had rolled back. The script now reverts
+in the originating database before switching to `master`; the corrected order
+passed a development identity/function/procedure/DDL test. Close the original
+PRODSQL query connection before rerunning. Evidence:
+`E:\DomainMoveEvidence\20261202-1211\A11-ApplyAttempt-20261203-172900-REVERT-ERROR.txt`.
+
+Final status: **PASS, 2026-12-03 17:47 EST.** The corrected idempotent APPLY
+returned `pass=19 review=0 fail=0`, `OVERALL=PASS`. The login has the verified
+SID, no fixed-server-role elevation, an explicit user only in `ReMicsDev`, and
+the established UseDbAuth roles/grants. Identity read/function/procedure/DDL
+tests passed, their transaction rolled back, and no scratch table remains.
+Evidence:
+`E:\DomainMoveEvidence\20261202-1211\A11-Apply-20261203-174702-PASS.txt`.
+
 ### A12. Settle every cutover configuration value
 
 No value may remain “or whatever you settle” on cutover day.
+
+Current working sheet:
+[prod-domain-move-a12-configuration-sheet.md](prod-domain-move-a12-configuration-sheet.md).
+It records the settled SQL/DSN/pool/LDAP-path/site values without secrets and
+holds the remaining operator decisions. Do not edit the live configuration
+during A12.
 
 Confirm and record:
 
@@ -563,7 +649,7 @@ The maintenance window may be scheduled only when all are true:
 - [ ] Named owners and contacts recorded.
 - [ ] Local recovery login tested through RDP/console.
 - [ ] Password store opens outside the old Windows profile.
-- [ ] Cursor/profile backup completed; repository pushed.
+- [ ] A6 waiver recorded, repository pushed, and old profile retained.
 - [ ] AWS snapshot owner and restore method confirmed.
 - [ ] DC objects reverified.
 - [ ] GPO backup/report reviewed; DS/SYSVOL versions match.
@@ -608,6 +694,43 @@ This section is intentionally an outline until Phase A13 and A15 are complete.
 22. Enable compare jobs only when both TSIP sides are intentionally running.
 23. End maintenance only after technical and business sign-off.
 24. Preserve the old profile, backups, logs, and rollback artifacts through the stabilization period.
+
+## A16 — post-cutover project close: rotate the local Administrator password
+
+This is an end-of-project stabilization task, not a pre-cutover go/no-go gate.
+
+1. After technical and business acceptance, set a new password for
+   `IIS-REMICS-PROD\Administrator` through an approved secure method.
+2. Save it in the approved password store; never record it in this repository
+   or the evidence files.
+3. Sign out and prove a new RDP login with the rotated credential.
+4. Record only PASS/FAIL, date, operator, and recovery method.
+
+## A17 — post-cutover project close: rotate the production service-account password
+
+This is an end-of-project stabilization task, not a pre-cutover go/no-go gate.
+It is separate from A16 because it changes the domain account used by the
+application rather than the local recovery account.
+
+1. After technical and business acceptance, rotate the password for
+   `CLOUDMICSPROD\IISReMicsSer` through an approved production-AD method.
+2. Save the new value in the approved password store; never record it in this
+   repository, evidence files, command history, or tickets.
+3. During one controlled IIS outage, update every active use of the credential:
+   - IIS application pool `remicsdevapp`.
+   - LDAP provider/app settings (`ADUser` / `ADKey`) in every applicable live
+     `web.config`.
+   - `\Remicsdev\Remicsdev Update Queue Local` only if that task was
+     deliberately recreated with this identity. A disabled legacy task that
+     still uses the old-domain identity is not a reason to enable or recreate
+     it.
+4. Start the pool/site and verify pool startup, LDAP login/search, integrated
+   SQL access to `ReMicsDev`, and required filesystem access.
+5. If the scheduled task exists under this identity, verify its stored
+   credential and disabled/enabled state without enabling it unless separately
+   approved.
+6. Record only PASS/FAIL, date, operator, affected components, and evidence
+   paths.
 
 ## Required post-join verification commands
 
